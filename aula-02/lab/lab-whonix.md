@@ -36,6 +36,8 @@ Assim, mesmo que algo na Workstation tente se conectar direto, não há caminho 
 5. **Abra em modo manutenção e instale as atualizações nas duas VMs.**
 6. **Selecione *dynamic resolution*** para a tela da VM acompanhar o tamanho da janela.
 7. **Teste o Tor:** na Workstation, abra o Tor Browser e confirme que a conexão passa pela rede Tor.
+   Acesse https://check.torproject.org: a página deve mostrar *"Congratulations. This browser is configured to use
+   Tor."* Se mostrar outra coisa, não navegue: confira se o Gateway está ligado e conectado.
 
 Depois de tudo atualizado e testado, tire um snapshot das duas VMs.
 

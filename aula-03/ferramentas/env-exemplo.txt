@@ -1,0 +1,5 @@
+ABUSE_AUTH_KEY=sua_chave_abuse_ch
+TRIAGE_API_KEY=sua_chave_triage
+API_KEY_VT=sua_chave_virustotal
+API_KEY_FILESCAN=sua_chave_filescan
+HYBRID_ANALYSIS_API=sua_chave_hybrid_analysis
