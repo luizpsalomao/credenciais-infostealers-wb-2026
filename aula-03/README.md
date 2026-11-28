@@ -8,6 +8,8 @@ aquisição e distribuição
 | [analise-guiada-putty.md](analise-guiada-putty.md) | **Guia prático** para acompanhar a aula: hash, tipo, strings e entropia; as quatro etapas da análise estática de um executável (putty.exe), com todos os comandos e o modelo de ficha |
 | [amostras-e-sandboxes.md](amostras-e-sandboxes.md) | **Guia prático**: criar as contas e chaves de API, baixar amostras do MalwareBazaar, conferir o hash e consultar várias sandboxes de uma vez pelo terminal |
 | [pivo-certificado.md](pivo-certificado.md) | **Guia prático**: do certificado do PuTTY a um malware assinado com o nome do mesmo autor |
+| [lendo-o-setup2.md](lendo-o-setup2.md) | **Guia prático**: ler, linha por linha, o script que o ClickFix baixa (pedido de administrador, exclusões no antivírus, data falsa) |
+| [amostras/](amostras/LEIA-ME.md) | ⚠️ **Amostra real**, em zip com senha `infected`, para análise e estudo: `setup2.ps1` |
 | [ferramentas/](ferramentas/) | `sandbox_api.py`, `cert.sh` e `env-exemplo.txt` (modelo do arquivo de chaves) |
 | [fluxo-aquisicao-distribuicao.md](fluxo-aquisicao-distribuicao.md) | Guia de consulta: a cadeia do crime, a aquisição (MaaS, painel, iscas vendidas como serviço) e a distribuição (ClickFix e variantes, o script setup2.ps1, crack e busca, repositórios e pacotes falsos) |
 | [Glossário](../glossario.md) | Termos da aula |

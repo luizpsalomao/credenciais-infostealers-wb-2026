@@ -16,11 +16,11 @@ Reúne referências, modelos e materiais práticos de cada aula para consulta r�
 | 03 | 02/12/2026 | Infostealer Operations: análise de malware, pivô pelo certificado, aquisição e distribuição | [aula-03](aula-03/) |
 | 04 | 03/12/2026 | Do log ao incidente: detecção, resposta e inteligência | [aula-04](aula-04/) |
 
-Também: [glossário](glossario.md) · [referências](referencias/)
+Também: [glossário](glossario.md) · [referências](referencias/) · [índice de amostras](amostras.md)
 
 ## Amostras e dados simulados
 
-- **Amostras reais de malware**, quando usadas, ficam **somente** na pasta indicada na aula, em `.zip` **protegido por
+- **Amostras reais de malware**, quando usadas, ficam **somente** na pasta `amostras/` da aula (lista em [amostras.md](amostras.md)), em `.zip` **protegido por
   senha**, acompanhadas de um `LEIA-ME` com hash, origem e instruções. Manipule-as **apenas** dentro do laboratório
   isolado descrito na Aula 02. Nunca as extraia na sua máquina pessoal ou corporativa.
 - **Stealer logs** usados nas atividades são **simulados**: todos os dados são fictícios. Cada pasta de log simulado
