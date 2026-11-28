@@ -39,6 +39,31 @@ dado roubado virou mercadoria.
 | 2018 | **Vidar** | Derivado do Arkei. Ajudou a consolidar o infostealer como serviço: o cliente distribui o executável e acompanha os resultados num painel; o fornecedor mantém o produto | — |
 | 2025 | **Vidar 2.0** | Reescrito de C++ para C, multithread, com contorno da proteção App-Bound do Chrome. Os ganhos de desempenho são alegações do desenvolvedor | [Trend Micro, 2025](https://www.trendmicro.com/en/research/25/j/how-vidar-stealer-2-upgrades-infostealer-capabilities.html) |
 
+## Famílias relevantes: o infostealer como produto
+
+Destaques da aula: o que cada família trouxe de marcante. Datas de surgimento ou de popularização.
+
+| Ano | Família | O que marcou |
+|---|---|---|
+| 2019 | **Raccoon** | MaaS acessível, com painel gerenciado e venda por aluguel |
+| 2020 | **RedLine** | Painel de gestão e comercialização de logs |
+| 2022 | **Lumma** | Ofuscação avançada e distribuição multivetorial |
+| 2022 | **Rhadamanthys** | Plugins e módulos executáveis próprios |
+| 2022 | **RisePro** | Distribuição *pay-per-install* via PrivateLoader |
+| 2023 | **StealC** | Reaproveitamento de técnicas e baixo custo |
+| 2025 | **Acreed** | C2 indireto, via serviços legítimos |
+| 2026 | **Warden** | Polimorfismo e roubo de segredos de IA |
+| 2026 | **Remus** | Arquitetura x64 e C2 via Ethereum |
+
+Os anúncios desses produtos em fóruns seguem a lógica de qualquer software comercial: **aluguel** mensal, **suporte**
+24/7, lista de funções como ficha técnica e taxa de sucesso ("knock") como argumento de venda.
+
+## A motivação mudou junto
+
+**Curiosidade** (experimentos dos anos 1970 e 1980: Creeper, Elk Cloner, Brain) → **vandalismo** (worms em massa,
+como o ILOVEYOU) → **lucro** (malware como produto, vendido e alugado: MaaS). É nesta última fase que o infostealer
+ganha escala.
+
 ## Para pensar
 
 - As categorias (vírus, worm, trojan, spyware) não são exclusivas: um malware moderno combina comportamentos

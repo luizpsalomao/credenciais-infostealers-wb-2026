@@ -87,3 +87,36 @@ Exemplo de notação: **B2** = fonte geralmente confiável, informação provave
 
 Fontes: [Hanson, 2015](https://ijlter.org/index.php/ijlter/article/view/494);
 [CERT-EU, Cyber Threat Intelligence Framework, 2026](https://cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework/).
+
+**Na prática (CERT-EU, 2026):** a tabela de credibilidade × confiabilidade do CERT-EU só aceita como suficiente
+("Yes") as combinações **A1, A2, B1 e B2**. Todas as outras pedem mais apuração.
+
+**Duas aparições não são duas confirmações.** Exemplos vistos em aula:
+- o mesmo coletor e o mesmo canal publicando dois arquivos: o segundo pode ser só uma recompilação do primeiro;
+- o mesmo log indexado duas vezes numa plataforma (mesmo Hardware ID, mesma máquina, mesmo usuário e mesmo horário de
+  indexação): é **um** evento, não dois.
+
+## 6. Exemplo para refazer: do dado ao produto técnico
+
+Parte de um dado solto, `erorblackday`, e chega a um produto de inteligência técnica. Só consulta passiva:
+**não acesse o domínio**.
+
+1. Consulte o domínio no VirusTotal: https://www.virustotal.com/gui/domain/erorblackday.xyz. Anote quantos
+   fornecedores o marcam como malicioso e com quais rótulos. Rótulos genéricos (phishing, malicious, malware) ainda
+   não dizem o que o domínio é.
+2. Busque no Google o domínio **entre aspas**: `"erorblackday.xyz"`. Procure relatórios de empresas de segurança e
+   rastreadores de C2. Em aula, apareceram a Silent Push (set. 2023, IOCs de C2 do **Lumma Stealer**) e o ViriBack
+   C2 Tracker (painel do Lumma em `erorblackday.xyz/login`, 29/09/2023).
+3. Avalie cada fonte (Admiralty) e registre fonte, data de acesso e trecho.
+4. Monte a ficha:
+
+| Campo | Resultado da aula |
+|---|---|
+| Tipo | Domínio |
+| Ameaça associada | Lumma Stealer |
+| Função avaliada | C2 |
+| Observação pública | 28/09/2023 |
+| Confiança | Alta (associação histórica) |
+| Recomendação | Consultar telemetria DNS/proxy e avaliar bloqueio |
+
+O indicador sozinho é dado. Indicador, contexto e **ação recomendada** formam o produto de inteligência técnica.

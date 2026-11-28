@@ -26,6 +26,7 @@ Termos novos entram a cada aula.
 | **Crime cibernético impróprio (ciberhabilitado)** | Crime tradicional cuja escala ou alcance cresce com o uso da tecnologia, como a fraude eletrônica. Pode existir sem computador, mas a tecnologia multiplica o alcance (McGuire; Dowling, 2013). | 01 |
 | **Crime cibernético próprio (ciberdependente)** | Crime que só pode ser cometido com computadores, redes ou outras tecnologias da informação, como invasão e disseminação de malware (McGuire; Dowling, 2013). | 01 |
 | **CTI (Cyber Threat Intelligence)** | Inteligência de ameaças cibernéticas: coletar, processar e analisar informações sobre ameaças, seus atores, capacidades, intenções e comportamentos, para produzir conhecimento acionável que oriente decisões de prevenção, detecção e resposta. | 01 |
+| **Cyber Kill Chain** | Modelo da Lockheed Martin que divide uma intrusão em sete fases: reconhecimento, armamento (*weaponization*), entrega, exploração, instalação, comando e controle e ações no objetivo. Interromper qualquer fase quebra a cadeia. | 01 |
 | **Dark web** | Serviços que só se acessam com software específico, como a rede Tor. Define-se pela tecnologia, não pela indexação, e não é sinônimo de crime. | 02 |
 | **DARKINT** | Termo de mercado para a coleta e análise de informações de ambientes clandestinos, especialmente a dark web, como fóruns e mercados criminosos. | 01 |
 | **Deep web** | Parte da web não indexada por buscadores: páginas atrás de login, bancos de dados, áreas internas. Distingue-se da *surface web* pela indexação, não pela tecnologia. | 02 |
@@ -58,6 +59,7 @@ Termos novos entram a cada aula.
 | **Market for lemons** | Teoria de Akerlof (1970): quando o comprador não consegue avaliar a qualidade do que compra, os bons vendedores saem e o preço cai (seleção adversa). Minar a confiança empurra mercados criminosos para essa situação. | 02 |
 | **MFA (autenticação multifator)** | Login que exige mais de um fator (algo que se sabe, se tem ou se é). Protege a senha roubada, mas não protege uma sessão já autenticada que tenha sido roubada (ver *cookie de sessão* e *AiTM*). | 01 |
 | **Mirror** | Cópia do mesmo serviço acessível por outro endereço. Na dark web, pode representar conveniência, resiliência ou golpe. | 02 |
+| **MITRE ATT&CK** | Base pública do MITRE que cataloga táticas e técnicas de adversários a partir de casos reais, com ID para cada técnica (ex.: T1555, credenciais armazenadas; T1539, roubo de cookie de sessão). É a referência comum para descrever TTPs. | 01 |
 | **Onion routing** | Técnica do Tor: o tráfego passa por um circuito de três *relays*, e cada um conhece só o anterior e o seguinte. Ninguém no caminho sabe, ao mesmo tempo, quem é o usuário e com quem ele fala. | 02 |
 | **Onion service (site .onion)** | Serviço acessível só pela rede Tor, com endereço derivado de uma chave criptográfica. Quem tem a chave privada pode subir o serviço em outro servidor. | 02 |
 | **OPSEC (operations security)** | Processo sistemático de identificação e proteção de informações críticas, mediante a análise de ameaças, vulnerabilidades e riscos, para impedir que adversários obtenham ou correlacionem informações capazes de revelar atividades, capacidades ou intenções de uma operação (NIST). Cinco passos: informações críticas, ameaças, vulnerabilidades, riscos e contramedidas. | 02 |
@@ -73,6 +75,7 @@ Termos novos entram a cada aula.
 | **Relay** | Servidor voluntário da rede Tor que repassa o tráfego dos circuitos. | 02 |
 | **REMnux** | Distribuição Linux para análise de malware, com as ferramentas já instaladas. No curso, é o laboratório de análise. | 02 |
 | **Resposta a incidentes** | Conjunto coordenado de atividades para identificar, investigar, conter, erradicar e recuperar os efeitos de um incidente, preservando evidências e melhorando a defesa. Fases no NIST SP 800-61 r2: preparação; detecção e análise; contenção, erradicação e recuperação; pós-incidente. | 01 |
+| **Screenlogger** | Spyware que captura a tela, os cliques e outras informações visuais. Contorna teclados virtuais, que o keylogger não pega. | 01 |
 | **Seleção adversa** | Situação em que a falta de informação sobre a qualidade expulsa os bons vendedores do mercado (ver *market for lemons*). | 02 |
 | **Sinkhole (sinkholing)** | Técnica de defesa que redireciona as comunicações destinadas a uma infraestrutura maliciosa para um destino controlado por uma entidade defensiva, que recebe as conexões ou as interrompe. | 02 |
 | **Slander** | Tática que difama vendedores com avaliações falsas para semear desconfiança no mercado. | 02 |
@@ -89,6 +92,7 @@ Termos novos entram a cada aula.
 | **Traffic correlation attack** | Ataque que compara o tráfego que entra e o que sai da rede Tor para ligar as duas pontas da conexão. Mostra que o Tor não é completamente anônimo. | 02 |
 | **Trojan (cavalo de Troia)** | Malware que se apresenta como algo legítimo ou útil para ser executado pela vítima. Não se replica sozinho. | 01 |
 | **TTP (táticas, técnicas e procedimentos)** | Descrição de como um adversário atua, do objetivo (tática) ao modo concreto de execução (procedimento). Catalogadas no MITRE ATT&CK. | 01 |
+| **ULP (URL:login:password)** | Formato de lista de credenciais em que cada linha traz o endereço do serviço, o usuário e a senha, em geral extraídos de stealer logs e recompilados. Por ser recompilado, o mesmo dado pode reaparecer em várias listas. | 01 |
 | **Vanity onion address** | Endereço `.onion` gerado para começar com um prefixo escolhido, como o nome do serviço. | 02 |
 | **VHUMINT** | Inteligência humana conduzida em ambientes virtuais (fóruns, aplicativos de mensagens, redes sociais), com interação direta com pessoas. Exige autorização e protocolo; não é praticada no curso. | 01 |
 | **Vírus** | Malware que infecta outros programas ou arquivos, inserindo cópias de si mesmo, e depende de execução humana para se espalhar. A infecção de outro programa é o que o distingue das demais categorias (Cohen, 1987). | 01 |

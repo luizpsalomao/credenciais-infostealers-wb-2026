@@ -4,10 +4,11 @@
 
 | Material | Descrição |
 |---|---|
-| [metodos-cti.md](metodos-cti.md) | Guia de consulta: dado × informação × inteligência, ciclo de inteligência, níveis (com a trilha Volt Typhoon), fontes de coleta e sistema Admiralty |
+| [metodos-cti.md](metodos-cti.md) | Guia de consulta: dado × informação × inteligência, ciclo de inteligência, níveis (com a trilha Volt Typhoon), fontes de coleta, sistema Admiralty e o exemplo erorblackday.xyz para refazer |
 | [resposta-e-iocs.md](resposta-e-iocs.md) | Evento × incidente × crime, fases da resposta a incidentes, IoCs e Pirâmide da Dor |
 | [atividade-acesso-inicial.md](atividade-acesso-inicial.md) | Roteiro da atividade com ransomware.live e MITRE ATT&CK, para refazer em casa |
-| [linha-do-tempo.md](linha-do-tempo.md) | Do Creeper (1971) ao Vidar 2.0 (2025), com links para as fontes |
+| [delimitacao-e-mapeamento.md](delimitacao-e-mapeamento.md) | Conceito de malware, categorias, "infostealer é spyware?", cinco dimensões, Kill Chain e técnicas do MITRE ATT&CK |
+| [linha-do-tempo.md](linha-do-tempo.md) | Do Creeper (1971) às famílias de 2026, com links para as fontes |
 | [Glossário](../glossario.md) | Termos da aula |
 | [Referências](../referencias/aula-01.md) | Todas as referências da aula em ABNT, com link |
 

@@ -101,6 +101,9 @@ RANSOMWARE.LIVE. *Infostealer intelligence*. [S. l.], [2026]. Disponível em: ht
 
 THE MITRE CORPORATION. *MITRE ATT&CK*. [S. l.], [s. d.]. Disponível em: https://attack.mitre.org/.
 
+THE MITRE CORPORATION. The Gentlemen (G1058). *MITRE ATT&CK*, [2026]. Disponível em:
+https://attack.mitre.org/groups/G1058/.
+
 WILSON, Greg. News analysis: AnMed still working to restore services, repair ransomware damage. *Anderson
 Observer*, Anderson, SC, 11 ago. [s. d.]. Disponível em:
 https://www.andersonobserver.com/news/news-analysis-anmed-still-working-to-restore-services-repair-ransomware-damage.
@@ -221,6 +224,34 @@ https://www.levelblue.com/blogs/spiderlabs-blog/look-what-i-found-moar-pony.
 TREND MICRO. Fast, broad, and elusive: how Vidar Stealer 2.0 upgrades infostealer capabilities. *Trend Micro
 Research*, out. 2025. Disponível em:
 https://www.trendmicro.com/en/research/25/j/how-vidar-stealer-2-upgrades-infostealer-capabilities.html.
+
+### Delimitação conceitual: infostealer é spyware?
+
+FORTINET. What is spyware? *Fortinet Cyberglossary*, [s. d.]. Disponível em:
+https://www.fortinet.com/resources/cyberglossary/spyware.
+
+ESET. Infostealer. *ESET Glossary*, [s. d.]. Disponível em: https://help.eset.com/glossary/pt-BR/infostealer.html.
+
+ESET. *ESET Threat Report T1 2022*. Bratislava: ESET, 2022. Disponível em:
+https://www.eset.com/us/business/resource-center/reports/eset-threat-report-t1-2022/.
+
+F-SECURE. *Annual threats guide 2023*. Helsinki: F-Secure, 2023. Disponível em:
+https://assets.f-secure.com/p/f-secured/annual-threats-guide-2023.pdf.
+
+AUSTRALIAN SIGNALS DIRECTORATE (ASD). Australian Cyber Security Centre (ACSC). *Information stealer malware*.
+Canberra: ASD, 2025. Disponível em: https://www.cyber.gov.au/threats/types-threats/malware/information-stealer-malware.
+
+AUSTRALIAN SIGNALS DIRECTORATE (ASD). Australian Cyber Security Centre (ACSC). *The silent heist*: cybercriminals use
+information stealer malware to compromise corporate networks. Canberra: ASD, 2024. Disponível em:
+https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/silent-heist-cybercriminals-use-information-stealer-malware-compromise-corporate-networks.
+
+### Mapeamento: Kill Chain e ATT&CK
+
+LOCKHEED MARTIN. *The Cyber Kill Chain*. Bethesda, MD: Lockheed Martin, [s. d.]. Disponível em:
+https://www.lockheedmartin.com/en-us/capabilities/cyber/cyber-kill-chain.html.
+
+THE MITRE CORPORATION. Credential Access (TA0006). *MITRE ATT&CK*, [s. d.]. Disponível em:
+https://attack.mitre.org/tactics/TA0006/. Técnicas citadas: T1005, T1555, T1555.003 e T1539.
 
 ### Encerramento: o que vem na Aula 02
 
