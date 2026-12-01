@@ -42,6 +42,9 @@ acesso inicial de um grupo de ransomware.
   confiança.
 - Hipóteses alternativas de acesso inicial (exploração de vulnerabilidade, phishing, acesso comprado) e o que faria
   cada uma ganhar ou perder força.
+- Atenção: no bloco da Hudson Rock, **users** e **employees** não são a mesma coisa. *Users* tende a ser quem usa os
+  serviços da organização (clientes, pacientes); *employees*, os funcionários. Pense em qual dos dois pesaria para o
+  acesso inicial à rede.
 - Atenção: a **ausência** de uma técnica no ATT&CK não prova que ela não foi usada. Só mostra que não foi documentada
   nas fontes que o MITRE reuniu.
 

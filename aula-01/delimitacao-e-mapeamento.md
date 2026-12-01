@@ -75,6 +75,11 @@ Em vez de escolher um rótulo, o curso descreve o infostealer em **cinco dimens�
 | 6 | Command & Control (C2) | Canal para manipular a vítima remotamente |
 | 7 | Actions on Objectives | Com acesso "hands on keyboard", o invasor cumpre o objetivo |
 
+**Onde o infostealer entra:**
+- **Delivery e Installation:** em geral, a própria vítima executa o arquivo (crack, instalador falso, anúncio, e-mail);
+- **Command & Control e Actions on Objectives:** o stealer coleta e envia os dados ao operador em minutos;
+- **depois:** o log vendido vira o acesso inicial de outra cadeia, a do ransomware.
+
 Fonte: [Lockheed Martin, Cyber Kill Chain](https://www.lockheedmartin.com/en-us/capabilities/cyber/cyber-kill-chain.html).
 
 ### MITRE ATT&CK

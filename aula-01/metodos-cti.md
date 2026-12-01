@@ -7,9 +7,9 @@ Ferramentas de análise apresentadas na Aula 01 e usadas em todo o curso. Refer�
 
 | | Exemplo |
 |---|---|
-| **Dado** | `89.36.78.75` |
+| **Dado** | `89.36.78[.]75` |
 | **Informação** | Esse IP é de uma VPN e acessou a conta de um engenheiro às 2h da manhã. |
-| **Inteligência** | Revogue as sessões dele agora; a origem provável é o dispositivo; procure o mesmo padrão nas outras contas. |
+| **Inteligência** | Revogue as sessões dessa conta agora e procure o mesmo IP no login das outras contas. |
 
 Inteligência é conhecimento produzido para **apoiar uma decisão em condições de incerteza**. Um bom produto de
 inteligência é:
@@ -45,7 +45,7 @@ documentos públicos sobre o mesmo ator (Volt Typhoon) para mostrar os quatro n�
 | **Tática** | Como o adversário atua (TTPs)? | defesa, *threat hunting* | [CISA AA24-038A](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a) |
 | **Técnica** | Quais artefatos e indicadores (IoCs)? | SOC | [CISA AR24-038A](https://www.cisa.gov/news-events/analysis-reports/ar24-038a) |
 
-## 4. Fontes e métodos de coleta
+## 4. Fontes e ambientes de coleta
 
 - **OSINT:** fontes públicas ou comercialmente disponíveis. Estar acessível não basta: base vazada e log de
   infostealer não viram OSINT por estarem na internet.
@@ -104,9 +104,9 @@ Parte de um dado solto, `erorblackday`, e chega a um produto de inteligência t�
 1. Consulte o domínio no VirusTotal: https://www.virustotal.com/gui/domain/erorblackday.xyz. Anote quantos
    fornecedores o marcam como malicioso e com quais rótulos. Rótulos genéricos (phishing, malicious, malware) ainda
    não dizem o que o domínio é.
-2. Busque no Google o domínio **entre aspas**: `"erorblackday.xyz"`. Procure relatórios de empresas de segurança e
+2. Busque no Google o mesmo domínio do passo 1, **entre aspas**. Procure relatórios de empresas de segurança e
    rastreadores de C2. Em aula, apareceram a Silent Push (set. 2023, IOCs de C2 do **Lumma Stealer**) e o ViriBack
-   C2 Tracker (painel do Lumma em `erorblackday.xyz/login`, 29/09/2023).
+   C2 Tracker (painel do Lumma em `erorblackday[.]xyz/login`, 29/09/2023).
 3. Avalie cada fonte (Admiralty) e registre fonte, data de acesso e trecho.
 4. Monte a ficha:
 

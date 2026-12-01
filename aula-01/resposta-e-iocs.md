@@ -25,6 +25,8 @@ Em casos de credencial, o incidente quase sempre começa como suspeita: um login
 | **Contenção, erradicação e recuperação** | Parar o dano, remover a causa e voltar à normalidade | ver critérios abaixo |
 | **Atividade pós-incidente** | Aprender e melhorar | lições aprendidas, ajustes de controles |
 
+É um **ciclo**: as lições aprendidas voltam para a preparação.
+
 A revisão 3 do NIST SP 800-61 (2025) reorganiza a resposta em torno das funções do CSF 2.0; a lógica das fases continua
 útil para o dia a dia.
 
