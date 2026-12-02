@@ -1,4 +1,4 @@
-# Exercício: verificação de identidade com PGP
+# Exercício · verificação de identidade com PGP
 
 Atividade da Aula 02 (Módulo 1, "Laboratório"), para refazer em casa.
 
@@ -37,13 +37,13 @@ administrador ou vendedor.
    gpg --list-keys
    gpg --list-secret-keys
    ```
-   Anote o *fingerprint* da sua chave: é a sequência de 40 caracteres hexadecimais que aparece abaixo de `pub`.
+   Anote o *fingerprint* da sua chave, a sequência de 40 caracteres hexadecimais que aparece abaixo de `pub`.
 4. Exporte as chaves, trocando `<FINGERPRINT>` pelo *fingerprint* anotado no passo 3:
    ```bash
    gpg --armor --export <FINGERPRINT> > public.asc
    gpg --armor --export-secret-keys <FINGERPRINT> > private.asc
    ```
-   O `public.asc` é o que você divulgaria. O `private.asc` é a sua chave privada: quem tiver esse arquivo (e a senha)
+   O `public.asc` é o que você divulgaria. O `private.asc` é a sua chave privada, e quem tiver esse arquivo (e a senha)
    assina em seu nome. Guarde-o só no laboratório e apague-o ao fim do exercício.
 5. Assine uma mensagem:
    ```bash
@@ -60,7 +60,7 @@ administrador ou vendedor.
    **Resultado esperado:** `Good signature from "Analista07 <analista07_underground>"`.
 
 **Teste extra (opcional):** abra o `aviso.txt.asc`, troque uma palavra da mensagem, salve e rode o passo 6 de novo. O
-resultado passa a ser `BAD signature`: qualquer alteração no texto invalida a assinatura.
+resultado passa a ser `BAD signature`, porque qualquer alteração no texto invalida a assinatura.
 
 ## Parte 2 · Verificação de assinatura PGP
 
@@ -82,7 +82,7 @@ assina. Se ele deixa de ser atualizado, ou muda de assinatura, a comunidade ente
    mkdir darkforums
    cd darkforums
    ```
-2. Salve os artefatos: abra cada link da tabela no Tor Browser, copie o texto inteiro (das linhas `-----BEGIN` até
+2. Salve os artefatos. Abra cada link da tabela no Tor Browser, copie o texto inteiro (das linhas `-----BEGIN` até
    `-----END`, inclusive) e cole no editor de texto FeatherPad. Salve na pasta `darkforums` com o nome indicado na
    tabela.
 3. Crie um chaveiro separado e importe a chave. O chaveiro separado evita misturar a chave de um terceiro com as suas:
@@ -113,13 +113,13 @@ Copie de novo. Se aparecer `No public key`, a importação do passo 3 falhou ou 
 
 ## O que anotar
 
-- Para cada artefato: link arquivado, data da captura (está na própria URL do Wayback) e data do seu acesso.
+- Para cada artefato, link arquivado, data da captura (está na própria URL do Wayback) e data do seu acesso.
 - O *fingerprint* da chave e a data de criação mostrada por `gpg --homedir chaveiro --list-keys`.
 - O resultado de cada verificação, copiado do terminal.
 - Sua leitura em linguagem de estimativa. O que os passos 4 e 5 permitem afirmar sobre o controle da chave entre 2024
   e 2026? O que eles **não** permitem afirmar sobre a identidade de quem assina? Por que o gpg mostra o aviso
   `not certified`?
-- Hipóteses alternativas: o que mudaria na sua conclusão se a chave tivesse sido copiada, vendida ou apreendida? Relacione
+- Hipóteses alternativas. O que mudaria na sua conclusão se a chave tivesse sido copiada, vendida ou apreendida? Relacione
   com o caso "qual é o fórum verdadeiro?" visto no bloco de desarticulação (ver [desarticulacao.md](desarticulacao.md)).
 
 ## Regras
@@ -127,5 +127,5 @@ Copie de novo. Se aparecer `No public key`, a importação do passo 3 falhou ou 
 - Faça a Parte 2 na Whonix-Workstation, nunca na sua máquina pessoal ou corporativa.
 - Use só as cópias do Wayback Machine listadas acima. Não acesse os domínios originais, não crie conta e não clique em
   links contidos nos comunicados.
-- Não importe a chave do terceiro no seu chaveiro principal: use sempre o `--homedir chaveiro`.
+- Não importe a chave do terceiro no seu chaveiro principal. Use sempre o `--homedir chaveiro`.
 - Ao terminar, apague o `private.asc` da Parte 1.

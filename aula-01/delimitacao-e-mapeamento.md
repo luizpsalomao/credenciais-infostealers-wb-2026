@@ -1,16 +1,16 @@
-# Delimitação conceitual e mapeamento: guia de consulta
+# Delimitação conceitual e mapeamento · guia de consulta
 
-Conceitos do Módulo 2 da Aula 01: o que é malware, onde o infostealer se encaixa e como mapeá-lo nos modelos de
+Conceitos do Módulo 2 da Aula 01, ou seja, o que é malware, onde o infostealer se encaixa e como mapeá-lo nos modelos de
 ataque. Referências completas em [referencias/aula-01.md](../referencias/aula-01.md).
 
-## 1. Malware: o conceito que usamos no curso
+## 1. Malware, o conceito que usamos no curso
 
 | Fonte | Definição (resumo) |
 |---|---|
 | CERT.br | Programas desenvolvidos para executar **ações danosas e atividades maliciosas** em um computador. |
 | NIST SP 800-83 r1 | Programa inserido **de forma encoberta** em outro, para destruir dados ou comprometer confidencialidade, integridade ou disponibilidade. |
 | NIST SP 800-12 r1 | Software ou firmware para um **processo não autorizado** com impacto adverso. Cita expressamente o *spyware* como exemplo. |
-| GSI/PR (Portaria nº 93/2021) | Código malicioso atenta contra a segurança; artefato malicioso provoca danos, **obtém informações não autorizadas** ou interrompe sistemas. |
+| GSI/PR (Portaria nº 93/2021) | Código malicioso atenta contra a segurança, e artefato malicioso provoca danos, **obtém informações não autorizadas** ou interrompe sistemas. |
 
 **Síntese:** malware é um programa, ou parte dele, executado **sem autorização** e em geral de forma encoberta, para
 **causar dano, interromper sistemas ou obter informações**, comprometendo a confidencialidade, a integridade ou a
@@ -20,15 +20,15 @@ disponibilidade. Como "obter informações sem autorização" já está no conce
 
 | Categoria | O que caracteriza |
 |---|---|
-| **Vírus** | Copia-se para outros programas: precisa de um hospedeiro (um arquivo) e de execução humana. |
+| **Vírus** | Copia-se para outros programas e precisa de um hospedeiro (um arquivo) e de execução humana. |
 | **Worm** | Autorreplica-se e se propaga sozinho pela rede, sem hospedeiro. |
 | **Trojan** | Apresenta-se como algo legítimo para ser executado pela vítima. |
 | **Spyware** | Monitora as atividades do sistema e coleta informações que podem ser enviadas a terceiros. É legítimo com consentimento e malicioso sem ele. |
 
-Tipos de spyware vistos em aula: **keylogger** (teclas digitadas, credenciais), **screenlogger** (tela, cliques,
+Os tipos de spyware vistos em aula são **keylogger** (teclas digitadas, credenciais), **screenlogger** (tela, cliques,
 captura visual) e **adware com monitoramento** (hábitos de navegação, anúncios, rastreamento).
 
-As categorias **não são exclusivas**: um mesmo malware pode se propagar como worm, baixar componentes e roubar
+As categorias **não são exclusivas**, e um mesmo malware pode se propagar como worm, baixar componentes e roubar
 credenciais (Bálik; Jureček; Stamp, 2025). Por isso convém separar a **funcionalidade** da **família**.
 
 **Três caminhos até a credencial:**
@@ -47,7 +47,7 @@ Depende da fonte. Cada uma usa um critério diferente.
 |---|---|---|
 | Fortinet (Cyberglossary) | Um dos tipos de spyware. | infostealer ⊂ spyware |
 | ESET (glossário) | Spyware malicioso cuja função principal é roubar informações (mas que não tenta espionar o usuário, por exemplo, pela câmera). | infostealer ⊂ spyware |
-| ESET (Threat Report T1 2021 e T1 2022) | Categoria guarda-chuva das detecções: inclui spyware, malware bancário, backdoors e cryptostealers. | spyware ⊂ infostealer |
+| ESET (Threat Report T1 2021 e T1 2022) | Categoria guarda-chuva das detecções, que inclui spyware, malware bancário, backdoors e cryptostealers. | spyware ⊂ infostealer |
 | F-Secure (2023) | Enquadra-se como trojan, pela forma enganosa de se apresentar. | infostealer ⊂ trojan |
 | ASD/ACSC (Austrália) | Definido pela finalidade de roubar informações, sem impor spyware nem trojan. | pela finalidade |
 
@@ -55,13 +55,13 @@ Em vez de escolher um rótulo, o curso descreve o infostealer em **cinco dimens�
 
 | Dimensão | Delimitação |
 |---|---|
-| **Tipo de malware** | Onde entra na taxonomia: spyware, trojan ou categoria própria. As classificações não são excludentes. |
-| **Objeto** | Credenciais e senhas; cookies, tokens e sessão; dados financeiros e de preenchimento automático; carteiras de criptomoedas; credenciais de VPN, FTP e aplicativos; documentos, chaves e segredos; dados de reconhecimento do sistema. |
+| **Tipo de malware** | Onde entra na taxonomia, como spyware, trojan ou categoria própria. As classificações não são excludentes. |
+| **Objeto** | Credenciais e senhas, cookies, tokens e sessão, dados financeiros e de preenchimento automático, carteiras de criptomoedas, credenciais de VPN, FTP e aplicativos, documentos, chaves e segredos, além de dados de reconhecimento do sistema. |
 | **Modo de obtenção** | Leitura de arquivos e bases locais, repositórios de credenciais, dados de navegadores, conteúdo protegido por criptografia, captura de teclas ou de tela. |
 | **Finalidade operacional** | Obter, consolidar e transferir as informações ao operador, em logs, arquivos ou outros formatos. |
-| **Finalidade criminosa** | Monetização: fraude, roubo de identidade, tomada de contas, revenda de credenciais, acesso inicial, espionagem, ransomware e extorsão. |
+| **Finalidade criminosa** | Monetização por fraude, roubo de identidade, tomada de contas, revenda de credenciais, acesso inicial, espionagem, ransomware e extorsão. |
 
-## 4. Mapeamento: onde o infostealer entra no ataque
+## 4. Mapeamento, onde o infostealer entra no ataque
 
 ### Lockheed Martin Cyber Kill Chain
 

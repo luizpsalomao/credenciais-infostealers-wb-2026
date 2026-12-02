@@ -1,7 +1,7 @@
 # Glossário
 
 Termos do curso em ordem alfabética, com a aula em que aparecem pela primeira vez. As definições são resumos
-didáticos; quando há definição oficial, a fonte vem indicada e a referência completa está em [referencias](referencias/).
+didáticos, e quando há definição oficial, a fonte vem indicada e a referência completa está em [referencias](referencias/).
 Termos novos entram a cada aula.
 
 | Termo | Definição | Aula |

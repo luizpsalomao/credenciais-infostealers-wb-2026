@@ -1,4 +1,4 @@
-# Métodos de CTI: guia de consulta
+# Métodos de CTI · guia de consulta
 
 Ferramentas de análise apresentadas na Aula 01 e usadas em todo o curso. Referências completas em
 [referencias/aula-01.md](../referencias/aula-01.md).
@@ -18,14 +18,14 @@ inteligência é:
 - **útil:** responde à decisão de quem o recebe;
 - **rastreável:** dá para reconstruir o caminho das fontes até a conclusão.
 
-Fontes: Joint Publication 2-0 (EUA, 2013); Doutrina da Atividade de Inteligência (ABIN, 2023).
+Fontes · Joint Publication 2-0 (EUA, 2013) e Doutrina da Atividade de Inteligência (ABIN, 2023).
 
 ## 2. Ciclo de inteligência
 
 | Etapa | Pergunta | Exemplo (credenciais corporativas aparecendo em logs de infostealer) |
 |---|---|---|
 | **Requisito** | O que precisamos descobrir? | Quais dessas credenciais podem levar a um comprometimento? |
-| **Coleta** | Onde estão as evidências? | Externas: plataformas de CTI e relatórios. Internas: logs de autenticação, inventário de ativos. |
+| **Coleta** | Onde estão as evidências? | Externas, como plataformas de CTI e relatórios, e internas, como logs de autenticação e inventário de ativos. |
 | **Processamento** | Como deixar os dados utilizáveis? | Padronizar formatos, remover duplicados, separar o que se relaciona com a pergunta. |
 | **Análise** | O que os dados significam? | Comparar hipóteses, buscar explicações alternativas, avaliar a confiabilidade das evidências. |
 | **Disseminação** | Quem precisa saber, e quando? | Entregar a quem decide enquanto a decisão ainda é possível. |
@@ -47,16 +47,16 @@ documentos públicos sobre o mesmo ator (Volt Typhoon) para mostrar os quatro n�
 
 ## 4. Fontes e ambientes de coleta
 
-- **OSINT:** fontes públicas ou comercialmente disponíveis. Estar acessível não basta: base vazada e log de
+- **OSINT:** fontes públicas ou comercialmente disponíveis. Estar acessível não basta, porque base vazada e log de
   infostealer não viram OSINT por estarem na internet.
 - **HUMINT:** fontes humanas. No CTI corporativo, aparece na troca entre CSIRTs e pares de confiança.
-- **VHUMINT:** inteligência humana em ambientes virtuais, com interação direta. Exige autorização e protocolo; **não é
+- **VHUMINT:** inteligência humana em ambientes virtuais, com interação direta. Exige autorização e protocolo e **não é
   praticada no curso**.
 - **DARKINT:** termo de mercado para coleta em ambientes clandestinos.
 
-## 5. Avaliação de fontes: sistema Admiralty
+## 5. Avaliação de fontes pelo sistema Admiralty
 
-Dois eixos, avaliados **separadamente**: quem informa e o que é informado. Uma fonte confiável pode trazer uma
+Dois eixos, avaliados **separadamente**, quem informa e o que é informado. Uma fonte confiável pode trazer uma
 informação falsa, e uma fonte desconhecida pode trazer uma informação verdadeira.
 
 | Confiabilidade da fonte | Critério |
@@ -85,23 +85,23 @@ Exemplo de notação: **B2** = fonte geralmente confiável, informação provave
 - **independência:** duas matérias que repetem o mesmo relatório são uma fonte só. Antes de marcar "1", confira se as
   fontes chegaram à informação por caminhos próprios.
 
-Fontes: [Hanson, 2015](https://ijlter.org/index.php/ijlter/article/view/494);
+Fontes · [Hanson, 2015](https://ijlter.org/index.php/ijlter/article/view/494),
 [CERT-EU, Cyber Threat Intelligence Framework, 2026](https://cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework/).
 
 **Na prática (CERT-EU, 2026):** a tabela de credibilidade × confiabilidade do CERT-EU só aceita como suficiente
 ("Yes") as combinações **A1, A2, B1 e B2**. Todas as outras pedem mais apuração.
 
 **Duas aparições não são duas confirmações.** Exemplos vistos em aula:
-- o mesmo coletor e o mesmo canal publicando dois arquivos: o segundo pode ser só uma recompilação do primeiro;
+- o mesmo coletor e o mesmo canal publicando dois arquivos, e o segundo pode ser só uma recompilação do primeiro;
 - o mesmo log indexado duas vezes numa plataforma (mesmo Hardware ID, mesma máquina, mesmo usuário e mesmo horário de
-  indexação): é **um** evento, não dois.
+  indexação), que é **um** evento, não dois.
 
-## 6. Exemplo para refazer: do dado ao produto técnico
+## 6. Exemplo para refazer, do dado ao produto técnico
 
 Parte de um dado solto, `erorblackday`, e chega a um produto de inteligência técnica. Só consulta passiva:
 **não acesse o domínio**.
 
-1. Consulte o domínio no VirusTotal: https://www.virustotal.com/gui/domain/erorblackday.xyz. Anote quantos
+1. Consulte o domínio no VirusTotal, em https://www.virustotal.com/gui/domain/erorblackday.xyz. Anote quantos
    fornecedores o marcam como malicioso e com quais rótulos. Rótulos genéricos (phishing, malicious, malware) ainda
    não dizem o que o domínio é.
 2. Busque no Google o mesmo domínio do passo 1, **entre aspas**. Procure relatórios de empresas de segurança e

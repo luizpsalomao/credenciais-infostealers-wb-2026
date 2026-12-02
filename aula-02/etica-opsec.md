@@ -6,7 +6,7 @@ Guia de consulta da Aula 02 (Módulo 1, "Ética, limites e OPSEC").
 
 Pesquisar ambientes criminosos não é o mesmo que visitar um site qualquer. Cada passo a mais na direção do ambiente,
 de ler um relatório público até interagir com criminosos, aumenta o risco para o pesquisador, para a instituição e
-para terceiros. E existe um degrau que não se sobe: **comprar dados roubados financia o crime**, porque o dinheiro do
+para terceiros. E existe um degrau que não se sobe, porque **comprar dados roubados financia o crime**, porque o dinheiro do
 pesquisador paga o próximo *build* e o próximo *crypter*.
 
 ### Os oito princípios
@@ -25,7 +25,7 @@ pesquisador paga o próximo *build* e o próximo *crypter*.
 7. **Não financiar:** nenhum pagamento a criminoso.
 8. **Registro e supervisão:** alguém autorizou, alguém sabe, e tudo fica registrado.
 
-## Segurança do pesquisador: OPSEC
+## Segurança do pesquisador, a OPSEC
 
 **OPSEC** (*operations security*) é o processo sistemático de identificação e proteção de informações críticas,
 mediante a análise de ameaças, vulnerabilidades e riscos, para impedir que adversários obtenham ou correlacionem
@@ -36,7 +36,7 @@ informações capazes de revelar atividades, capacidades ou intenções de uma o
 Os passos abaixo seguem o guia de OPSEC da CISA.
 
 1. **Identificação de informações críticas:** quais informações, se expostas a terceiros, poderiam colocar em risco o
-   pesquisador, sua instituição ou a investigação? Exemplos: IP institucional, *fingerprint* do navegador, nome de
+   pesquisador, sua instituição ou a investigação? Por exemplo, IP institucional, *fingerprint* do navegador, nome de
    usuário, e-mail corporativo.
 2. **Análise de ameaças:** quem poderia ter interesse em obter essas informações, e com que capacidades?
 3. **Análise de vulnerabilidades:** que exposições decorrem de decisões operacionais, hábitos e comportamento, e
@@ -44,38 +44,38 @@ Os passos abaixo seguem o guia de OPSEC da CISA.
 4. **Avaliação de riscos:** quais riscos exigem mais atenção, considerando a ameaça, as condições de exposição, as
    salvaguardas existentes e as consequências de um eventual incidente?
 5. **Aplicação de contramedidas:** medidas de segurança proporcionais às ameaças, às vulnerabilidades e às
-   consequências identificadas. Exemplo: jamais usar senha pessoal.
+   consequências identificadas, como jamais usar senha pessoal.
 
 ### As camadas de defesa (CLOAK)
 
 O CLOAK (*Concealment Layers for Online Anonymity and Knowledge*), de Mick Deben (2025), é uma base de conhecimento
-pública sobre as técnicas de ocultação usadas por cibercriminosos. Para o pesquisador, ela serve de duas formas: como
+pública sobre as técnicas de ocultação usadas por cibercriminosos. Para o pesquisador, ela serve de duas formas, como
 lista de práticas de OPSEC e como forma de reconhecer, nos atores observados, as técnicas que eles usam. As práticas
 estão organizadas em disciplinas.
 
 **Identidade**
-- *Secure Identity:* crie apelidos não relacionados à identidade real; não reutilize usuário, e-mail e senhas; atue
-  de forma diferente para cada identidade inventada; mude o *exit node* a cada sessão.
-- *Leak Protection:* evite vender HDs; bloqueie rastreadores, propagandas etc.
+- *Secure Identity.* Crie apelidos não relacionados à identidade real, não reutilize usuário, e-mail e senhas, atue
+  de forma diferente para cada identidade inventada e mude o *exit node* a cada sessão.
+- *Leak Protection.* Evite vender HDs e bloqueie rastreadores, propagandas etc.
 
 **Rede**
-- *Anonymous internet connection:* utilize rede Wi-Fi pública; prefira sites *onion*.
-- *Anti-fingerprinting:* use *ad-block*; publique com atraso em relação ao horário original; faça várias coisas com o
-  Tor quando estiver conectado; mude o *hostname* continuamente.
-- *Virtual Private Network (VPN):* não use VPN gratuita; use VPN sem logs; habilite o *kill switch*.
+- *Anonymous internet connection.* Utilize rede Wi-Fi pública e prefira sites *onion*.
+- *Anti-fingerprinting.* Use *ad-block*, publique com atraso em relação ao horário original, faça várias coisas com o
+  Tor quando estiver conectado e mude o *hostname* continuamente.
+- *Virtual Private Network (VPN).* Não use VPN gratuita, use VPN sem logs e habilite o *kill switch*.
 
 **Ambiente, isolamento e compartimentalização**
-- *Virtualization:* utilize a VM para todas as operações; prefira *Tor gateway*.
-- *Isolation:* utilize e-mails dedicados para cada conta criada; utilize um computador dedicado e descartável.
+- *Virtualization.* Utilize a VM para todas as operações e prefira *Tor gateway*.
+- *Isolation.* Utilize e-mails dedicados para cada conta criada e um computador dedicado e descartável.
 
 **Dados**
 - *Pre-emptive data minimisation:* evite registro em serviços desnecessários.
-- *Backup:* evite sincronização em nuvem, inclusive de senhas; crie snapshots.
+- *Backup.* Evite sincronização em nuvem, inclusive de senhas, e crie snapshots.
 
 **Disciplina operacional**
-- *Threat modeling:* determine as ameaças, as vulnerabilidades e os riscos; determine o que precisa ser protegido.
+- *Threat modeling.* Determine as ameaças, as vulnerabilidades e os riscos, e o que precisa ser protegido.
 - *Practice discipline:* utilize uma conta não sensível para praticar OPSEC.
-- *Situational Awareness:* não use software pirata; evite sites desconhecidos; seja cético.
+- *Situational Awareness.* Não use software pirata, evite sites desconhecidos e seja cético.
 
 A montagem do laboratório que coloca essas camadas em prática está em [lab/lab-whonix.md](lab/lab-whonix.md).
 

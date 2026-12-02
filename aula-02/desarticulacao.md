@@ -6,7 +6,7 @@ Guia de consulta da Aula 02 (bloco de abertura, "Técnicas de desarticulação")
 
 Em 21 de maio de 2025, uma coalizão liderada pela Microsoft e pelo Departamento de Justiça dos EUA (DOJ) derrubou a
 infraestrutura do Lumma, o infostealer mais usado naquele momento. Foi uma das maiores ações contra um stealer até
-então. A Microsoft conseguiu, com ordem judicial, fazer um *sinkhole* no nível do DNS: cerca de 1.300 domínios de
+então. A Microsoft conseguiu, com ordem judicial, fazer um *sinkhole* no nível do DNS, com cerca de 1.300 domínios de
 comando e controle passaram a mandar tráfego para servidores da Microsoft. Em julho de 2025, a Trend Micro publicou
 telemetria mostrando a infraestrutura do Lumma voltando a crescer em poucas semanas.
 
@@ -28,18 +28,18 @@ inteiras (Thomas et al., 2015).
 O objetivo é **aumentar o esforço, aumentar o risco percebido e reduzir o benefício** do crime. Três teorias sustentam
 isso:
 1. **Teoria da escolha racional:** o criminoso busca maximizar a satisfação e reduzir custos e perdas, e a decisão pesa
-   esforço, risco e recompensa. Exemplo: "devo comprar esse painel, e onde vou hospedá-lo?"
-2. **Teoria das atividades rotineiras** (Cohen; Felson, 1979): um crime acontece quando três elementos convergem no
+   esforço, risco e recompensa. Por exemplo, "devo comprar esse painel, e onde vou hospedá-lo?"
+2. **Teoria das atividades rotineiras** (Cohen e Felson, 1979). Um crime acontece quando três elementos convergem no
    tempo e no espaço.
-   - **Ofensor motivado**, disposto a cometer o crime. Exemplo: o operador em busca de senhas e *cookies* para vender
+   - **Ofensor motivado**, disposto a cometer o crime, como o operador em busca de senhas e *cookies* para vender
      em massa.
-   - **Alvo adequado**, vulnerável ou valioso. Exemplo: a pessoa disposta a baixar um programa pirata para não pagar a
+   - **Alvo adequado**, vulnerável ou valioso, como a pessoa disposta a baixar um programa pirata para não pagar a
      assinatura.
-   - **Ausência de guardião capaz**, ou seja, de alguém ou algo que possa evitar o crime. Exemplo: o próprio usuário
+   - **Ausência de guardião capaz**, ou seja, de alguém ou algo que possa evitar o crime, como o próprio usuário
      disposto a desativar o antimalware.
 3. **Teoria da prevenção situacional do crime:** um crime pode ser evitado modificando o ambiente e as circunstâncias
    que o facilitam. É a tradução prática das duas anteriores. Cornish e Clarke (2003) organizaram 25 técnicas em cinco
-   grupos: aumentar o esforço, aumentar os riscos, reduzir as recompensas, reduzir as provocações e remover as
+   grupos, que são aumentar o esforço, aumentar os riscos, reduzir as recompensas, reduzir as provocações e remover as
    desculpas.
 
 ### Quem age
@@ -51,7 +51,7 @@ provedores, registradores, CSIRTs, empresas de CTI e a academia atuam juntos, ca
 
 As pessoas cumprem a lei e cooperam com a polícia não só por medo da punição (dissuasão), mas porque consideram a
 autoridade legítima. E a legitimidade depende muito de **como** a autoridade age, não só do resultado. Duas perguntas
-ajudam: há supervisão, judicial por exemplo? Quão transparente é a ação?
+ajudam. Há supervisão, judicial por exemplo? Quão transparente é a ação?
 
 - **Microsoft × No-IP (2014):** a Microsoft obteve uma liminar judicial para assumir o controle de mais de 20 domínios
   da No-IP e bloquear servidores que comandavam *botnets*. A ideia era filtrar só as conexões criminosas, mas a
@@ -60,7 +60,7 @@ ajudam: há supervisão, judicial por exemplo? Quão transparente é a ação?
   autorização judicial fundamentada na Rule 41 do processo penal federal, usou os próprios mecanismos de comunicação do
   malware para enviar um desinstalador aos computadores infectados nos EUA.
 
-### Onde mirar: os pontos de dependência (*chokepoints*)
+### Onde mirar, os pontos de dependência (*chokepoints*)
 
 Um elo é um bom ponto de estrangulamento (*chokepoint*) quando reúne quatro características:
 1. **é compartilhado:** muitas operações dependem dele;
@@ -69,10 +69,10 @@ Um elo é um bom ponto de estrangulamento (*chokepoint*) quando reúne quatro ca
 3. **está ao alcance:** está numa jurisdição que coopera, ou depende de uma empresa que coopera;
 4. **guarda informação:** derrubá-lo entrega dados sobre os clientes.
 
-Exemplo: o Russian Market, uma das principais lojas de credenciais capturadas por infostealers, ativa desde 2020
-(Sophos; ReliaQuest).
+Um exemplo é o Russian Market, uma das principais lojas de credenciais capturadas por infostealers, ativa desde 2020
+(Sophos e ReliaQuest).
 
-### O mapa: quatro alvos e uma régua
+### O mapa, quatro alvos e uma régua
 
 | Alvo | O que é |
 |---|---|
@@ -134,7 +134,7 @@ dados apreendidos.
 ## 2. Seguir o dinheiro
 
 O dinheiro é o que motiva o crime, e rastreá-lo leva a quem está por trás. A troca de criptoativos (*swap*) e as
-moedas com foco em privacidade dificultam o caminho: segundo a TRM Labs, cerca de 50% dos mercados da dark web
+moedas com foco em privacidade dificultam o caminho. Segundo a TRM Labs, cerca de 50% dos mercados da dark web
 aceitavam exclusivamente Monero (XMR).
 
 ## 3. Atacar a confiança
@@ -150,7 +150,7 @@ os empurra para ele.
 - **Sybil:** criação de muitas identidades falsas para inflar transações e calotes e semear desconfiança.
 - **Slander:** difamação de vendedores com avaliações falsas.
 
-(Franklin et al., 2007; Hutchings; Holt, 2017; Sebagh et al., 2022.)
+(Franklin et al., 2007, Hutchings e Holt, 2017, Sebagh et al., 2022.)
 
 ### Operações psicológicas
 
@@ -165,13 +165,13 @@ Operações de influência e de desestabilização da confiança formam uma cate
 finalidade, planejamento, público-alvo, contexto institucional e relação com objetivos operacionais (Bakir et al.,
 2019).
 
-Exemplos vistos em aula: o site apreendido do LockBit que "voltou à vida" para anunciar novidades policiais (2024); o
-site da Operation Endgame na ação contra o StealC (2026); o anúncio da derrubada do LeakBase (2026).
+Entre os exemplos vistos em aula estão o site apreendido do LockBit que "voltou à vida" para anunciar novidades policiais (2024), o
+site da Operation Endgame na ação contra o StealC (2026) e o anúncio da derrubada do LeakBase (2026).
 
 ### O caso BreachForums
 
 Depois da derrubada do RaidForums (2022), o BreachForums passou por uma sucessão de versões e domínios entre 2023 e
-2024. Em 2026, a fragmentação é total, com várias versões disputando o título e a pergunta de sempre: **qual é o fórum
+2024. Em 2026, a fragmentação é total, com várias versões disputando o título e a pergunta de sempre, **qual é o fórum
 verdadeiro, e quem o controla?** O [exercício de PGP](atividade-pgp.md) mostra por que uma assinatura válida não
 responde, sozinha, a essa pergunta.
 
@@ -192,7 +192,7 @@ policial (Europol, 2017).
 A remediação é o cuidado com as vítimas, em três frentes:
 1. **Desinfectar:** depois de tomar a infraestrutura, a polícia pode criar um código para remover o malware. Não se
    aplica a infostealers.
-2. **Notificar:** fazer o usuário infectado saber do fato. Caminho típico: *sinkhole* ou servidor apreendido → lista
+2. **Notificar** é fazer o usuário infectado saber do fato. O caminho típico é *sinkhole* ou servidor apreendido → lista
    de IPs infectados → Shadowserver → CSIRT nacional (no Brasil, o CERT.br) → provedor ou organização dona do IP →
    usuário. Outro caminho é o Have I Been Pwned, que recebeu dados da Operation Endgame.
 3. **Invalidar:** tirar o valor do dado capturado pelo malware.
@@ -203,15 +203,15 @@ a senha e matar a sessão**. Essa parte é da organização.
 ## 5. Avaliar o deslocamento
 
 Depois de uma operação, é preciso saber se o crime acabou ou se mudou de lugar. O **deslocamento** (*displacement*)
-ocorre quando o roteiro do crime muda por causa da intervenção (Hutchings; Holt, 2017).
+ocorre quando o roteiro do crime muda por causa da intervenção (Hutchings e Holt, 2017).
 
 Para avaliar o deslocamento, são necessários no mínimo:
-1. **Hipóteses**, formuladas antes de olhar os dados. Exemplos: a operação interrompeu a atividade; os clientes
-   migraram para outra família; a mesma família voltou com outra infraestrutura; nada mudou.
+1. **Hipóteses**, formuladas antes de olhar os dados. Por exemplo, a operação interrompeu a atividade, os clientes
+   migraram para outra família, a mesma família voltou com outra infraestrutura ou nada mudou.
 2. **Indicadores e evidências** para cada hipótese, sempre com a mesma fonte e a mesma regra de contagem antes e
-   depois. Exemplos: amostras e indicadores por família por semana (abuse.ch), ranking de famílias em relatórios
+   depois, como amostras e indicadores por família por semana (abuse.ch), ranking de famílias em relatórios
    periódicos, C2 ativos.
-3. ***Baseline***: a medição de um período anterior suficiente para conhecer a variação normal. Só então se compara
+3. ***Baseline***, a medição de um período anterior suficiente para conhecer a variação normal. Só então se compara
    com a medição posterior.
 
 Conclua em linguagem de estimativa, com o grau de confiança (ver [metodos-cti.md](../aula-01/metodos-cti.md)).

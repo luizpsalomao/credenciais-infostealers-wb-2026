@@ -11,7 +11,7 @@ preocupação central é a OPSEC (ver [etica-opsec.md](../etica-opsec.md)).
 Os operadores desses mercados vigiam quem entra, banem contas suspeitas e, às vezes, investigam os pesquisadores de
 volta. Um IP da universidade num log de acesso, um navegador com o mesmo perfil do dia a dia ou um nome de usuário
 reaproveitado bastam para expor a pessoa e a instituição. Por isso o laboratório *underground* não é o REMnux
-reaproveitado com outro nome: é outra máquina, com outro objetivo.
+reaproveitado com outro nome. É outra máquina, com outro objetivo.
 
 ## Whonix ou Tails
 
@@ -36,14 +36,14 @@ Assim, mesmo que algo na Workstation tente se conectar direto, não há caminho 
 5. **Abra em modo manutenção e instale as atualizações nas duas VMs.**
 6. **Selecione *dynamic resolution*** para a tela da VM acompanhar o tamanho da janela.
 7. **Teste o Tor:** na Workstation, abra o Tor Browser e confirme que a conexão passa pela rede Tor.
-   Acesse https://check.torproject.org: a página deve mostrar *"Congratulations. This browser is configured to use
-   Tor."* Se mostrar outra coisa, não navegue: confira se o Gateway está ligado e conectado.
+   Acesse https://check.torproject.org. A página deve mostrar *"Congratulations. This browser is configured to use
+   Tor."* Se mostrar outra coisa, não navegue e confira se o Gateway está ligado e conectado.
 
 Depois de tudo atualizado e testado, tire um snapshot das duas VMs.
 
 ## Regras
 
-- O Whonix não substitui a autorização: só pesquise ambientes criminosos com requisito formal, autorização e registro
+- O Whonix não substitui a autorização. Só pesquise ambientes criminosos com requisito formal, autorização e registro
   (ver os princípios em [etica-opsec.md](../etica-opsec.md)).
 - Nada de dados pessoais, contas pessoais ou senhas reais dentro da Workstation.
 - Não baixe nem execute arquivos de ambientes criminosos.

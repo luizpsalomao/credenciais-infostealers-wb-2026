@@ -1,15 +1,15 @@
-# Aula 02: Fundamentos, nivelamento, ética e laboratório controlado
+# Aula 02 · Fundamentos, nivelamento, ética e laboratório controlado
 
-26/11/2026 · Técnicas de desarticulação · Módulo 1: Ecossistema underground, vocabulário e análise segura
+03/12/2026 · Técnicas de desarticulação · Módulo 1, Ecossistema underground, vocabulário e análise segura
 
 | Material | Descrição |
 |---|---|
-| [desarticulacao.md](desarticulacao.md) | Guia de consulta: teorias, *chokepoints*, os quatro alvos (infraestrutura, dinheiro, confiança, dano) e a régua do deslocamento, com os casos vistos em aula |
-| [ecossistema-underground.md](ecossistema-underground.md) | Dark web, Tor e *mirrors*; Telegram e moderação; anatomia dos fóruns e ciclo do vendedor |
+| [desarticulacao.md](desarticulacao.md) | Guia de consulta com teorias, *chokepoints*, os quatro alvos (infraestrutura, dinheiro, confiança, dano) e a régua do deslocamento, com os casos vistos em aula |
+| [ecossistema-underground.md](ecossistema-underground.md) | Dark web, Tor e *mirrors*, Telegram e moderação, anatomia dos fóruns e ciclo do vendedor |
 | [etica-opsec.md](etica-opsec.md) | Os oito princípios de pesquisa, os cinco passos da OPSEC e as camadas do CLOAK |
 | [lab/lab-remnux.md](lab/lab-remnux.md) | Montagem do laboratório de análise de malware (VirtualBox + REMnux) |
 | [lab/lab-whonix.md](lab/lab-whonix.md) | Montagem do laboratório de pesquisa *underground* (Whonix) |
-| [atividade-pgp.md](atividade-pgp.md) | Exercício de verificação de identidade com PGP: criação de chave e assinatura, e verificação de comunicados reais via Wayback Machine |
+| [atividade-pgp.md](atividade-pgp.md) | Exercício de verificação de identidade com PGP, com criação de chave e assinatura e verificação de comunicados reais via Wayback Machine |
 | [Glossário](../glossario.md) | Termos da aula |
 | [Referências](../referencias/aula-02.md) | Todas as referências da aula em ABNT, com link |
 
@@ -27,5 +27,5 @@ de novo o ZIP.
    indicadas.
 2. Amostras reais só no laboratório isolado. Os arquivos `.zip` com amostras usam a senha `infected`.
 3. Não executar amostras, não baixar arquivos de ambientes criminosos, não criar contas nem interagir com criminosos.
-4. Não comprar dados nem pagar por acesso: o degrau de pagar não se sobe (ver [etica-opsec.md](etica-opsec.md)).
-5. Não expor dados ou credenciais de terceiros. Compartilhamento em aula: no máximo **TLP:GREEN**.
+4. Não comprar dados nem pagar por acesso, porque o degrau de pagar não se sobe (ver [etica-opsec.md](etica-opsec.md)).
+5. Não expor dados reais e não testar credenciais. Compartilhamento em aula no máximo **TLP:GREEN**.

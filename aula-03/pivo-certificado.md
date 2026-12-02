@@ -1,4 +1,4 @@
-# Guia prático: pivô pelo certificado de assinatura
+# Guia prático · pivô pelo certificado de assinatura
 
 Roteiro para executar junto com a aula, na VM REMnux. Parte do certificado que assina o PuTTY (visto na
 [análise guiada](analise-guiada-putty.md)) e usa o MalwareBazaar para achar outros arquivos assinados pelo mesmo
@@ -13,7 +13,7 @@ certificado, ou por certificados com o mesmo nome de titular.
 
 | Identificador | O que é | Identifica? |
 |---|---|---|
-| Titular (Subject) | O nome gravado no certificado, por exemplo "Simon Tatham" | **Não**: é só texto, qualquer um pode pedir um certificado com esse nome |
+| Titular (Subject) | O nome gravado no certificado, por exemplo "Simon Tatham" | **Não**, é só texto e qualquer um pode pedir um certificado com esse nome |
 | Serial + emissor | O número de série dado pela autoridade certificadora | **Sim**, junto com o emissor |
 | Fingerprint SHA-256 | O hash do certificado | **Sim**, único no mundo |
 | SHA-256 do arquivo | O hash do que foi assinado | Identifica o arquivo |
@@ -30,11 +30,11 @@ chmod +x cert.sh
 ```
 
 O script procura o `.env` na pasta do script, na pasta atual, em `~/Desktop/lab`, `~/lab` e `~/lab/api`. Se estiver em
-outro lugar: `ENV_FILE=/caminho/.env ./cert.sh`.
+outro lugar, com `ENV_FILE=/caminho/.env ./cert.sh`.
 
 ---
 
-## 2. Rodada 1: o certificado do PuTTY
+## 2. Rodada 1, o certificado do PuTTY
 
 ```bash
 ./cert.sh
@@ -54,7 +54,7 @@ que não aparece em nenhuma versão oficial do PuTTY.
 
 ---
 
-## 3. Rodada 2: o serial que destoa
+## 3. Rodada 2, o serial que destoa
 
 Copie o serial suspeito e rode de novo:
 
@@ -63,21 +63,21 @@ Copie o serial suspeito e rode de novo:
 ```
 
 Para cada arquivo assinado, o script mostra o **SHA-256**, as etiquetas do MalwareBazaar e o veredito do VirusTotal
-(detecções e se a assinatura é válida). A chave gratuita do VirusTotal aceita 4 consultas por minuto: o script espera
+(detecções e se a assinatura é válida). A chave gratuita do VirusTotal aceita 4 consultas por minuto, e o script espera
 16 segundos entre uma e outra.
 
-Confira o hash no navegador: https://www.virustotal.com/gui/file/da8cbb4fb4ba7c4fd60729d92b576add36db1a4a33ff260d1669d619d91acc34
+Confira o hash no navegador, em https://www.virustotal.com/gui/file/da8cbb4fb4ba7c4fd60729d92b576add36db1a4a33ff260d1669d619d91acc34
 
 ---
 
 ## 4. O que registrar
 
 - Serial, emissor e período de validade de cada certificado relevante.
-- O arquivo assinado pelo certificado suspeito: nome, SHA-256, detecções e situação da assinatura.
-- A conclusão em linguagem de estimativa. Exemplo da aula: *é provável (confiança moderada) que o certificado
+- O arquivo assinado pelo certificado suspeito, com nome, SHA-256, detecções e situação da assinatura.
+- A conclusão em linguagem de estimativa. No exemplo da aula, *é provável (confiança moderada) que o certificado
   7ddfabe9 tenha sido obtido em nome de Simon Tatham para assinar malware*.
-- O que aumentaria a confiança: confirmar com a autoridade certificadora (Sectigo) se o certificado foi revogado, ou
+- O que aumentaria a confiança seria confirmar com a autoridade certificadora (Sectigo) se o certificado foi revogado, ou
   um comunicado do autor do PuTTY.
 
-> Lição: "assinado por Simon Tatham" não basta. Quem identifica o certificado é o **serial com o emissor**, ou o
+> A lição é que "assinado por Simon Tatham" não basta. Quem identifica o certificado é o **serial com o emissor**, ou o
 > fingerprint.

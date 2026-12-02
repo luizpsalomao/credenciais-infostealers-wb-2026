@@ -5,7 +5,7 @@ Roteiro da Aula 02 (Módulo 1, "Laboratório"), para montar ou refazer em casa.
 ## Por que um laboratório
 
 A análise de malware começa antes de abrir qualquer arquivo, com a escolha de onde ele será aberto. A regra é simples e
-não tem exceção: amostras só entram numa máquina virtual isolada, que pode ser destruída e restaurada a qualquer
+não tem exceção. Amostras só entram numa máquina virtual isolada, que pode ser destruída e restaurada a qualquer
 momento. Mesmo que neste curso ninguém execute nada, um clique duplo errado num arquivo `.bat` ou `.hta` basta para
 infectar a máquina, e um stealer leva as senhas salvas no navegador em segundos. Por isso o computador pessoal do aluno
 nunca recebe uma amostra.
@@ -28,7 +28,7 @@ são máquinas virtuais separadas do computador do dia a dia. Mas eles protegem 
 sua máquina e a sua rede **do arquivo**. O *underground* protege a sua **identidade** de quem está do outro lado. Por
 isso são duas máquinas diferentes. O segundo está em [lab-whonix.md](lab-whonix.md).
 
-Não existe uma arquitetura única: quanto mais a análise se aproxima de executar a amostra, mais peças o laboratório
+Não existe uma arquitetura única. Quanto mais a análise se aproxima de executar a amostra, mais peças o laboratório
 precisa ter. Esta aula adota a montagem mais simples, com uma VM Linux isolada, sem execução de amostras.
 
 ## Passo a passo
@@ -42,7 +42,7 @@ precisa ter. Esta aula adota a montagem mais simples, com uma VM Linux isolada, 
    remnux install
    ```
    O comando atualiza as ferramentas e o sistema e pode demorar. Se pedir senha, use a indicada na página de download.
-5. **Evite compartilhamento** entre a VM e a sua máquina: nas configurações da VM, deixe desativadas as pastas
+5. **Evite compartilhamento** entre a VM e a sua máquina. Nas configurações da VM, deixe desativadas as pastas
    compartilhadas, a área de transferência compartilhada e o arrastar e soltar.
 6. **Instale o osslsigncode**, usado para examinar a assinatura digital de executáveis Windows:
    ```bash
@@ -55,5 +55,5 @@ precisa ter. Esta aula adota a montagem mais simples, com uma VM Linux isolada, 
 
 - Amostras nunca saem da VM, e a sua máquina pessoal ou corporativa nunca recebe uma amostra.
 - Os arquivos `.zip` com amostras usam a senha `infected`. Só extraia dentro da VM.
-- Não execute amostras: o curso trabalha com análise estática e com relatórios de *sandbox* públicas.
+- Não execute amostras. O curso trabalha com análise estática e com relatórios de *sandbox* públicas.
 - Depois de cada sessão, volte ao snapshot limpo.

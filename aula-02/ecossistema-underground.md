@@ -1,4 +1,4 @@
-# Ecossistema *underground*: dark web, Telegram e fóruns
+# Ecossistema *underground*, dark web, Telegram e fóruns
 
 Guia de consulta da Aula 02 (Módulo 1, "Ecossistema underground, vocabulário e análise segura").
 
@@ -12,9 +12,9 @@ Guia de consulta da Aula 02 (Módulo 1, "Ecossistema underground, vocabulário e
 É comum achar que o crime está todo na *deep* ou na *dark web*, mas essa é uma leitura viciada. As camadas são
 definidas por critérios diferentes:
 - **Surface web** e **deep web** se distinguem pela **indexação**. A *surface web* é o que os buscadores indexam. A
-  *deep web* é o que não é indexado: páginas atrás de login, bancos de dados, áreas internas. O seu e-mail está na
+  *deep web* é o que não é indexado, como páginas atrás de login, bancos de dados, áreas internas. O seu e-mail está na
   *deep web*.
-- **Dark web** se define pela **tecnologia**: são serviços que só se acessam com um software específico. A mais
+- **Dark web** se define pela **tecnologia**. São serviços que só se acessam com um software específico. A mais
   acessada é a rede Tor.
 
 ### Tor
@@ -24,7 +24,7 @@ seu provedor, a rede da empresa, o Wi-Fi do café) consegue ver com quem você e
 vê de onde você vem, porque recebe o seu endereço IP. O Tor foi desenhado para separar essas duas informações, de modo
 que ninguém no caminho saiba, ao mesmo tempo, quem é você e com quem você fala.
 
-**A solução: *onion routing*.** O conceito foi publicado em 2004 pela Marinha dos EUA. Ao abrir o Tor Browser, ele
+**A solução é o *onion routing*.** O conceito foi publicado em 2004 pela Marinha dos EUA. Ao abrir o Tor Browser, ele
 escolhe três servidores voluntários da rede, chamados ***relays***, a partir de uma lista pública com alguns milhares
 deles, e monta com eles um circuito. Cada *relay* conhece só o anterior e o seguinte. A estatística pública dos
 *relays* está no [Tor Metrics](https://metrics.torproject.org/).
@@ -47,7 +47,7 @@ servidor.
   com o volume de domínios da internet comum (DNIB).
 - **"Na dark web ninguém é identificado."** Na maioria das vezes, a identificação de um criminoso acontece por erros
   de segurança operacional (OPSEC) ou por outras ações de inteligência. Isso não significa que a rede Tor seja
-  completamente anônima: existe o *traffic correlation attack*, que compara o tráfego que entra e o que sai da rede
+  completamente anônima, porque existe o *traffic correlation attack*, que compara o tráfego que entra e o que sai da rede
   para ligar as duas pontas.
 
 ### *Mirrors*
@@ -59,7 +59,7 @@ de *download*. Na dark web, pode representar:
 - **golpe:** um *mirror* falso que imita o original para roubar credenciais ou dinheiro.
 
 Fóruns publicam listas de "endereços oficiais", às vezes assinadas com PGP. Essas listas não garantem que quem as
-publica hoje é o mesmo administrador de antes: o [exercício de PGP](atividade-pgp.md) mostra o que uma assinatura
+publica hoje é o mesmo administrador de antes. O [exercício de PGP](atividade-pgp.md) mostra o que uma assinatura
 prova e o que ela não prova. O [RansomLook](https://www.ransomlook.io/urls) é um exemplo de índice público que
 acompanha endereços de sites de grupos criminosos.
 
@@ -67,7 +67,7 @@ acompanha endereços de sites de grupos criminosos.
 
 Quem compra um log avulso, uma *combolist* ou o acesso a uma "*cloud* de logs" é, em geral, um comprador de massa e
 pouco técnico, que quer rapidez e usa o celular. Exigir dele o Tor Browser reduz as vendas. A Kaspersky resume a
-divisão de trabalho que resulta disso: o Telegram favorece produtos de alto volume, baixo preço e baixa
+divisão de trabalho que resulta disso. O Telegram favorece produtos de alto volume, baixo preço e baixa
 qualificação, enquanto os negócios de alto valor, como informações sobre vulnerabilidades *zero-day*, continuam em
 fóruns fechados por reputação.
 
@@ -148,7 +148,7 @@ monitoramento depende da necessidade da organização:
 - **Corpo:** as categorias, como publicação de *stealer logs*, de corretores de acesso (IABs) e de softwares e
   serviços em geral.
 - **Rodapé:** estatísticas do fórum e, muitas vezes, um botão de contato que leva à página da equipe (em fóruns MyBB, o
-  *endpoint* `showteam.php`). É uma área relevante para OSINT: quando disponível, identifica os administradores num
+  *endpoint* `showteam.php`). É uma área relevante para OSINT, porque, quando disponível,, identifica os administradores num
   único passo.
 
 Muitos fóruns usam MyBB ou XenForo como plataforma, e também Invision, Discourse e phpBB. Saber qual é a plataforma
@@ -160,7 +160,7 @@ ajuda a mapear minimamente usuários e administradores.
   reputação de um usuário.
 - ***Escrow*:** a reputação diz quem provavelmente é honesto, mas não protege uma transação específica. Para isso
   existe o *escrow*, o depósito de garantia em que um terceiro de confiança segura o dinheiro até a entrega ser
-  confirmada. Quem já comprou num *marketplace* legítimo conhece o princípio: a plataforma retém o pagamento e só o
+  confirmada. Quem já comprou num *marketplace* legítimo conhece o princípio. A plataforma retém o pagamento e só o
   libera ao vendedor quando o comprador confirma o recebimento. Nos fóruns de língua russa, quem faz esse papel é o
   ***guarantor***.
 - ***Arbitration*:** todo fórum relevante tem uma sala de arbitragem, e o procedimento lembra um processo comum. Quem

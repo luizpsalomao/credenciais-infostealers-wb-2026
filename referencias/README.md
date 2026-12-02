@@ -1,7 +1,7 @@
 # Referências
 
 Referências de cada aula em ABNT, com link para o documento original (artigo, relatório, comunicado ou página
-oficial). PDFs de terceiros não são redistribuídos aqui; use os links.
+oficial). PDFs de terceiros não são redistribuídos aqui, use os links.
 
 | Aula | Arquivo |
 |---|---|
