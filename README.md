@@ -31,10 +31,6 @@ Veja também o [glossário](glossario.md) · [referências](referencias/) · [í
 Este material tem finalidade **educacional, defensiva e investigativa**. Não autoriza nem orienta a criação, a
 disseminação ou a operação de malware, nem a interação com sistemas ou dados de terceiros sem autorização.
 
-## Direitos
-
-_Pendente de definição com a WB Educação._
-
 ## Autor
 
 Luiz Eduardo Paes Salomão · [LinkedIn](https://br.linkedin.com/in/luiz-eduardo-paes)
