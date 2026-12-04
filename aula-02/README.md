@@ -7,17 +7,16 @@
 | [desarticulacao.md](desarticulacao.md) | Guia de consulta com teorias, *chokepoints*, os quatro alvos (infraestrutura, dinheiro, confiança, dano) e a régua do deslocamento, com os casos vistos em aula |
 | [ecossistema-underground.md](ecossistema-underground.md) | Dark web, Tor e *mirrors*, Telegram e moderação, anatomia dos fóruns e ciclo do vendedor |
 | [etica-opsec.md](etica-opsec.md) | Os oito princípios de pesquisa, os cinco passos da OPSEC e as camadas do CLOAK |
-| [lab/lab-remnux.md](lab/lab-remnux.md) | **Comece por aqui.** Laboratório 1, VirtualBox e REMnux, passo a passo com prints. Pronto até a Aula 03 (10/12) |
-| [lab/lab-whonix.md](lab/lab-whonix.md) | Laboratório 2, Whonix, passo a passo com prints |
+| [lab/](lab/README.md) | **Laboratório, comece por aqui.** Para que serve cada laboratório, termos técnicos explicados, preparo do computador e cuidados gerais, com os guias passo a passo do [REMnux](lab/lab-remnux.md) (pronto até a Aula 03, 10/12) e do [Whonix](lab/lab-whonix.md) |
 | [atividade-pgp.md](atividade-pgp.md) | Exercício de verificação de identidade com PGP, com criação de chave e assinatura e verificação de comunicados reais via Wayback Machine |
 | [Glossário](../glossario.md) | Termos da aula |
 | [Referências](../referencias/aula-02.md) | Todas as referências da aula em ABNT, com link |
 
 ## Antes de começar
 
-A montagem foi demonstrada em aula e fica para casa. Monte primeiro o [REMnux](lab/lab-remnux.md) e depois o
-[Whonix](lab/lab-whonix.md), antes de fazer o exercício de PGP. O REMnux precisa estar pronto até a Aula 03 (10/12). A segunda parte do exercício é feita na
-Whonix-Workstation.
+A montagem foi demonstrada em aula e fica para casa. Comece pela [página do laboratório](lab/README.md), que explica
+o propósito de cada um e indica a ordem, primeiro o REMnux e depois o Whonix. O REMnux precisa estar pronto até a
+Aula 03 (10/12). O exercício de PGP vem depois, e a segunda parte dele é feita na Whonix-Workstation.
 
 Para atualizar o repositório, rode `git pull` dentro da pasta (ver [aula-01/README.md](../aula-01/README.md)) ou baixe
 de novo o ZIP.

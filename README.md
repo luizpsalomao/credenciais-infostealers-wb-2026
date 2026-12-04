@@ -22,7 +22,7 @@ Veja também o [glossário](glossario.md) · [referências](referencias/) · [í
 
 - **Amostras reais de malware**, quando usadas, ficam **somente** na pasta `amostras/` da aula (lista em [amostras.md](amostras.md)), em `.zip` **protegido por
   senha**, acompanhadas de um `LEIA-ME` com hash, origem e instruções. Manipule-as **apenas** dentro do laboratório
-  isolado descrito na Aula 02. Nunca as extraia na sua máquina pessoal ou corporativa.
+  isolado [descrito na Aula 02](aula-02/lab/README.md). Nunca as extraia na sua máquina pessoal ou corporativa.
 - **Stealer logs** usados nas atividades são **simulados**, e todos os dados são fictícios. Cada pasta de log simulado
   traz essa indicação.
 
