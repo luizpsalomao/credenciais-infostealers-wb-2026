@@ -1,12 +1,12 @@
-# Laboratório 1 · REMnux no VirtualBox
+# Laboratório do curso · REMnux no VirtualBox
 
 Guia clique a clique para montar o laboratório de análise de malware. Não é preciso ter experiência com Linux nem com
 máquinas virtuais. Siga os passos na ordem e confira cada print.
 
 - **Antes.** Leia a [página do laboratório](README.md) e faça a checagem "Prepare o computador".
 - **Tempo.** Cerca de uma hora, quase toda esperando download e atualização.
-- **Prazo.** Pronto até a **Aula 03 (10/12)**, porque a análise guiada daquela aula é feita nele.
-- **Depois.** Monte o [Laboratório 2 (Whonix)](lab-whonix.md).
+- **Prazo.** Pronto até a **Aula 03 (10/12)**, porque o exercício de PGP da Aula 02 e a análise guiada da Aula 03 são
+  feitos nele.
 
 ## Para que serve
 
@@ -22,8 +22,8 @@ numa análise **dinâmica**, em que o malware é posto para rodar e observado, e
 sandboxes públicas.
 
 A VM sai para a internet em modo **NAT** (o padrão do VirtualBox), para baixar ferramentas e consultar serviços de
-análise. Não há anonimato nesse modo, por isso o REMnux não é usado para visitar ambientes criminosos. Para isso existe o
-Laboratório 2.
+análise. Não há anonimato nesse modo, por isso o REMnux não é usado para visitar ambientes criminosos. Esse papel é do
+[Whonix](lab-whonix.md), um guia opcional no curso.
 
 ## Passo 1 · Instale o VirtualBox
 
@@ -57,8 +57,8 @@ precisa instalar o Linux do zero.
 
 ![Página de download do REMnux](img/02_remnux_download.webp)
 
-O arquivo se chama `remnux-noble-amd64-virtualbox.ova` e tem cerca de 8 GB. Enquanto ele baixa, você já pode adiantar o
-download do [Laboratório 2](lab-whonix.md).
+O arquivo se chama `remnux-noble-amd64-virtualbox.ova` e tem cerca de 8 GB. O download pode levar um bom tempo, e você
+pode seguir lendo o guia enquanto espera.
 
 ## Passo 3 · Importe o REMnux no VirtualBox
 
@@ -142,7 +142,33 @@ sudo apt install osslsigncode
 
 **Deu certo se**, ao digitar `osslsigncode --version` e apertar `Enter`, aparece um número de versão.
 
-## Passo 7 · Tire o snapshot "Limpa"
+## Passo 7 · Confira as ferramentas do curso
+
+Este passo confere, de uma vez, se todas as ferramentas usadas nas Aulas 02 e 03 estão no REMnux, e instala sozinho as
+que faltarem. Ele baixa do repositório do curso o script [preparar-remnux.sh](preparar-remnux.sh) e o executa. Pode ser
+rodado quantas vezes quiser, porque o que já está instalado não é mexido.
+
+1. No terminal (a linha começando com `remnux@remnux`), copie o comando abaixo inteiro, cole no terminal com
+   `Ctrl + Shift + V` e aperte `Enter`. É uma linha só.
+
+```bash
+curl -LO https://raw.githubusercontent.com/luizpsalomao/credenciais-infostealers-wb-2026/main/aula-02/lab/preparar-remnux.sh && bash preparar-remnux.sh
+```
+
+2. Se pedir senha, é `malware`.
+3. Leia o resultado. Cada ferramenta aparece com **OK** (verde) ou **FALTA** (vermelho), e o que faltava é instalado na
+   hora e conferido de novo.
+
+| O script termina com | O que fazer |
+|---|---|
+| **Tudo pronto.** | Siga para o Passo 8. |
+| **Faltam ferramentas do próprio REMnux** | Algumas ferramentas (`diec`, `floss`, `pedump`) só vêm com o REMnux. Rode `sudo remnux install` (Passo 5) e depois o script de novo. |
+| **Não consegui instalar tudo** | Confira a internet da VM e rode de novo. Se continuar, leve um print da tela para a próxima aula. |
+
+O `curl -LO` baixa o arquivo, e o `bash` executa. Antes de rodar, você pode ler o que o script faz abrindo o link
+[preparar-remnux.sh](preparar-remnux.sh) no GitHub. É um bom hábito com qualquer script baixado da internet.
+
+## Passo 8 · Tire o snapshot "Limpa"
 
 O snapshot é uma foto da VM. Agora ela está pronta e ainda não recebeu nenhuma amostra, e é esse estado que vamos
 guardar. Depois de cada análise, você volta para ele, e tudo o que entrou na VM desaparece.
@@ -159,6 +185,7 @@ guardar. Depois de cada análise, você volta para ele, e tudo o que entrou na V
 
 - [ ] O REMnux liga e o `remnux install` terminou.
 - [ ] O `osslsigncode --version` mostra um número.
+- [ ] O `preparar-remnux.sh` termina com **Tudo pronto**.
 - [ ] Área de transferência e arrastar e soltar estão desabilitados, e não há pasta compartilhada.
 - [ ] Existe um snapshot chamado **Limpa**.
 

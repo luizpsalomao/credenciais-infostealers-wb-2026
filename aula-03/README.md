@@ -17,7 +17,9 @@ aquisição e distribuição
 
 ## Antes de começar
 
-- Laboratório **REMnux** montado e com snapshot limpo ([aula-02/lab/lab-remnux.md](../aula-02/lab/lab-remnux.md)).
+- Laboratório **REMnux** montado e com snapshot limpo ([aula-02/lab/lab-remnux.md](../aula-02/lab/lab-remnux.md)). Para
+  conferir e instalar de uma vez as ferramentas da aula, rode no REMnux o comando do Passo 7 do guia
+  ([preparar-remnux.sh](../aula-02/lab/preparar-remnux.sh)).
 - Contas gratuitas criadas no abuse.ch, Triage e VirusTotal (passo a passo em [amostras-e-sandboxes.md](amostras-e-sandboxes.md)).
   Filescan e Hybrid Analysis são opcionais.
 - Atualize o repositório com `git pull` (ou baixe o ZIP de novo) e copie a pasta `ferramentas/` para `~/Desktop/lab`

@@ -6,8 +6,8 @@ Atividade da Aula 02 (Módulo 1, "Laboratório"), para refazer em casa.
 cria um par de chaves com pseudônimo e assina uma mensagem. Na segunda, verifica comunicados reais assinados pelo
 administrador de um fórum criminoso, usando cópias arquivadas no Wayback Machine.
 
-**Ferramenta:** GnuPG (`gpg`), já instalado na Whonix-Workstation (ver [lab/lab-whonix.md](lab/lab-whonix.md)). A
-primeira parte também funciona no REMnux.
+**Ferramenta:** GnuPG (`gpg`) no REMnux (ver [lab/lab-remnux.md](lab/lab-remnux.md)). O `gpg` e o `curl` já vêm no
+REMnux, e o script do Passo 7 do guia confere os dois.
 
 **Tempo estimado:** 20 a 30 minutos.
 
@@ -82,9 +82,16 @@ assina. Se ele deixa de ser atualizado, ou muda de assinatura, a comunidade ente
    mkdir darkforums
    cd darkforums
    ```
-2. Salve os artefatos. Abra cada link da tabela no Tor Browser, copie o texto inteiro (das linhas `-----BEGIN` até
-   `-----END`, inclusive) e cole no editor de texto FeatherPad. Salve na pasta `darkforums` com o nome indicado na
-   tabela.
+2. Baixe os três artefatos direto do Wayback Machine. Copie os três comandos abaixo, cole no terminal com
+   `Ctrl + Shift + V` e aperte `Enter`:
+   ```bash
+   curl -sL --compressed -o chave_knox.asc "https://web.archive.org/web/20261025124546id_/https://knox.hn/pgp.asc"
+   curl -sL --compressed -o comunicado_2026.asc "https://web.archive.org/web/20261025124546id_/https://knox.hn/signed.asc"
+   curl -sL --compressed -o canary_2024.asc "https://web.archive.org/web/20240927173059id_/https://darkforums.st/canary.txt"
+   ```
+   O `id_` no meio do link pede ao Wayback o arquivo original, sem a barra do Internet Archive, e o `-o` dá o nome do
+   arquivo. Confira com `head -3 *.asc`. Cada arquivo precisa começar com uma linha `-----BEGIN PGP`. Se quiser ver
+   as páginas como o professor mostrou, abra os links da tabela no navegador.
 3. Crie um chaveiro separado e importe a chave. O chaveiro separado evita misturar a chave de um terceiro com as suas:
    ```bash
    mkdir -m 700 chaveiro
@@ -124,7 +131,7 @@ Copie de novo. Se aparecer `No public key`, a importação do passo 3 falhou ou 
 
 ## Regras
 
-- Faça a Parte 2 na Whonix-Workstation, nunca na sua máquina pessoal ou corporativa.
+- Faça o exercício no REMnux, nunca na sua máquina pessoal ou corporativa.
 - Use só as cópias do Wayback Machine listadas acima. Não acesse os domínios originais, não crie conta e não clique em
   links contidos nos comunicados.
 - Não importe a chave do terceiro no seu chaveiro principal. Use sempre o `--homedir chaveiro`.

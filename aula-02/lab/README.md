@@ -1,13 +1,15 @@
 # Laboratório do curso · comece por aqui
 
-Nesta pasta estão os guias para montar, no seu computador, os dois laboratórios usados no curso. A montagem foi
-demonstrada na Aula 02 e fica para casa. Esta página explica **para que serve cada laboratório**, os **termos técnicos**
-que aparecem nos guias e os **cuidados** que valem para os dois. Leia antes de começar, leva uns dez minutos.
+Nesta pasta estão os guias para montar, no seu computador, o laboratório do curso. A montagem foi demonstrada na
+Aula 02 e fica para casa. Esta página explica **para que serve cada laboratório**, os **termos técnicos** que aparecem nos
+guias e os **cuidados** que valem sempre. Leia antes de começar, leva uns dez minutos.
 
-| Ordem | Guia | Tempo | Prazo |
+**No curso, tudo é feito no REMnux**, inclusive o exercício de PGP. O guia do Whonix fica como complemento opcional.
+
+| Guia | Para quê | Tempo | Prazo |
 |---|---|---|---|
-| 1 | [Laboratório 1 · REMnux](lab-remnux.md), para análise de malware | cerca de 1 hora | pronto até a **Aula 03 (10/12)** |
-| 2 | [Laboratório 2 · Whonix](lab-whonix.md), para pesquisa *underground* | cerca de 40 minutos | antes da parte 2 do [exercício de PGP](../atividade-pgp.md) |
+| [REMnux](lab-remnux.md) | **Obrigatório.** Análise de malware, exercício de PGP (Aula 02) e análise guiada (Aula 03). O Passo 7 confere e instala todas as ferramentas das Aulas 02 e 03 com um comando | cerca de 1 hora | pronto até a **Aula 03 (10/12)** |
+| [Whonix](lab-whonix.md) | **Opcional.** Pesquisa *underground* com OPSEC, para quem quiser montar o ambiente usado em investigações reais | cerca de 40 minutos | sem prazo |
 
 ## Por que montar um laboratório
 
@@ -22,10 +24,10 @@ uma máquina à parte, que pode ser descartada e restaurada a qualquer momento. 
 
 ## Dois laboratórios, dois objetivos
 
-Os dois laboratórios são máquinas virtuais separadas do seu dia a dia, mas **protegem coisas opostas**. Por isso o curso
-usa dois, e não um só reaproveitado.
+Na pesquisa de verdade existem dois tipos de laboratório. Os dois são máquinas virtuais separadas do seu dia a dia, mas
+**protegem coisas opostas**, e por isso um não substitui o outro.
 
-| Aspecto | Laboratório 1 · malware | Laboratório 2 · *underground* |
+| Aspecto | Laboratório de malware | Laboratório *underground* |
 |---|---|---|
 | O que protege | O seu computador e a sua rede, contra a amostra | A identidade do pesquisador, contra quem está sendo observado |
 | Ameaça principal | Abrir a amostra sem querer, a amostra escapar da VM, o tráfego do malware sair pela rede | Vazar o IP real, contas e hábitos que ligam a pesquisa à pessoa |
@@ -33,15 +35,19 @@ usa dois, e não um só reaproveitado.
 | Como sai para a internet | NAT, sem anonimato | Tudo pelo Tor |
 | O que entra nele | Amostras, sempre em `.zip` com senha | Navegação e anotações, nunca arquivos para abrir |
 
-**Laboratório 1 (REMnux).** É onde as amostras são abertas para análise. No curso a análise é **estática**, ou seja, o
+**Laboratório de malware (REMnux).** É onde as amostras são abertas para análise. No curso a análise é **estática**, ou seja, o
 arquivo é examinado por dentro (textos, assinatura, estrutura) sem ser executado. O REMnux é um Linux, e isso é uma
 vantagem. As amostras são feitas para Windows, então dentro de um Linux um `.exe` é só um arquivo inerte, que não roda nem
 com clique duplo. As ferramentas de análise estática também são gratuitas e já vêm instaladas.
 
-**Laboratório 2 (Whonix).** É de onde o pesquisador visita fóruns, mercados e canais. A preocupação aqui não é o malware, é
+**Laboratório *underground* (Whonix).** É de onde o pesquisador visita fóruns, mercados e canais. A preocupação aqui não é o malware, é
 a **OPSEC** (*operations security*), cuidar para que nada do que você faz revele quem você é. Todo o tráfego passa pelo Tor,
-e o sistema foi montado para que nenhum programa consiga sair por fora dele. Nesta etapa do curso o Whonix só é montado e
-testado.
+e o sistema foi montado para que nenhum programa consiga sair por fora dele.
+
+**Por que o curso usa só o REMnux.** Os exercícios nunca acessam ambientes criminosos. Quando é preciso ver um comunicado
+ou uma chave publicada num fórum, o curso usa a cópia guardada no Wayback Machine (Internet Archive), que é um site comum.
+Assim o REMnux basta, e o Whonix fica para quem quiser praticar a montagem do ambiente usado em investigações reais,
+sempre com autorização.
 
 ## Termos que aparecem nos guias
 
@@ -83,8 +89,9 @@ Faça esta checagem uma vez, antes do primeiro guia.
 **Use o computador pessoal.** Em computador da empresa, só com autorização da TI, porque a instalação de programas de
 virtualização costuma ser bloqueada.
 
-**Espaço e memória.** Reserve cerca de **40 GB livres** em disco para os dois laboratórios. Com 8 GB de memória dá para
-fazer o curso, ligando um laboratório de cada vez e fechando os outros programas. Com 16 GB fica confortável.
+**Espaço e memória.** Reserve cerca de **30 GB livres** em disco para o REMnux (e mais uns 10 GB se for montar o Whonix).
+Com 8 GB de memória dá para fazer o curso, fechando os outros programas enquanto a VM estiver ligada. Com 16 GB fica
+confortável.
 
 **Virtualização ligada (Windows).**
 
@@ -106,7 +113,7 @@ tela e fale com o professor.
 
 ## Cuidados gerais
 
-Valem para os dois laboratórios.
+Valem para qualquer laboratório.
 
 1. **Use o VirtualBox.** É gratuito, roda em Windows, Mac Intel e Linux, e é nele que os guias e os prints foram feitos.
 2. **Mantenha o VirtualBox atualizado.** Falhas que deixam um programa "escapar" da VM para o computador existem e são
@@ -117,7 +124,8 @@ Valem para os dois laboratórios.
    pastas compartilhadas ficam desligados. São os caminhos por onde um arquivo sairia da VM.
 5. **Não repasse dispositivos USB.** O menu **Dispositivos → USB** da VM permite ligar um pendrive direto nela. Não faça
    isso. Um pendrive que passou pelo laboratório pode levar uma amostra para fora.
-6. **Ligue um laboratório de cada vez.** Por memória e por separação. O REMnux e o Whonix nunca ficam ligados juntos.
+6. **Ligue um laboratório de cada vez.** Se montar também o Whonix, ele e o REMnux nunca ficam ligados juntos, por memória
+   e por separação.
 
 ## Regras de ética e segurança
 

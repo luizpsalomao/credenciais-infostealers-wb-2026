@@ -77,7 +77,7 @@ estão organizadas em disciplinas.
 - *Practice discipline:* utilize uma conta não sensível para praticar OPSEC.
 - *Situational Awareness.* Não use software pirata, evite sites desconhecidos e seja cético.
 
-A montagem do laboratório que coloca essas camadas em prática está em [lab/lab-whonix.md](lab/lab-whonix.md).
+A montagem do laboratório que coloca essas camadas em prática está em [lab/lab-whonix.md](lab/lab-whonix.md) (opcional no curso).
 
 ## Referências
 

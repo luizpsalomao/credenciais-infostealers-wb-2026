@@ -1,12 +1,13 @@
-# Laboratório 2 · Whonix no VirtualBox
+# Laboratório opcional · Whonix no VirtualBox
 
-Guia clique a clique para montar o laboratório de pesquisa *underground*. Faça depois do [Laboratório 1](lab-remnux.md),
-porque o VirtualBox já estará instalado e você já terá visto como importar uma VM.
+> **Este guia é opcional.** No curso, todos os exercícios são feitos no [REMnux](lab-remnux.md), inclusive o de PGP. O
+> Whonix fica para quem quiser montar o ambiente usado em pesquisas *underground* reais.
+
+Guia clique a clique para montar o laboratório de pesquisa *underground*. Faça depois do [REMnux](lab-remnux.md), porque o
+VirtualBox já estará instalado e você já terá visto como importar uma VM.
 
 - **Antes.** Leia a [página do laboratório](README.md), principalmente o que é Tor e OPSEC.
 - **Tempo.** Cerca de 40 minutos.
-- **Nesta etapa.** O Whonix só é montado e testado. Ele é usado na segunda parte do [exercício de PGP](../atividade-pgp.md)
-  e nas aulas seguintes.
 
 ## Para que serve
 
@@ -126,7 +127,7 @@ a página.
 
 ## Passo 7 · Tire um snapshot das duas VMs
 
-Como no Laboratório 1, guarde o estado limpo. Em cada VM, clique em **Máquina → Criar Snapshot**, digite o nome `Limpa` e
+Como no REMnux, guarde o estado limpo. Em cada VM, clique em **Máquina → Criar Snapshot**, digite o nome `Limpa` e
 clique em **OK**.
 
 ## Pronto quando

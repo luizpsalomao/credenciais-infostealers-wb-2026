@@ -105,5 +105,5 @@ Termos novos entram a cada aula.
 | **VHUMINT** | Inteligência humana conduzida em ambientes virtuais (fóruns, aplicativos de mensagens, redes sociais), com interação direta com pessoas. Exige autorização e protocolo; não é praticada no curso. | 01 |
 | **Vírus** | Malware que infecta outros programas ou arquivos, inserindo cópias de si mesmo, e depende de execução humana para se espalhar. A infecção de outro programa é o que o distingue das demais categorias (Cohen, 1987). | 01 |
 | **Warrant canary** | Aviso publicado periodicamente, em geral assinado com PGP, para dizer que o serviço segue sob controle de quem o assina. Se deixa de ser atualizado ou muda de assinatura, a comunidade entende que algo aconteceu. | 02 |
-| **Whonix** | Sistema com duas máquinas virtuais: o *Gateway*, que se conecta ao Tor, e a *Workstation*, que só sai para a internet pelo *Gateway*. No curso, é o laboratório de pesquisa *underground*. | 02 |
+| **Whonix** | Sistema com duas máquinas virtuais: o *Gateway*, que se conecta ao Tor, e a *Workstation*, que só sai para a internet pelo *Gateway*. No curso, é o laboratório opcional de pesquisa *underground*. | 02 |
 | **Worm** | Malware que se replica e se propaga sozinho entre computadores, em geral explorando vulnerabilidades de rede, sem precisar infectar outro programa. Exemplo histórico: Morris Worm (1988). | 01 |

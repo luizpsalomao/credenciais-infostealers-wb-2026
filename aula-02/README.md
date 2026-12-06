@@ -7,16 +7,16 @@
 | [desarticulacao.md](desarticulacao.md) | Guia de consulta com teorias, *chokepoints*, os quatro alvos (infraestrutura, dinheiro, confiança, dano) e a régua do deslocamento, com os casos vistos em aula |
 | [ecossistema-underground.md](ecossistema-underground.md) | Dark web, Tor e *mirrors*, Telegram e moderação, anatomia dos fóruns e ciclo do vendedor |
 | [etica-opsec.md](etica-opsec.md) | Os oito princípios de pesquisa, os cinco passos da OPSEC e as camadas do CLOAK |
-| [lab/](lab/README.md) | **Laboratório, comece por aqui.** Para que serve cada laboratório, termos técnicos explicados, preparo do computador e cuidados gerais, com os guias passo a passo do [REMnux](lab/lab-remnux.md) (pronto até a Aula 03, 10/12) e do [Whonix](lab/lab-whonix.md) |
+| [lab/](lab/README.md) | **Laboratório, comece por aqui.** Para que serve cada laboratório, termos técnicos explicados, preparo do computador e cuidados gerais, com o guia passo a passo do [REMnux](lab/lab-remnux.md) (pronto até a Aula 03, 10/12), o comando que confere as ferramentas das Aulas 02 e 03 e o guia opcional do [Whonix](lab/lab-whonix.md) |
 | [atividade-pgp.md](atividade-pgp.md) | Exercício de verificação de identidade com PGP, com criação de chave e assinatura e verificação de comunicados reais via Wayback Machine |
 | [Glossário](../glossario.md) | Termos da aula |
 | [Referências](../referencias/aula-02.md) | Todas as referências da aula em ABNT, com link |
 
 ## Antes de começar
 
-A montagem foi demonstrada em aula e fica para casa. Comece pela [página do laboratório](lab/README.md), que explica
-o propósito de cada um e indica a ordem, primeiro o REMnux e depois o Whonix. O REMnux precisa estar pronto até a
-Aula 03 (10/12). O exercício de PGP vem depois, e a segunda parte dele é feita na Whonix-Workstation.
+A montagem foi demonstrada em aula e fica para casa. Comece pela [página do laboratório](lab/README.md) e monte o
+[REMnux](lab/lab-remnux.md), que precisa estar pronto até a Aula 03 (10/12). O exercício de PGP é feito inteiro no REMnux.
+O Whonix é opcional.
 
 Para atualizar o repositório, rode `git pull` dentro da pasta (ver [aula-01/README.md](../aula-01/README.md)) ou baixe
 de novo o ZIP.
