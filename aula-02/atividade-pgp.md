@@ -44,7 +44,7 @@ administrador ou vendedor.
    gpg --armor --export-secret-keys <FINGERPRINT> > private.asc
    ```
    O `public.asc` é o que você divulgaria. O `private.asc` é a sua chave privada, e quem tiver esse arquivo (e a senha)
-   assina em seu nome. Guarde-o só no laboratório e apague-o ao fim do exercício.
+   assina em seu nome. Guarde-o só no laboratório e apague-o ao fim do exercício (ver "Ao terminar").
 5. Assine uma mensagem:
    ```bash
    echo "Coleta do dia 06/11 encerrada. Analista07." > aviso.txt
@@ -129,10 +129,53 @@ Copie de novo. Se aparecer `No public key`, a importação do passo 3 falhou ou 
 - Hipóteses alternativas. O que mudaria na sua conclusão se a chave tivesse sido copiada, vendida ou apreendida? Relacione
   com o caso "qual é o fórum verdadeiro?" visto no bloco de desarticulação (ver [desarticulacao.md](desarticulacao.md)).
 
+## Ao terminar · apague as chaves
+
+A chave do Analista07 foi criada só para o exercício e não deve ficar no laboratório. O `gpg` exige uma ordem, **primeiro a
+chave privada, depois a pública**. Se você tentar apagar a pública antes, ele recusa com a mensagem `there is a secret key
+for public key` e pede para usar `--delete-secret-keys` primeiro.
+
+1. Volte à pasta onde fez a Parte 1 e confira o *fingerprint* da chave:
+   ```bash
+   gpg --list-secret-keys
+   ```
+2. Apague a **chave privada**, trocando `<FINGERPRINT>` pelo *fingerprint* anotado:
+   ```bash
+   gpg --delete-secret-keys <FINGERPRINT>
+   ```
+   O `gpg` pergunta duas vezes se você tem certeza (`Delete this key from the keyring?` e `This is a secret key! - really
+   delete?`). Responda `y` e aperte `Enter` nas duas. Em seguida pode abrir uma janela pedindo confirmação, e aí é só
+   clicar em **Delete key**.
+3. Apague a **chave pública**:
+   ```bash
+   gpg --delete-keys <FINGERPRINT>
+   ```
+   Responda `y` e aperte `Enter`.
+4. Apague o certificado de revogação, que o `gpg` gravou sozinho ao criar a chave, e os arquivos exportados e assinados
+   da Parte 1:
+   ```bash
+   rm ~/.gnupg/openpgp-revocs.d/<FINGERPRINT>.rev
+   rm private.asc public.asc aviso.txt aviso.txt.asc
+   ```
+5. Confira. Os dois comandos abaixo não podem mostrar mais a chave do Analista07:
+   ```bash
+   gpg --list-secret-keys
+   gpg --list-keys
+   ```
+6. A chave do Knox ficou só no chaveiro separado da Parte 2, dentro da pasta `darkforums`. Para apagá-la, junto com os
+   artefatos baixados, saia da pasta e apague-a inteira:
+   ```bash
+   cd ..
+   rm -r darkforums
+   ```
+
+Se você usa o snapshot **Limpa**, restaurá-lo também apaga tudo isso. Mesmo assim, faça os passos acima, porque são os
+mesmos que você usaria numa máquina de trabalho, onde não há snapshot para voltar.
+
 ## Regras
 
 - Faça o exercício no REMnux, nunca na sua máquina pessoal ou corporativa.
 - Use só as cópias do Wayback Machine listadas acima. Não acesse os domínios originais, não crie conta e não clique em
   links contidos nos comunicados.
 - Não importe a chave do terceiro no seu chaveiro principal. Use sempre o `--homedir chaveiro`.
-- Ao terminar, apague o `private.asc` da Parte 1.
+- Ao terminar, apague as chaves e os arquivos do exercício (ver "Ao terminar").
