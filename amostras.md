@@ -7,6 +7,7 @@
 
 | Aula | Amostra | Tipo | Família / papel | SHA-256 do conteúdo | Zip | Guia |
 |---|---|---|---|---|---|---|
+| 03 | `redline.exe` | executável .NET de 64 bits | RedLine Stealer (Metastealer), comparação lado a lado com o PuTTY | `f7856dc0d9a74e8bccfc47b55b24fe170f568b87feb7a8cb9c54fd81eee0f68d` | [aula-03/amostras](aula-03/amostras/LEIA-ME.md) | [analise-guiada-putty.md](aula-03/analise-guiada-putty.md) |
 | 03 | `setup2.ps1` | script PowerShell | loader entregue por ClickFix | `89a5b3649ae6a64529731be665941ef5656a964ae91f9e52a265b3fc30f7310c` | [aula-03/amostras](aula-03/amostras/LEIA-ME.md) | [lendo-o-setup2.md](aula-03/lendo-o-setup2.md) |
 | 04 | `adobe-updater.hta` | aplicativo HTML (HTA) | primeiro estágio; Amadey segundo o MalwareBazaar | `7c0706ae79f3245afd7a6d3bdb81a38a7c91d9cd6a55584e480774a31088edfa` | [aula-04/amostras](aula-04/amostras/LEIA-ME.md) | no LEIA-ME |
 
