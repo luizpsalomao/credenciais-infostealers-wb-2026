@@ -44,7 +44,7 @@ administrador ou vendedor.
    gpg --armor --export-secret-keys <FINGERPRINT> > private.asc
    ```
    O `public.asc` é o que você divulgaria. O `private.asc` é a sua chave privada, e quem tiver esse arquivo (e a senha)
-   assina em seu nome. Guarde-o só no laboratório e apague-o ao fim do exercício (ver "Ao terminar").
+   assina em seu nome. Guarde-o só no laboratório e apague-o no passo 7.
 5. Assine uma mensagem:
    ```bash
    echo "Coleta do dia 06/11 encerrada. Analista07." > aviso.txt
@@ -61,6 +61,14 @@ administrador ou vendedor.
 
 **Teste extra (opcional):** abra o `aviso.txt.asc`, troque uma palavra da mensagem, salve e rode o passo 6 de novo. O
 resultado passa a ser `BAD signature`, porque qualquer alteração no texto invalida a assinatura.
+
+7. Apague as chaves do Analista07. Primeiro a **privada**, depois a **pública** (o `gpg` não apaga a pública enquanto a
+   privada existir). Responda `y` e aperte `Enter` quando ele pedir confirmação.
+   ```bash
+   gpg --delete-secret-keys Analista07
+   gpg --delete-keys Analista07
+   rm private.asc
+   ```
 
 ## Parte 2 · Verificação de assinatura PGP
 
@@ -129,21 +137,10 @@ Copie de novo. Se aparecer `No public key`, a importação do passo 3 falhou ou 
 - Hipóteses alternativas. O que mudaria na sua conclusão se a chave tivesse sido copiada, vendida ou apreendida? Relacione
   com o caso "qual é o fórum verdadeiro?" visto no bloco de desarticulação (ver [desarticulacao.md](desarticulacao.md)).
 
-## Ao terminar · apague as chaves
-
-Apague primeiro a chave **privada** e depois a **pública**, usando o pseudônimo da Parte 1 (o `gpg` não apaga a pública
-enquanto a privada existir). Responda `y` e aperte `Enter` quando ele pedir confirmação.
-
-```bash
-gpg --delete-secret-keys Analista07
-gpg --delete-keys Analista07
-rm private.asc
-```
-
 ## Regras
 
 - Faça o exercício no REMnux, nunca na sua máquina pessoal ou corporativa.
 - Use só as cópias do Wayback Machine listadas acima. Não acesse os domínios originais, não crie conta e não clique em
   links contidos nos comunicados.
 - Não importe a chave do terceiro no seu chaveiro principal. Use sempre o `--homedir chaveiro`.
-- Ao terminar, apague as chaves e os arquivos do exercício (ver "Ao terminar").
+- Ao fim da Parte 1, apague as chaves do Analista07 e o `private.asc` (passo 7).
