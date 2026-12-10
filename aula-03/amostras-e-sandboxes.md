@@ -65,24 +65,34 @@ O script usa a biblioteca `requests`, que já vem no REMnux. Em outra máquina, 
 
 ## 3. Achar e baixar uma amostra pelo navegador
 
-1. Acesse https://bazaar.abuse.ch e pesquise `sha256:<hash>`.
-2. **Antes de baixar, leia a página:** tipo do arquivo, família atribuída, etiquetas, quem enviou, regras YARA e links
-   para os relatórios das sandboxes. Muitas vezes a página já responde metade das perguntas.
+A amostra do exercício (a mesma dos slides) é o **`adobe-updater.hta`**, um aplicativo HTML do Windows (HTA) de 3,5 KB
+que finge ser atualização da Adobe. É um primeiro estágio de infecção, ligado ao Amadey segundo o MalwareBazaar.
+
+```text
+7c0706ae79f3245afd7a6d3bdb81a38a7c91d9cd6a55584e480774a31088edfa
+```
+
+1. Acesse https://bazaar.abuse.ch e pesquise `sha256:7c0706ae79f3245afd7a6d3bdb81a38a7c91d9cd6a55584e480774a31088edfa`.
+2. **Antes de baixar, leia a página**, com tipo do arquivo, família atribuída, etiquetas, quem enviou, regras YARA e
+   links para os relatórios das sandboxes. Muitas vezes a página já responde metade das perguntas.
 3. Clique em **Download sample** e virá um `.zip` com senha `infected`.
-4. Mova o zip para uma pasta do lab e extraia:
+4. Mova o zip para uma pasta do lab e extraia.
 
    ```bash
    mkdir -p ~/Desktop/lab/amostra && cd ~/Desktop/lab/amostra
-   mv ~/Downloads/<hash>.zip .
-   7z x <hash>.zip -pinfected
-   mv <nome_extraído> <nome_extraído>.txt     # para scripts, evita execução acidental
+   mv ~/Downloads/7c0706ae*.zip .
+   7z x 7c0706ae*.zip -pinfected
+   mv 7c0706ae*.hta adobe-updater.hta.txt     # script com .txt no fim evita execução acidental
    ```
 
-5. **Confira o hash antes de qualquer outra coisa:** o resultado tem de ser igual ao que você pesquisou.
+5. **Confira o hash antes de qualquer outra coisa.** O resultado tem de ser igual ao que você pesquisou.
 
    ```bash
-   sha256sum <arquivo>
+   sha256sum adobe-updater.hta.txt            # tem de dar 7c0706ae...edfa
    ```
+
+Se o download do MalwareBazaar falhar, a mesma amostra está no repositório do curso, em
+[aula-04/amostras](../aula-04/amostras/LEIA-ME.md), e volta na Aula 04.
 
 ---
 

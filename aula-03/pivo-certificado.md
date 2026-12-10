@@ -18,6 +18,33 @@ certificado, ou por certificados com o mesmo nome de titular.
 | Fingerprint SHA-256 | O hash do certificado | **Sim**, único no mundo |
 | SHA-256 do arquivo | O hash do que foi assinado | Identifica o arquivo |
 
+### Como o script consulta as APIs
+
+O `cert.sh` só automatiza três chamadas, que também podem ser feitas à mão. As duas primeiras vão para o mesmo endereço
+do MalwareBazaar, `https://mb-api.abuse.ch/api/v1/`, por POST, com a sua chave no cabeçalho `Auth-Key`. O que muda é o
+tipo de consulta (`query`) e o parâmetro.
+
+```bash
+# 1) arquivos assinados com um certificado, pelo serial
+curl -s -H "Auth-Key: $ABUSE" https://mb-api.abuse.ch/api/v1/ \
+  -d query=get_certificate -d serial_number=be8e1d85c5d2521b6d33379e3b8501a9
+
+# 2) arquivos cujo certificado tem esse titular, pelo nome
+curl -s -H "Auth-Key: $ABUSE" https://mb-api.abuse.ch/api/v1/ \
+  -d query=get_subjectinfo --data-urlencode "subject_cn=Simon Tatham" -d limit=1000
+
+# 3) o veredito de cada arquivo encontrado, no VirusTotal
+curl -s -H "x-apikey: $VT" https://www.virustotal.com/api/v3/files/<sha256>
+```
+
+| Consulta | Parâmetro | Devolve |
+|---|---|---|
+| `get_certificate` | `serial_number` | Os arquivos assinados com aquele certificado |
+| `get_subjectinfo` | `subject_cn` (e `limit`) | Os arquivos cujo certificado tem aquele titular, cada um com o serial do seu certificado. O script agrupa por serial, e é assim que o mesmo nome aparece com vários certificados |
+| VirusTotal `files` | o SHA-256 no endereço | Detecções, rótulo e etiquetas como `signed` e `invalid-signature` |
+
+No script, `$ABUSE` e `$VT` são lidos do `.env`. Nunca digite a chave direto no comando.
+
 ---
 
 ## 1. Preparar o script
@@ -56,7 +83,9 @@ que não aparece em nenhuma versão oficial do PuTTY.
 
 ## 3. Rodada 2, o serial que destoa
 
-Copie o serial suspeito e rode de novo:
+A busca pelo **nome** (consulta 2) achou um certificado com o mesmo titular, "Simon Tatham", mas com o serial
+`7ddfabe9705e22ac4f425f0f983d022d`, diferente do oficial `be8e1d85...`. Agora a pergunta é o que foi assinado com ele.
+Copie esse serial e rode de novo, e o script faz a consulta 1 (`get_certificate`) com ele:
 
 ```bash
 ./cert.sh 7ddfabe9705e22ac4f425f0f983d022d

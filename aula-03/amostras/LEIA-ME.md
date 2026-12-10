@@ -13,6 +13,10 @@
 Guias de uso em [analise-guiada-putty.md](../analise-guiada-putty.md) (RedLine) e [lendo-o-setup2.md](../lendo-o-setup2.md)
 (setup2). Índice de todas as amostras do curso em [amostras.md](../../amostras.md).
 
+O exercício de download do MalwareBazaar usa o `adobe-updater.hta` (SHA-256 `7c0706ae79f3245afd7a6d3bdb81a38a7c91d9cd6a55584e480774a31088edfa`),
+baixado do próprio MalwareBazaar. Uma cópia fica em [aula-04/amostras](../../aula-04/amostras/LEIA-ME.md), porque a
+amostra volta na Aula 04. Todos os hashes da aula, prontos para copiar, estão no [README da Aula 03](../README.md#hashes-da-aula).
+
 ## Como baixar e extrair com segurança
 
 Os comandos baixam o zip direto do repositório público, dentro do REMnux. Também dá para baixar pelo navegador do
