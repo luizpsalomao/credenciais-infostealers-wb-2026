@@ -12,6 +12,7 @@ FERRAMENTAS_APT=(
   "osslsigncode|osslsigncode|ler a assinatura digital de executáveis (Aula 03)"
   "exiftool|libimage-exiftool-perl|metadados do arquivo (Aula 03)"
   "objdump|binutils|seções do executável (Aula 03)"
+  "readpe|pev|seções do executável, alternativa ao objdump (Aula 03)"
   "strings|binutils|textos dentro do arquivo (Aula 03)"
   "file|file|tipo do arquivo (Aula 03)"
   "sha256sum|coreutils|hash para a cadeia de custódia (Aula 03)"
