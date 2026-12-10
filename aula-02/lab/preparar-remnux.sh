@@ -29,6 +29,7 @@ FERRAMENTAS_REMNUX=(
   "diec|Detect It Easy, compilador e entropia (Aula 03)"
   "floss|strings ocultas, opcional (Aula 03)"
   "pedump|imports do executável (Aula 03)"
+  "ilspycmd|ler o código de programas .NET, bônus da análise guiada (Aula 03)"
 )
 
 ok()    { printf "  ${VERDE}OK${FIM}     %-14s %s\n" "$1" "$2"; }
