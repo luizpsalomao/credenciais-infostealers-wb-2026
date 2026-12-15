@@ -1,0 +1,581 @@
+[
+ {
+  "id": "v1",
+  "n": "V1",
+  "topico": "Validação da alegação",
+  "titulo": "A assinatura",
+  "minutos": 5,
+  "pontos": 100,
+  "paineis": [
+   "forum",
+   "pgp"
+  ],
+  "arquivos": [
+   {
+    "t": "usdod_pgp.asc · chave do anúncio",
+    "u": "/arquivos/usdod_pgp.asc"
+   },
+   {
+    "t": "email_assinado.asc · o e-mail",
+    "u": "/arquivos/email_assinado.asc"
+   }
+  ],
+  "contexto": "<p>Antes de procurar culpado, valide a alegação. Ninguém aciona jurídico, diretoria e notificação por causa de um anúncio que pode ser golpe, base antiga ou dado de outra empresa.</p>\n<p>O e-mail chegou assinado com PGP, e o vendedor publicou a chave pública no anúncio. Ele mesmo convida a conferir.</p>",
+  "pergunta": "Verifique a assinatura do e-mail com a chave publicada no anúncio. Qual é o veredito?",
+  "formato": "uma palavra, como o verificador responde",
+  "comandos": [
+   {
+    "rotulo": "REMnux · baixar a chave e o e-mail do caso",
+    "cmd": "mkdir -p ~/Desktop/lab/ctf && cd ~/Desktop/lab/ctf\ncurl -O http://localhost:8080/arquivos/usdod_pgp.asc\ncurl -O http://localhost:8080/arquivos/email_assinado.asc"
+   },
+   {
+    "rotulo": "REMnux · ver a chave antes de importar",
+    "cmd": "gpg --show-keys usdod_pgp.asc"
+   },
+   {
+    "rotulo": "REMnux · criar um chaveiro só para o caso (pasta separada, fora do seu chaveiro pessoal)",
+    "cmd": "mkdir -m 700 chaveiro"
+   },
+   {
+    "rotulo": "REMnux · importar a chave nesse chaveiro e verificar",
+    "cmd": "gpg --homedir chaveiro --import usdod_pgp.asc\ngpg --homedir chaveiro --verify email_assinado.asc"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "v2",
+  "n": "V2",
+  "topico": "Validação da alegação",
+  "titulo": "A reputação",
+  "minutos": 4,
+  "pontos": 100,
+  "paineis": [
+   "forum"
+  ],
+  "contexto": "<p>No underground, quem compra de um desconhecido confia na reputação, como na Aula 02. Ela se mede pela idade da conta, pelo volume de negócios, por quem deu os votos e pelo que aparece na arbitragem, a área onde quem levou golpe abre denúncia.</p>\n<p>O NULLPOINT chama essa área de <b>Arbitration</b>.</p>",
+  "pergunta": "Quantas denúncias existem contra o vendedor na Arbitration do fórum?",
+  "formato": "um número",
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "v3",
+  "n": "V3",
+  "topico": "Validação da alegação",
+  "titulo": "O apelido",
+  "minutos": 6,
+  "pontos": 100,
+  "paineis": [],
+  "externos": [
+   {
+    "t": "Busca pública na internet",
+    "u": "https://www.google.com/"
+   }
+  ],
+  "contexto": "<p>O apelido do vendedor não é inventado. <b>USDoD</b> é um ator real, com história pública, e qualquer analista consegue montar o perfil dele em fontes abertas.</p>\n<p>Perfil de ator começa pela trajetória do nome. Apelidos mudam, e o histórico de apelidos liga casos antigos a casos novos. É também o que permite dizer se a história do nome combina com quem está vendendo agora.</p>",
+  "pergunta": "Antes de usar o apelido USDoD, com que apelido esse ator era conhecido?",
+  "formato": "o apelido, como aparece na fonte",
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "v4",
+  "n": "V4",
+  "topico": "Validação da alegação",
+  "titulo": "O dado é nosso?",
+  "minutos": 2,
+  "pontos": 100,
+  "paineis": [],
+  "contexto": "<p>A equipe de banco de dados conferiu os 20 <code>cod_paciente</code> do anexo. Todos existem na base, e nome, nascimento e convênio batem. <b>O dado é nosso.</b></p>\n<div class=\"arquivo-csv\"><div class=\"arq-cab\"><span class=\"ic\">CSV</span><b>amostra_vereda.csv</b><span class=\"mut\">20 linhas · anexo do e-mail · nomes, nascimento e CPF tarjados pela equipe de resposta</span></div><div class=\"arq-tab\"><table><tr><th>cod_paciente</th><th>nome</th><th>data_nasc</th><th>cpf</th><th>convenio</th><th>unidade</th><th>dt_ultimo_exame</th></tr><tr><td>VRD-0105657</td><td>R<span class=\"tarja\">xxxxxxxx</span> D<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1968</td><td><span class=\"tarja\">xxxxxxxx</span>-46</td><td>Unimed</td><td>Taguatinga</td><td>24/11/2026</td></tr><tr><td>VRD-0106881</td><td>N<span class=\"tarja\">xxxxxxxx</span> K<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/2006</td><td><span class=\"tarja\">xxxxxxxx</span>-24</td><td>Particular</td><td>Guará</td><td>28/11/2026</td></tr><tr><td>VRD-0109394</td><td>V<span class=\"tarja\">xxxxxxxx</span> G<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/2010</td><td><span class=\"tarja\">xxxxxxxx</span>-39</td><td>Particular</td><td>Águas Claras</td><td>02/12/2026</td></tr><tr><td>VRD-0109890</td><td>M<span class=\"tarja\">xxxxxxxx</span> K<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1956</td><td><span class=\"tarja\">xxxxxxxx</span>-99</td><td>Bradesco Saúde</td><td>Asa Norte</td><td>02/12/2026</td></tr><tr><td>VRD-0110100</td><td>A<span class=\"tarja\">xxxxxxxx</span> T<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1955</td><td><span class=\"tarja\">xxxxxxxx</span>-48</td><td>Amil</td><td>Águas Claras</td><td>26/11/2026</td></tr><tr><td>VRD-0120391</td><td>H<span class=\"tarja\">xxxxxxxx</span> D<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1966</td><td><span class=\"tarja\">xxxxxxxx</span>-27</td><td>Unimed</td><td>Asa Sul</td><td>01/12/2026</td></tr><tr><td>VRD-0127595</td><td>I<span class=\"tarja\">xxxxxxxx</span> F<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1999</td><td><span class=\"tarja\">xxxxxxxx</span>-94</td><td>GEAP</td><td>Guará</td><td>05/12/2026</td></tr><tr><td>VRD-0131203</td><td>C<span class=\"tarja\">xxxxxxxx</span> O<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1997</td><td><span class=\"tarja\">xxxxxxxx</span>-46</td><td>Amil</td><td>Guará</td><td>02/12/2026</td></tr><tr><td>VRD-0133460</td><td>W<span class=\"tarja\">xxxxxxxx</span> A<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/2014</td><td><span class=\"tarja\">xxxxxxxx</span>-24</td><td>Particular</td><td>Asa Sul</td><td>27/11/2026</td></tr><tr><td>VRD-0133609</td><td>T<span class=\"tarja\">xxxxxxxx</span> V<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1965</td><td><span class=\"tarja\">xxxxxxxx</span>-87</td><td>GEAP</td><td>Asa Sul</td><td>25/11/2026</td></tr><tr><td>VRD-0136117</td><td>R<span class=\"tarja\">xxxxxxxx</span> O<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1989</td><td><span class=\"tarja\">xxxxxxxx</span>-99</td><td>Particular</td><td>Asa Norte</td><td>04/12/2026</td></tr><tr><td>VRD-0139032</td><td>A<span class=\"tarja\">xxxxxxxx</span> P<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/2005</td><td><span class=\"tarja\">xxxxxxxx</span>-51</td><td>Unimed</td><td>Asa Norte</td><td>02/12/2026</td></tr><tr><td>VRD-0139273</td><td>P<span class=\"tarja\">xxxxxxxx</span> C<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1973</td><td><span class=\"tarja\">xxxxxxxx</span>-60</td><td>Cassi</td><td>Asa Norte</td><td>26/11/2026</td></tr><tr><td>VRD-0145342</td><td>E<span class=\"tarja\">xxxxxxxx</span> J<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1952</td><td><span class=\"tarja\">xxxxxxxx</span>-15</td><td>Bradesco Saúde</td><td>Guará</td><td>27/11/2026</td></tr><tr><td>VRD-0150761</td><td>S<span class=\"tarja\">xxxxxxxx</span> L<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1976</td><td><span class=\"tarja\">xxxxxxxx</span>-63</td><td>Particular</td><td>Águas Claras</td><td>01/12/2026</td></tr><tr><td>VRD-0153893</td><td>J<span class=\"tarja\">xxxxxxxx</span> E<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1996</td><td><span class=\"tarja\">xxxxxxxx</span>-32</td><td>Particular</td><td>Asa Sul</td><td>05/12/2026</td></tr><tr><td>VRD-0155279</td><td>R<span class=\"tarja\">xxxxxxxx</span> J<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1994</td><td><span class=\"tarja\">xxxxxxxx</span>-49</td><td>Particular</td><td>Asa Sul</td><td>21/11/2026</td></tr><tr><td>VRD-0156180</td><td>T<span class=\"tarja\">xxxxxxxx</span> T<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1952</td><td><span class=\"tarja\">xxxxxxxx</span>-50</td><td>Amil</td><td>Águas Claras</td><td>03/12/2026</td></tr><tr><td>VRD-0157205</td><td>T<span class=\"tarja\">xxxxxxxx</span> T<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/1950</td><td><span class=\"tarja\">xxxxxxxx</span>-89</td><td>Particular</td><td>Asa Sul</td><td>24/11/2026</td></tr><tr><td>VRD-0159832</td><td>E<span class=\"tarja\">xxxxxxxx</span> B<span class=\"tarja\">xxxxxxxx</span></td><td><span class=\"tarja\">xxxxxxxx</span>/2002</td><td><span class=\"tarja\">xxxxxxxx</span>-34</td><td>SulAmérica</td><td>Águas Claras</td><td>02/12/2026</td></tr></table></div></div>",
+  "pergunta": "Qual é a data de exame mais recente que aparece na amostra?",
+  "formato": "dd/mm/aaaa",
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p1",
+  "n": "1",
+  "topico": "Origem do acesso",
+  "titulo": "Quem levou a base",
+  "minutos": 7,
+  "pontos": 150,
+  "paineis": [
+   "portal"
+  ],
+  "contexto": "<p>O vazamento é real e a cópia é recente. O anúncio diz a fonte, o <b>portal de atendimento</b>.</p>\n<p>O portal guarda a trilha de auditoria (<i>audit trail</i>) de cada ação: quem entrou, de onde, como se autenticou e o que fez. Os campos estão em inglês, como nos sistemas reais.</p>",
+  "pergunta": "Qual conta exportou o cadastro que está à venda?",
+  "formato": "o nome de usuário, como aparece no portal",
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p2",
+  "n": "2",
+  "topico": "Origem do acesso",
+  "titulo": "De onde veio a senha",
+  "minutos": 5,
+  "pontos": 150,
+  "paineis": [
+   "busca"
+  ],
+  "contexto": "<p>A exportação veio de um IP de datacenter na Holanda, de madrugada, com login só por senha. A conta não tinha MFA. A suspeita é que a senha estava à venda.</p>\n<p>A empresa assina um serviço de monitoramento de stealer logs. Ele indexa os logs publicados em canais, lojas e fóruns, de qualquer vítima, e permite buscar pelo domínio, pelo e-mail, pelo usuário ou pelo nome da máquina. Uma busca devolve tudo o que bate com o termo, de anos atrás até ontem.</p>",
+  "pergunta": "A senha dessa conta aparece num stealer log. De qual máquina saiu esse log?",
+  "formato": "o nome da máquina, como aparece na ficha do log",
+  "comandos": [
+   {
+    "rotulo": "a mesma busca pela API do serviço (Windows, PowerShell)",
+    "cmd": "curl.exe \"http://localhost:8080/api/v1/search?q=labvereda.com.br\""
+   },
+   {
+    "rotulo": "Linux ou REMnux",
+    "cmd": "curl -s \"http://localhost:8080/api/v1/search?q=labvereda.com.br\" | python3 -m json.tool"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "b2",
+  "n": "B1",
+  "topico": "Origem do acesso",
+  "bonus": true,
+  "titulo": "A outra conta",
+  "minutos": 5,
+  "pontos": 100,
+  "paineis": [
+   "busca",
+   "portal"
+  ],
+  "contexto": "<p>A busca pelo domínio trouxe credenciais do portal de outras contas, além da paula.reis.</p>",
+  "pergunta": "O IP do criminoso também tentou usar uma dessas credenciais. Qual foi o resultado?",
+  "formato": "uma palavra, como aparece no campo result",
+  "comandos": [],
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p3",
+  "n": "3",
+  "topico": "Análise da infecção",
+  "titulo": "O que rodou na máquina",
+  "minutos": 10,
+  "pontos": 200,
+  "paineis": [
+   "edr"
+  ],
+  "contexto": "<p>A máquina do log é da empresa e tem EDR.</p>\n<p>O EDR calcula o SHA-256 só de programas fora de <code>C:\\Windows</code> e <code>C:\\Program Files</code>.</p>",
+  "pergunta": "Qual programa iniciou a infecção? Informe o SHA-256.",
+  "formato": "64 caracteres hexadecimais",
+  "comandos": [
+   {
+    "rotulo": "a mesma busca em KQL, no modo consulta do painel EDR",
+    "cmd": "DeviceProcessEvents\n| where DeviceName == \"FIN-NB02\" and SHA256 != \"\"\n| project Timestamp, FileName, FolderPath, SHA256, InitiatingProcessFileName\n| sort by Timestamp asc"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p4",
+  "n": "4",
+  "topico": "Análise da infecção",
+  "titulo": "Strings",
+  "minutos": 5,
+  "pontos": 100,
+  "paineis": [
+   "lab"
+  ],
+  "lab": "mixthree",
+  "contexto": "<p>Com o hash na mão, a equipe de resposta usou a coleta de arquivo do EDR e trouxe o próprio <code>Office2024_Ativador.exe</code> de dentro da FIN-NB02, da pasta <code>Downloads\\Office_2024_Ativador</code>. O arquivo veio num zip com senha, como toda amostra que circula entre analistas. É ele que você vai analisar.</p>",
+  "pergunta": "As strings mostram de onde o programa baixa algo. Qual é o domínio?",
+  "formato": "um domínio, sem https:// e sem caminho",
+  "amostra": {
+   "arquivo": "Office2024_Ativador.exe",
+   "zip": "Office2024_Ativador.exe_d3b3a497.zip",
+   "url": "https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/raw/main/aula-05/amostras/Office2024_Ativador.exe_d3b3a497.zip",
+   "pasta": "https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/tree/main/aula-05/amostras",
+   "origem": "coletada pelo EDR na FIN-NB02, em C:\\Users\\paula.reis\\Downloads\\Office_2024_Ativador\\"
+  },
+  "comandos": [
+   {
+    "rotulo": "REMnux · baixar e extrair (senha infected)",
+    "cmd": "mkdir -p ~/Desktop/lab/ctf && cd ~/Desktop/lab/ctf\ncurl -LO https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/raw/main/aula-05/amostras/Office2024_Ativador.exe_d3b3a497.zip\n7z x Office2024_Ativador.exe_d3b3a497.zip -pinfected\nsha256sum Office2024_Ativador.exe"
+   },
+   {
+    "rotulo": "REMnux · as strings que interessam",
+    "cmd": "strings -n 8 Office2024_Ativador.exe | grep -iE 'http|download|mix'"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p5",
+  "n": "5",
+  "topico": "Análise da infecção",
+  "titulo": "O que o mundo já sabe",
+  "minutos": 5,
+  "pontos": 100,
+  "paineis": [],
+  "contexto": "<p>O laboratório mostrou o que o arquivo carrega por dentro. Falta saber o que ele é. A amostra não é inédita.</p>",
+  "pergunta": "Considerando o que as strings da pergunta 4 mostraram, que tipo de malware é esse e de que família?",
+  "formato": "tipo/família, como em tipo/nome",
+  "comandos": [
+   {
+    "rotulo": "pelo script da Aula 03 (sandbox_api.py)",
+    "cmd": "python sandbox_api.py d3b3a4973f2513fc0513039eab279fc808fcb48ce4ce3a0bc5c3b734217cafaf"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "d1",
+  "n": "6",
+  "topico": "Análise da infecção",
+  "titulo": "O que o loader entregou",
+  "minutos": 5,
+  "pontos": 100,
+  "paineis": [
+   "edr",
+   "busca"
+  ],
+  "contexto": "<p>Um loader existe para entregar outra coisa. Depois de rodar, o ativador buscou a próxima etapa na internet, e a FIN-NB02 ganhou programas novos.</p>\n<p>O EDR registra quem criou cada arquivo e quem abriu cada processo.</p>",
+  "pergunta": "Qual programa entregue pelo loader roubou a senha da paula.reis? Informe o SHA-256.",
+  "formato": "64 caracteres hexadecimais",
+  "comandos": [
+   {
+    "rotulo": "a mesma busca em KQL, no modo consulta do painel EDR",
+    "cmd": "DeviceProcessEvents\n| where DeviceName == \"FIN-NB02\" and InitiatingProcessFileName == \"Office2024_Ativador.exe\"\n| project Timestamp, FileName, FolderPath, SHA256"
+   },
+   {
+    "rotulo": "pelo script da Aula 03 (sandbox_api.py), um hash de cada vez",
+    "cmd": "python sandbox_api.py <SHA-256>"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p6",
+  "n": "7",
+  "topico": "Análise da infecção",
+  "titulo": "A área de transferência",
+  "minutos": 7,
+  "pontos": 150,
+  "paineis": [
+   "lab",
+   "edr"
+  ],
+  "lab": "dotnet",
+  "contexto": "<p>A equipe de resposta usou a coleta de arquivo do EDR e trouxe da FIN-NB02 o programa que você identificou na pergunta anterior. Ele veio num zip com senha, como o ativador. É ele que você vai analisar agora.</p>",
+  "pergunta": "Esse programa lê o texto que a vítima copiou. Qual função do Windows ele usa para pegar esse texto?",
+  "formato": "o nome da função, como aparece no código",
+  "amostra": {
+   "arquivo": "h0pK2fKQXKV.exe",
+   "zip": "h0pK2fKQXKV.exe_c1665e2c.zip",
+   "url": "https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/raw/main/aula-05/amostras/h0pK2fKQXKV.exe_c1665e2c.zip",
+   "pasta": "https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/tree/main/aula-05/amostras",
+   "origem": "coletada pelo EDR na FIN-NB02, em C:\\Users\\paula.reis\\AppData\\Roaming\\kCFEneDxh\\"
+  },
+  "comandos": [
+   {
+    "rotulo": "REMnux · baixar e extrair (senha infected)",
+    "cmd": "cd ~/Desktop/lab/ctf\ncurl -LO https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/raw/main/aula-05/amostras/h0pK2fKQXKV.exe_c1665e2c.zip\n7z x h0pK2fKQXKV.exe_c1665e2c.zip -pinfected\nsha256sum h0pK2fKQXKV.exe"
+   },
+   {
+    "rotulo": "REMnux · exportar o código C# para a pasta src",
+    "cmd": "ilspycmd -p -o src h0pK2fKQXKV.exe\nls src"
+   },
+   {
+    "rotulo": "REMnux · procurar a área de transferência (com -i aparecem também as declarações)",
+    "cmd": "grep -rn clipboard src\ngrep -rni clipboard src"
+   },
+   {
+    "rotulo": "REMnux · todos os imports do Windows (a Unmanaged method list do VirusTotal)",
+    "cmd": "grep -rn -A1 DllImport src"
+   },
+   {
+    "rotulo": "REMnux · quem chama a função que lê a área de transferência",
+    "cmd": "grep -rn Ucadunykizodi src"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "c2",
+  "n": "8",
+  "topico": "Escopo e contenção",
+  "titulo": "Para onde foi o log",
+  "minutos": 7,
+  "pontos": 150,
+  "paineis": [
+   "firewall"
+  ],
+  "contexto": "<p>O firewall da empresa registra todo acesso à internet, com a máquina de origem.</p>",
+  "pergunta": "Para que domínio o stealer da FIN-NB02 mandou o log?",
+  "formato": "um domínio",
+  "comandos": [
+   {
+    "rotulo": "a mesma conferência no CSV exportado do firewall (Linux ou REMnux)",
+    "cmd": "grep 'FIN-NB02' firewall.csv | grep '2026-11-18' | awk -F';' '{print $2, $8, $12, $13}' | sort"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p7",
+  "n": "9",
+  "topico": "Escopo e contenção",
+  "titulo": "Primeira onda",
+  "minutos": 5,
+  "pontos": 100,
+  "paineis": [
+   "firewall"
+  ],
+  "contexto": "<p>Um C2 conhecido vira caça na rede inteira.</p>",
+  "pergunta": "Além da FIN-NB02, que outra máquina falou com esse C2?",
+  "formato": "o nome da máquina",
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p8",
+  "n": "10",
+  "topico": "Escopo e contenção",
+  "titulo": "Segunda onda",
+  "minutos": 10,
+  "pontos": 200,
+  "paineis": [
+   "firewall"
+  ],
+  "contexto": "<p>O stealer não chegou sozinho. Quem o trouxe também tem os próprios servidores.</p>",
+  "pergunta": "Que máquina falou com os C2 do loader e nunca falou com o C2 do stealer?",
+  "formato": "o nome da máquina",
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "b1",
+  "n": "B2",
+  "topico": "Escopo e contenção",
+  "bonus": true,
+  "titulo": "O outro stealer",
+  "minutos": 5,
+  "pontos": 100,
+  "paineis": [
+   "edr"
+  ],
+  "externos": [
+   {
+    "t": "MalwareBazaar · busca",
+    "u": "https://bazaar.abuse.ch/browse/"
+   }
+  ],
+  "contexto": "<p>A máquina nova não falou com o C2 do stealer. Então recebeu outra coisa.</p>",
+  "pergunta": "Que stealer o loader entregou nessa máquina?",
+  "formato": "o nome da família, como o MalwareBazaar registra",
+  "comandos": [
+   {
+    "rotulo": "KQL",
+    "cmd": "DeviceFileEvents\n| where DeviceName == \"COM-NB05\" and InitiatingProcessFileName == \"Office2024_Ativador.exe\"\n| project Timestamp, FileName, FolderPath, SHA256"
+   }
+  ],
+  "opcoes": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "p9",
+  "n": "11",
+  "topico": "Escopo e contenção",
+  "titulo": "A primeira ação",
+  "minutos": 3,
+  "pontos": 100,
+  "paineis": [],
+  "contexto": "<p>Você tem o quadro completo. Três máquinas rodaram o mesmo ativador falso, com dois builds do loader e dois stealers diferentes. Uma senha virou exportação de 61 mil pacientes.</p>",
+  "pergunta": "Qual é a primeira ação da resposta?",
+  "formato": "escolha uma opção",
+  "opcoes": [
+   {
+    "v": "a",
+    "t": "Responder ao e-mail para ganhar tempo"
+   },
+   {
+    "v": "b",
+    "t": "Isolar FIN-NB02, RH-NB01 e COM-NB05, e trocar todas as senhas que passaram por elas"
+   },
+   {
+    "v": "c",
+    "t": "Trocar a senha da paula.reis e encerrar o caso"
+   },
+   {
+    "v": "d",
+    "t": "Bloquear melty[.]gg no firewall e encerrar o caso"
+   }
+  ],
+  "comandos": [],
+  "bonus": false,
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "h1",
+  "n": "12",
+  "topico": "Comportamento e erradicação",
+  "titulo": "Como os cookies saem",
+  "minutos": 6,
+  "pontos": 100,
+  "paineis": [],
+  "contexto": "<p>As três máquinas estão isoladas. Antes de limpar, falta entender o comportamento do stealer. Um IOC muda a cada build, e o comportamento costuma ficar.</p>\n<p>O foco aqui é o Phemedrone, o stealer que roubou a senha da paula.reis e que você abriu na pergunta 7. Ele está na FIN-NB02 e na RH-NB01. O stealer da COM-NB05 é de outra família e trabalha de outro jeito.</p>",
+  "pergunta": "Como o Phemedrone tira os cookies de dentro do Chrome? Informe o comando que ele executa.",
+  "formato": "a linha de comando, como o sandbox mostra",
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "h2",
+  "n": "13",
+  "topico": "Comportamento e erradicação",
+  "titulo": "Caça pelo comportamento",
+  "minutos": 6,
+  "pontos": 150,
+  "paineis": [
+   "edr"
+  ],
+  "contexto": "<p>Até aqui, a lista de máquinas infectadas tem a FIN-NB02, a RH-NB01 e a COM-NB05. O EDR guarda a linha de comando de cada processo, em todas as máquinas do parque.</p>",
+  "pergunta": "Que máquina, ainda fora da lista de infectadas, executou esse mesmo comando?",
+  "formato": "o nome da máquina",
+  "comandos": [
+   {
+    "rotulo": "KQL, no modo consulta do painel EDR",
+    "cmd": "DeviceProcessEvents\n| where ProcessCommandLine contains \"remote-debugging-port\"\n| project Timestamp, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessFolderPath"
+   }
+  ],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "itens": [],
+  "dicas_n": 2
+ },
+ {
+  "id": "e1",
+  "n": "14",
+  "topico": "Comportamento e erradicação",
+  "titulo": "Erradicação e recuperação",
+  "minutos": 7,
+  "pontos": 150,
+  "paineis": [],
+  "contexto": "<p>A caça pelo comportamento fechou o escopo em quatro máquinas, FIN-NB02, RH-NB01, COM-NB05 e FIN-NB03, todas isoladas. Agora é tirar o criminoso do ambiente e voltar ao normal sem perder prova.</p>",
+  "pergunta": "Arraste as etapas para a ordem em que você as executaria.",
+  "formato": "ordene as seis etapas, da primeira à última",
+  "itens": [
+   {
+    "v": "rei",
+    "t": "Formatar a FIN-NB02, a RH-NB01, a COM-NB05 e a FIN-NB03 e reinstalar o Windows pela imagem padrão da empresa, sem restaurar programas nem executáveis do backup. Só documentos voltam, depois de verificados"
+   },
+   {
+    "v": "cred",
+    "t": "Trocar as senhas das cinco contas expostas (paula.reis, marcos.lima, lucas.alves, rafael.nunes e henrique.matos), sempre a partir de um computador limpo. Depois, encerrar as sessões abertas dessas contas no portal, no Microsoft 365 e no Google, para que os cookies roubados deixem de valer, e passar a exigir MFA no portal"
+   },
+   {
+    "v": "lic",
+    "t": "Fechar o relatório pós-incidente e aplicar as medidas permanentes, como bloquear a execução de programas em Downloads e AppData, MFA obrigatório e limite de exportação no portal"
+   },
+   {
+    "v": "pre",
+    "t": "Coletar a memória RAM e a imagem de disco das quatro máquinas, exportar a telemetria do EDR, do firewall e do portal e registrar a cadeia de custódia"
+   },
+   {
+    "v": "dev",
+    "t": "Devolver as máquinas e vigiar por 30 dias os logins das contas trocadas no portal (VPS, outro país, sem MFA) e, no EDR e no firewall, os acessos aos IOCs e qualquer chrome.exe aberto com --remote-debugging-port"
+   },
+   {
+    "v": "ioc",
+    "t": "Bloquear no firewall melty.gg, 185.156.73.98, 45.91.200.135, 91.92.242.236 e ativadorpro-downloads.com, e pôr no EDR os hashes do ativador (dois builds), dos dois Phemedrone e do SalatStealer na lista de bloqueio"
+   }
+  ],
+  "comandos": [],
+  "bonus": false,
+  "opcoes": [],
+  "externos": [],
+  "arquivos": [],
+  "dicas_n": 2
+ }
+]

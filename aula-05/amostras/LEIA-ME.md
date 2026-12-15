@@ -15,7 +15,7 @@ As famílias não aparecem aqui de propósito. Descobri-las faz parte do exercí
 | Arquivo zip | Conteúdo | Onde estava na FIN-NB02 | SHA-256 do conteúdo | Pergunta do CTF |
 |---|---|---|---|---|
 | `Office2024_Ativador.exe_d3b3a497.zip` | `Office2024_Ativador.exe` (PE32, 170 KB) | `C:\Users\paula.reis\Downloads\Office_2024_Ativador\` | `d3b3a4973f2513fc0513039eab279fc808fcb48ce4ce3a0bc5c3b734217cafaf` | 4 |
-| `h0pK2fKQXKV.exe_c1665e2c.zip` | `h0pK2fKQXKV.exe` (PE32 .NET, 156 KB) | `C:\Users\paula.reis\AppData\Roaming\kCFEneDxh\` | `c1665e2c547eb253841cccfb8a63e8feb9d3a51a17771c4b0459c0615bf795cd` | 6 |
+| `h0pK2fKQXKV.exe_c1665e2c.zip` | `h0pK2fKQXKV.exe` (PE32 .NET, 156 KB) | `C:\Users\paula.reis\AppData\Roaming\kCFEneDxh\` | `c1665e2c547eb253841cccfb8a63e8feb9d3a51a17771c4b0459c0615bf795cd` | 7 |
 
 O índice de todas as amostras do curso está em [amostras.md](../../amostras.md).
 

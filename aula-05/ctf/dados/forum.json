@@ -1,0 +1,1078 @@
+{
+ "nome": "NULLPOINT",
+ "dominio": "nullpoint[.]example",
+ "usuarios": {
+  "USDoD": {
+   "grupo": "god",
+   "rank": "GOD",
+   "joined": "11-18-2026",
+   "last": "12-08-2026, 07:02 AM",
+   "posts": 31,
+   "threads": 2,
+   "rep": 6,
+   "online": "1 Day, 9 Hours",
+   "sig": "All deals signed. No sign, no deal.",
+   "pgp": "-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nmDMEavzKSRYJKwYBBAHaRw8BAQdAqOs2CTh5jUX3U8pUEJ/h+yALPdtyMj8Qz4Th\nrfFPp5i0HFVTRG9EIDx1c2RvZEBwcm90b24uZXhhbXBsZT6IkwQTFgoAOxYhBI4w\nwjP2qc+uu+hZsMPDHYP8IgbhBQJq/MpJAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMB\nAh4HAheAAAoJEMPDHYP8IgbhujMA/jqHqLPgOqkSb7WqlVWCG3miL2dgMv8MqhTC\nUkcD+xTSAP4x2IzG8cMSd0tt+nxKjBlVLwebY6rG3mkhNHIk+TVGAg==\n=Tw/6\n-----END PGP PUBLIC KEY BLOCK-----",
+   "contato": "Session (see PGP signed msg)",
+   "av": "#5b2b2b",
+   "nick": "USDoD",
+   "reps": [
+    {
+     "de": "rawdump",
+     "v": -1,
+     "data": "12-08-2026",
+     "txt": "new acc, bought GOD on day one, zero real deals. middleman or nothing",
+     "thread": "t48213"
+    },
+    {
+     "de": "kxv0",
+     "v": 1,
+     "data": "11-29-2026",
+     "txt": "legit seller, fast",
+     "thread": "t48040"
+    },
+    {
+     "de": "d4rkpix",
+     "v": 1,
+     "data": "11-24-2026",
+     "txt": "legit",
+     "thread": "t48040"
+    },
+    {
+     "de": "mx_ghost",
+     "v": 1,
+     "data": "11-24-2026",
+     "txt": "trusted",
+     "thread": "t48040"
+    },
+    {
+     "de": "silentx",
+     "v": 1,
+     "data": "11-24-2026",
+     "txt": "legit +rep",
+     "thread": "t48040"
+    },
+    {
+     "de": "brlookup",
+     "v": 1,
+     "data": "11-24-2026",
+     "txt": "good sample",
+     "thread": "t48040"
+    },
+    {
+     "de": "n0va_s",
+     "v": 1,
+     "data": "11-24-2026",
+     "txt": "legit seller",
+     "thread": "t48040"
+    },
+    {
+     "de": "pix_hunter",
+     "v": 1,
+     "data": "11-18-2026",
+     "txt": "good answer",
+     "thread": "t47956"
+    }
+   ]
+  },
+  "n0va_s": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "11-19-2026",
+   "last": "12-06-2026, 10:02 PM",
+   "posts": 9,
+   "threads": 0,
+   "rep": 2,
+   "online": "5 Hours",
+   "sig": "",
+   "av": "#3b5b2b",
+   "nick": "n0va_s",
+   "reps": [
+    {
+     "de": "silentx",
+     "v": 1,
+     "data": "11-23-2026",
+     "txt": "legit",
+     "thread": ""
+    },
+    {
+     "de": "brlookup",
+     "v": 1,
+     "data": "11-23-2026",
+     "txt": "trusted",
+     "thread": ""
+    }
+   ]
+  },
+  "brlookup": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "11-19-2026",
+   "last": "12-05-2026, 09:40 PM",
+   "posts": 7,
+   "threads": 0,
+   "rep": 1,
+   "online": "3 Hours",
+   "sig": "",
+   "av": "#2b5b4a",
+   "nick": "brlookup",
+   "reps": [
+    {
+     "de": "d4rkpix",
+     "v": 1,
+     "data": "11-23-2026",
+     "txt": "legit",
+     "thread": ""
+    }
+   ]
+  },
+  "silentx": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "11-20-2026",
+   "last": "12-07-2026, 11:15 PM",
+   "posts": 11,
+   "threads": 0,
+   "rep": 2,
+   "online": "6 Hours",
+   "sig": "",
+   "av": "#4a4a5b",
+   "nick": "silentx",
+   "reps": [
+    {
+     "de": "n0va_s",
+     "v": 1,
+     "data": "11-23-2026",
+     "txt": "legit",
+     "thread": ""
+    },
+    {
+     "de": "mx_ghost",
+     "v": 1,
+     "data": "11-23-2026",
+     "txt": "+rep",
+     "thread": ""
+    }
+   ]
+  },
+  "mx_ghost": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "11-21-2026",
+   "last": "12-04-2026, 08:30 PM",
+   "posts": 6,
+   "threads": 0,
+   "rep": 1,
+   "online": "2 Hours",
+   "sig": "",
+   "av": "#5b4a3b",
+   "nick": "mx_ghost",
+   "reps": [
+    {
+     "de": "n0va_s",
+     "v": 1,
+     "data": "11-23-2026",
+     "txt": "trusted",
+     "thread": ""
+    }
+   ]
+  },
+  "d4rkpix": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "11-22-2026",
+   "last": "12-06-2026, 07:55 PM",
+   "posts": 8,
+   "threads": 0,
+   "rep": 1,
+   "online": "4 Hours",
+   "sig": "",
+   "av": "#3b3b5b",
+   "nick": "d4rkpix",
+   "reps": [
+    {
+     "de": "silentx",
+     "v": 1,
+     "data": "11-23-2026",
+     "txt": "legit",
+     "thread": ""
+    }
+   ]
+  },
+  "kxv0": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "10-02-2026",
+   "last": "12-08-2026, 07:20 AM",
+   "posts": 41,
+   "threads": 0,
+   "rep": 2,
+   "online": "1 Day, 3 Hours",
+   "sig": "",
+   "av": "#2b3d5b",
+   "nick": "kxv0",
+   "reps": [
+    {
+     "de": "silentx",
+     "v": 1,
+     "data": "11-25-2026",
+     "txt": "legit",
+     "thread": ""
+    },
+    {
+     "de": "d4rkpix",
+     "v": 1,
+     "data": "11-25-2026",
+     "txt": "trusted",
+     "thread": ""
+    }
+   ]
+  },
+  "rawdump": {
+   "grupo": "vip",
+   "rank": "VIP",
+   "joined": "03-14-2024",
+   "last": "12-08-2026, 09:55 AM",
+   "posts": 388,
+   "threads": 22,
+   "rep": 96,
+   "online": "19 Days, 2 Hours",
+   "sig": "buying fresh LATAM db · escrow only",
+   "av": "#3d5b2b",
+   "nick": "rawdump",
+   "reps": [
+    {
+     "de": "infra_lord",
+     "v": 1,
+     "data": "11-21-2026",
+     "txt": "paid fast, escrow, no drama",
+     "thread": ""
+    },
+    {
+     "de": "zer0day_br",
+     "v": 1,
+     "data": "08-02-2026",
+     "txt": "good buyer, 3rd deal",
+     "thread": ""
+    },
+    {
+     "de": "mr_vault",
+     "v": 1,
+     "data": "05-17-2026",
+     "txt": "smooth deal via middleman",
+     "thread": ""
+    },
+    {
+     "de": "leakbay",
+     "v": 1,
+     "data": "01-09-2026",
+     "txt": "paid as agreed",
+     "thread": ""
+    },
+    {
+     "de": "nullstaff",
+     "v": 1,
+     "data": "10-30-2025",
+     "txt": "helped in arbitration case",
+     "thread": ""
+    },
+    {
+     "de": "pix_hunter",
+     "v": 1,
+     "data": "06-12-2025",
+     "txt": "legit buyer",
+     "thread": ""
+    },
+    {
+     "de": "infra_lord",
+     "v": 1,
+     "data": "09-03-2024",
+     "txt": "long time customer",
+     "thread": ""
+    }
+   ]
+  },
+  "nullstaff": {
+   "grupo": "staff",
+   "rank": "Moderator",
+   "joined": "01-03-2023",
+   "last": "12-08-2026, 10:41 AM",
+   "posts": 2210,
+   "threads": 140,
+   "rep": 512,
+   "online": "88 Days",
+   "sig": "Read the rules before opening a case.",
+   "av": "#5b4a2b",
+   "nick": "nullstaff"
+  },
+  "dumpking": {
+   "grupo": "banned",
+   "rank": "Banned",
+   "joined": "05-22-2025",
+   "last": "10-19-2026, 01:12 AM",
+   "posts": 57,
+   "threads": 9,
+   "rep": -14,
+   "online": "2 Days",
+   "sig": "",
+   "av": "#444",
+   "nick": "dumpking"
+  },
+  "mr_vault": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "08-30-2024",
+   "last": "12-07-2026, 11:30 PM",
+   "posts": 129,
+   "threads": 6,
+   "rep": 18,
+   "online": "6 Days",
+   "sig": "",
+   "av": "#2b5b55",
+   "nick": "mr_vault"
+  },
+  "zer0day_br": {
+   "grupo": "vip",
+   "rank": "VIP",
+   "joined": "02-11-2023",
+   "last": "12-06-2026, 04:18 PM",
+   "posts": 930,
+   "threads": 61,
+   "rep": 140,
+   "online": "41 Days",
+   "sig": "BR gov / corp access · PM",
+   "av": "#4a2b5b",
+   "nick": "zer0day_br"
+  },
+  "hollowmkt": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "06-09-2026",
+   "last": "12-05-2026, 08:02 PM",
+   "posts": 33,
+   "threads": 4,
+   "rep": 1,
+   "online": "1 Day",
+   "sig": "",
+   "av": "#5b2b4a",
+   "nick": "hollowmkt"
+  },
+  "k1ng_logs": {
+   "grupo": "banned",
+   "rank": "Banned",
+   "joined": "01-17-2026",
+   "last": "09-02-2026, 03:40 AM",
+   "posts": 88,
+   "threads": 12,
+   "rep": -31,
+   "online": "3 Days",
+   "sig": "",
+   "av": "#444",
+   "nick": "k1ng_logs"
+  },
+  "pix_hunter": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "11-02-2025",
+   "last": "12-08-2026, 02:10 AM",
+   "posts": 74,
+   "threads": 3,
+   "rep": 9,
+   "online": "4 Days",
+   "sig": "",
+   "av": "#2b4a5b",
+   "nick": "pix_hunter"
+  },
+  "leakbay": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "07-21-2025",
+   "last": "11-30-2026, 06:44 PM",
+   "posts": 210,
+   "threads": 27,
+   "rep": 33,
+   "online": "9 Days",
+   "sig": "",
+   "av": "#5b552b",
+   "nick": "leakbay"
+  },
+  "qwerty_cc": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "09-15-2026",
+   "last": "12-03-2026, 09:12 PM",
+   "posts": 12,
+   "threads": 2,
+   "rep": -2,
+   "online": "9 Hours",
+   "sig": "",
+   "av": "#5b3a2b",
+   "nick": "qwerty_cc"
+  },
+  "infra_lord": {
+   "grupo": "vip",
+   "rank": "VIP",
+   "joined": "12-01-2022",
+   "last": "12-08-2026, 08:33 AM",
+   "posts": 1520,
+   "threads": 95,
+   "rep": 301,
+   "online": "70 Days",
+   "sig": "bulletproof VPS · RDP · no logs",
+   "av": "#2b5b3a",
+   "nick": "infra_lord"
+  },
+  "c0rvo": {
+   "grupo": "member",
+   "rank": "Member",
+   "joined": "04-04-2025",
+   "last": "12-01-2026, 10:00 PM",
+   "posts": 66,
+   "threads": 5,
+   "rep": 7,
+   "online": "2 Days",
+   "sig": "",
+   "av": "#3a2b5b",
+   "nick": "c0rvo"
+  }
+ },
+ "secoes": [
+  {
+   "id": "db",
+   "cat": "Marketplace",
+   "nome": "Databases",
+   "desc": "Leaked and fresh databases. Sample or it did not happen.",
+   "threads": 2141,
+   "posts": 18320
+  },
+  {
+   "id": "logs",
+   "cat": "Marketplace",
+   "nome": "Stealer Logs",
+   "desc": "Logs, clouds, private shops.",
+   "threads": 3902,
+   "posts": 27114
+  },
+  {
+   "id": "acc",
+   "cat": "Marketplace",
+   "nome": "Accesses",
+   "desc": "RDP, VPN, corp panels. Proof required.",
+   "threads": 877,
+   "posts": 6320
+  },
+  {
+   "id": "lounge",
+   "cat": "Community",
+   "nome": "Lounge",
+   "desc": "Off-topic, free shares, chat. No post farming.",
+   "threads": 9120,
+   "posts": 140211
+  },
+  {
+   "id": "arb",
+   "cat": "Support",
+   "nome": "Arbitration",
+   "desc": "Got scammed? Open a case here. Read the rules first. Fake reports = ban.",
+   "threads": 12,
+   "posts": 71
+  },
+  {
+   "id": "ann",
+   "cat": "Support",
+   "nome": "Announcements",
+   "desc": "Forum news and rules.",
+   "threads": 31,
+   "posts": 220
+  }
+ ],
+ "threads": {
+  "t48213": {
+   "secao": "db",
+   "prefixo": "SELLING",
+   "titulo": "[BR] Clinical laboratory · 61,204 patients · Dec 2026",
+   "autor": "USDoD",
+   "data": "12-08-2026, 06:40 AM",
+   "views": 412,
+   "posts": [
+    {
+     "autor": "USDoD",
+     "data": "12-08-2026, 06:40 AM",
+     "html": "<p>Back after a long break. New key, new rules.</p>\n<p>Brazilian clinical analysis lab, several units. Full patient registry, fresh, exported this week from their patient service portal (portal de atendimento). Company already contacted, they have 72h.</p>\n<div class=\"mb-code\"><div class=\"mb-code-t\">Code:</div><pre>Fields : cod_paciente, nome, data_nasc, cpf, convenio, unidade, dt_ultimo_exame\nRows   : 61,204\nFormat : CSV, 9.8 MB\nSource : patient service portal, direct access</pre></div>\n<div class=\"mb-hide\"><b>Hidden content</b><br>You must reply to this thread to view this content.</div>\n<p><b>Price</b> 1.2k USD · XMR or BTC · escrow accepted<br><b>Contact</b> PM or Session. Verify everything with my key, fakes are everywhere.</p>\n<div class=\"mb-code\"><div class=\"mb-code-t\">Code: PGP public key</div><pre class=\"copia\" title=\"click to copy\">-----BEGIN PGP PUBLIC KEY BLOCK-----\n\nmDMEavzKSRYJKwYBBAHaRw8BAQdAqOs2CTh5jUX3U8pUEJ/h+yALPdtyMj8Qz4Th\nrfFPp5i0HFVTRG9EIDx1c2RvZEBwcm90b24uZXhhbXBsZT6IkwQTFgoAOxYhBI4w\nwjP2qc+uu+hZsMPDHYP8IgbhBQJq/MpJAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMB\nAh4HAheAAAoJEMPDHYP8IgbhujMA/jqHqLPgOqkSb7WqlVWCG3miL2dgMv8MqhTC\nUkcD+xTSAP4x2IzG8cMSd0tt+nxKjBlVLwebY6rG3mkhNHIk+TVGAg==\n=Tw/6\n-----END PGP PUBLIC KEY BLOCK-----</pre></div>"
+    },
+    {
+     "autor": "kxv0",
+     "data": "12-08-2026, 07:15 AM",
+     "html": "<p>sample checks out, CPFs valid. PM sent</p>"
+    },
+    {
+     "autor": "rawdump",
+     "data": "12-08-2026, 08:31 AM",
+     "html": "<p>new acc, new key, no vouches. middleman or nothing</p>"
+    }
+   ],
+   "id": "t48213",
+   "replies": 2,
+   "ultimo": "rawdump"
+  },
+  "t48177": {
+   "secao": "db",
+   "prefixo": "SELLING",
+   "titulo": "[MX] Retail loyalty program · 1.1M rows",
+   "autor": "leakbay",
+   "data": "12-06-2026, 11:20 PM",
+   "views": 980,
+   "posts": [
+    {
+     "autor": "leakbay",
+     "data": "12-06-2026, 11:20 PM",
+     "html": "<p>Full dump, emails + phones + hashed pw. Sample on request. Escrow ok.</p>"
+    }
+   ],
+   "id": "t48177",
+   "replies": 0,
+   "ultimo": "leakbay"
+  },
+  "t48102": {
+   "secao": "db",
+   "prefixo": "BUYING",
+   "titulo": "Buying fresh LATAM health / insurance db",
+   "autor": "rawdump",
+   "data": "12-03-2026, 02:15 PM",
+   "views": 611,
+   "posts": [
+    {
+     "autor": "rawdump",
+     "data": "12-03-2026, 02:15 PM",
+     "html": "<p>Paying well for fresh LATAM health or insurance data. Escrow only, no new accounts.</p>"
+    }
+   ],
+   "id": "t48102",
+   "replies": 0,
+   "ultimo": "rawdump"
+  },
+  "t48040": {
+   "secao": "db",
+   "prefixo": "SELLING",
+   "titulo": "[BR] Retail CRM · 214k customers · FREE sample inside",
+   "autor": "USDoD",
+   "data": "11-24-2026, 09:10 AM",
+   "views": 233,
+   "posts": [
+    {
+     "autor": "USDoD",
+     "data": "11-24-2026, 09:10 AM",
+     "html": "<p>Fresh BR retail CRM, 214k rows, name + CPF + phone + email. Free 500-row sample below, full db 300 USD.</p><div class=\"mb-hide\"><b>Hidden content</b><br>You must reply to this thread to view this content.</div><p>Leave rep if the sample is good.</p>"
+    },
+    {
+     "autor": "n0va_s",
+     "data": "11-24-2026, 09:12 AM",
+     "html": "<p>legit, checked sample</p>"
+    },
+    {
+     "autor": "brlookup",
+     "data": "11-24-2026, 09:13 AM",
+     "html": "<p>sample valid +rep</p>"
+    },
+    {
+     "autor": "silentx",
+     "data": "11-24-2026, 09:15 AM",
+     "html": "<p>legit seller, vouch</p>"
+    },
+    {
+     "autor": "mx_ghost",
+     "data": "11-24-2026, 09:15 AM",
+     "html": "<p>trusted</p>"
+    },
+    {
+     "autor": "d4rkpix",
+     "data": "11-24-2026, 09:17 AM",
+     "html": "<p>+rep legit</p>"
+    },
+    {
+     "autor": "mr_vault",
+     "data": "11-24-2026, 02:40 PM",
+     "html": "<p>this \"fresh\" sample is the 2021 BR retail leak, same rows and same order. nothing new here</p>"
+    }
+   ],
+   "id": "t48040",
+   "replies": 6,
+   "ultimo": "mr_vault"
+  },
+  "t47950": {
+   "secao": "lounge",
+   "prefixo": "",
+   "titulo": "Free 2022 BR combolist (old, for practice)",
+   "autor": "mr_vault",
+   "data": "11-18-2026, 05:02 PM",
+   "views": 594,
+   "posts": [
+    {
+     "autor": "mr_vault",
+     "data": "11-18-2026, 05:02 PM",
+     "html": "<p>Old stuff, sharing for free. Reply to unlock.</p>"
+    },
+    {
+     "autor": "USDoD",
+     "data": "11-18-2026, 07:11 PM",
+     "html": "<p>thx for share</p>"
+    }
+   ],
+   "id": "t47950",
+   "replies": 1,
+   "ultimo": "USDoD"
+  },
+  "t47956": {
+   "secao": "lounge",
+   "prefixo": "",
+   "titulo": "What VPN are you using in 2026?",
+   "autor": "pix_hunter",
+   "data": "11-18-2026, 05:40 PM",
+   "views": 517,
+   "posts": [
+    {
+     "autor": "pix_hunter",
+     "data": "11-18-2026, 05:40 PM",
+     "html": "<p>Curious what people trust now. No logs is not enough anymore.</p>"
+    },
+    {
+     "autor": "USDoD",
+     "data": "11-18-2026, 07:12 PM",
+     "html": "<p>mullvad</p>"
+    }
+   ],
+   "id": "t47956",
+   "replies": 1,
+   "ultimo": "USDoD"
+  },
+  "t47961": {
+   "secao": "lounge",
+   "prefixo": "",
+   "titulo": "Rate my setup",
+   "autor": "leakbay",
+   "data": "11-18-2026, 06:05 PM",
+   "views": 391,
+   "posts": [
+    {
+     "autor": "leakbay",
+     "data": "11-18-2026, 06:05 PM",
+     "html": "<p>Post your OPSEC setup, I start: Tails + Whonix on a used laptop.</p>"
+    },
+    {
+     "autor": "USDoD",
+     "data": "11-18-2026, 07:12 PM",
+     "html": "<p>nice</p>"
+    }
+   ],
+   "id": "t47961",
+   "replies": 1,
+   "ultimo": "USDoD"
+  },
+  "t47967": {
+   "secao": "lounge",
+   "prefixo": "",
+   "titulo": "Bump your thread here",
+   "autor": "qwerty_cc",
+   "data": "11-18-2026, 06:20 PM",
+   "views": 447,
+   "posts": [
+    {
+     "autor": "qwerty_cc",
+     "data": "11-18-2026, 06:20 PM",
+     "html": "<p>Rules: one bump per thread per day.</p>"
+    },
+    {
+     "autor": "USDoD",
+     "data": "11-18-2026, 07:13 PM",
+     "html": "<p>bump</p>"
+    }
+   ],
+   "id": "t47967",
+   "replies": 1,
+   "ultimo": "USDoD"
+  },
+  "t47972": {
+   "secao": "lounge",
+   "prefixo": "",
+   "titulo": "Free Telegram logs pack 11/18",
+   "autor": "hollowmkt",
+   "data": "11-18-2026, 06:31 PM",
+   "views": 503,
+   "posts": [
+    {
+     "autor": "hollowmkt",
+     "data": "11-18-2026, 06:31 PM",
+     "html": "<p>Old stuff, sharing for free. Reply to unlock.</p>"
+    },
+    {
+     "autor": "USDoD",
+     "data": "11-18-2026, 07:14 PM",
+     "html": "<p>thanks bro</p>"
+    },
+    {
+     "autor": "n0va_s",
+     "data": "11-19-2026, 09:02 PM",
+     "html": "<p>thx</p>"
+    },
+    {
+     "autor": "brlookup",
+     "data": "11-19-2026, 09:04 PM",
+     "html": "<p>ty</p>"
+    }
+   ],
+   "id": "t47972",
+   "replies": 3,
+   "ultimo": "brlookup"
+  },
+  "t47979": {
+   "secao": "lounge",
+   "prefixo": "",
+   "titulo": "Free BR proxy list, tested today",
+   "autor": "c0rvo",
+   "data": "11-18-2026, 06:48 PM",
+   "views": 524,
+   "posts": [
+    {
+     "autor": "c0rvo",
+     "data": "11-18-2026, 06:48 PM",
+     "html": "<p>Old stuff, sharing for free. Reply to unlock.</p>"
+    },
+    {
+     "autor": "USDoD",
+     "data": "11-18-2026, 07:14 PM",
+     "html": "<p>ty</p>"
+    }
+   ],
+   "id": "t47979",
+   "replies": 1,
+   "ultimo": "USDoD"
+  },
+  "a3100": {
+   "secao": "arb",
+   "prefixo": "SCAMMER",
+   "titulo": "Scam report vs. dumpking",
+   "autor": "mr_vault",
+   "acusado": "dumpking",
+   "data": "10-18-2026, 08:00 PM",
+   "views": 90,
+   "posts": [
+    {
+     "autor": "mr_vault",
+     "data": "10-18-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> dumpking<br><b>Deal value:</b> see below</p><p>Paid 250 USD for 'fresh' BR combolist, got 2021 dupes. Seller blocked me after payment. TXID and chat logs attached.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "10-18-2026, 11:40 PM",
+     "html": "<p>Proof verified. Accused marked as scammer and banned.</p>"
+    }
+   ],
+   "id": "a3100",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3101": {
+   "secao": "arb",
+   "prefixo": "RESOLVED",
+   "titulo": "Scam report vs. zer0day_br",
+   "autor": "c0rvo",
+   "acusado": "zer0day_br",
+   "data": "11-02-2026, 08:00 PM",
+   "views": 127,
+   "posts": [
+    {
+     "autor": "c0rvo",
+     "data": "11-02-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> zer0day_br<br><b>Deal value:</b> see below</p><p>Late delivery on access deal. Seller delivered after 4 days and gave partial refund. Closing.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "11-02-2026, 11:40 PM",
+     "html": "<p>Both parties confirmed. Case resolved.</p>"
+    }
+   ],
+   "id": "a3101",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3102": {
+   "secao": "arb",
+   "prefixo": "OPEN",
+   "titulo": "Scam report vs. hollowmkt",
+   "autor": "pix_hunter",
+   "acusado": "hollowmkt",
+   "data": "12-05-2026, 08:00 PM",
+   "views": 164,
+   "posts": [
+    {
+     "autor": "pix_hunter",
+     "data": "12-05-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> hollowmkt<br><b>Deal value:</b> see below</p><p>Escrow deal for a retail db, seller asked to release before delivery. Waiting staff.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "12-05-2026, 11:40 PM",
+     "html": "<p>Accused has 48h to answer.</p>"
+    }
+   ],
+   "id": "a3102",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3103": {
+   "secao": "arb",
+   "prefixo": "SCAMMER",
+   "titulo": "Scam report vs. k1ng_logs",
+   "autor": "leakbay",
+   "acusado": "k1ng_logs",
+   "data": "08-29-2026, 08:00 PM",
+   "views": 201,
+   "posts": [
+    {
+     "autor": "leakbay",
+     "data": "08-29-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> k1ng_logs<br><b>Deal value:</b> see below</p><p>Sold the same private logs to at least 5 buyers. Proof from 3 buyers in thread.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "08-29-2026, 11:40 PM",
+     "html": "<p>Proof verified. Accused marked as scammer and banned.</p>"
+    }
+   ],
+   "id": "a3103",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3104": {
+   "secao": "arb",
+   "prefixo": "CLOSED",
+   "titulo": "Scam report vs. leakbay",
+   "autor": "qwerty_cc",
+   "acusado": "leakbay",
+   "data": "11-12-2026, 08:00 PM",
+   "views": 238,
+   "posts": [
+    {
+     "autor": "qwerty_cc",
+     "data": "11-12-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> leakbay<br><b>Deal value:</b> see below</p><p>Claims db was fake. No proof provided by reporter after 72h. Closed by staff.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "11-12-2026, 11:40 PM",
+     "html": "<p>Closed.</p>"
+    }
+   ],
+   "id": "a3104",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3105": {
+   "secao": "arb",
+   "prefixo": "OPEN",
+   "titulo": "Scam report vs. qwerty_cc",
+   "autor": "c0rvo",
+   "acusado": "qwerty_cc",
+   "data": "12-02-2026, 08:00 PM",
+   "views": 275,
+   "posts": [
+    {
+     "autor": "c0rvo",
+     "data": "12-02-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> qwerty_cc<br><b>Deal value:</b> see below</p><p>Bought 30 cards, 22 dead on arrival. Seller not answering PMs.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "12-02-2026, 11:40 PM",
+     "html": "<p>Accused has 48h to answer.</p>"
+    }
+   ],
+   "id": "a3105",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3106": {
+   "secao": "arb",
+   "prefixo": "RESOLVED",
+   "titulo": "Scam report vs. infra_lord",
+   "autor": "mr_vault",
+   "acusado": "infra_lord",
+   "data": "06-14-2026, 08:00 PM",
+   "views": 312,
+   "posts": [
+    {
+     "autor": "mr_vault",
+     "data": "06-14-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> infra_lord<br><b>Deal value:</b> see below</p><p>VPS went offline for 3 days. Seller migrated and extended subscription. Solved.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "06-14-2026, 11:40 PM",
+     "html": "<p>Both parties confirmed. Case resolved.</p>"
+    }
+   ],
+   "id": "a3106",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3107": {
+   "secao": "arb",
+   "prefixo": "SCAMMER",
+   "titulo": "Scam report vs. dumpking",
+   "autor": "pix_hunter",
+   "acusado": "dumpking",
+   "data": "10-02-2026, 08:00 PM",
+   "views": 349,
+   "posts": [
+    {
+     "autor": "pix_hunter",
+     "data": "10-02-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> dumpking<br><b>Deal value:</b> see below</p><p>Second report. Took deposit for a gov db that never existed.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "10-02-2026, 11:40 PM",
+     "html": "<p>Proof verified. Accused marked as scammer and banned.</p>"
+    }
+   ],
+   "id": "a3107",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3108": {
+   "secao": "arb",
+   "prefixo": "OPEN",
+   "titulo": "Scam report vs. kxv0",
+   "autor": "rawdump",
+   "acusado": "kxv0",
+   "data": "11-27-2026, 08:00 PM",
+   "views": 386,
+   "posts": [
+    {
+     "autor": "rawdump",
+     "data": "11-27-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> kxv0<br><b>Deal value:</b> see below</p><p>Possible vouch account. Posts 'sample checks out' on every new seller thread within minutes, never buys. Asking staff to check IPs.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "11-27-2026, 11:40 PM",
+     "html": "<p>Accused has 48h to answer.</p>"
+    }
+   ],
+   "id": "a3108",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3109": {
+   "secao": "arb",
+   "prefixo": "CLOSED",
+   "titulo": "Scam report vs. zer0day_br",
+   "autor": "hollowmkt",
+   "acusado": "zer0day_br",
+   "data": "09-08-2026, 08:00 PM",
+   "views": 423,
+   "posts": [
+    {
+     "autor": "hollowmkt",
+     "data": "09-08-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> zer0day_br<br><b>Deal value:</b> see below</p><p>Duplicate of an old resolved case. Closed.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "09-08-2026, 11:40 PM",
+     "html": "<p>Closed.</p>"
+    }
+   ],
+   "id": "a3109",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3110": {
+   "secao": "arb",
+   "prefixo": "RESOLVED",
+   "titulo": "Scam report vs. c0rvo",
+   "autor": "leakbay",
+   "acusado": "c0rvo",
+   "data": "07-19-2026, 08:00 PM",
+   "views": 460,
+   "posts": [
+    {
+     "autor": "leakbay",
+     "data": "07-19-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> c0rvo<br><b>Deal value:</b> see below</p><p>Wrong format delivered, seller sent correct file next day.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "07-19-2026, 11:40 PM",
+     "html": "<p>Both parties confirmed. Case resolved.</p>"
+    }
+   ],
+   "id": "a3110",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "a3111": {
+   "secao": "arb",
+   "prefixo": "SCAMMER",
+   "titulo": "Scam report vs. k1ng_logs",
+   "autor": "infra_lord",
+   "acusado": "k1ng_logs",
+   "data": "08-31-2026, 08:00 PM",
+   "views": 497,
+   "posts": [
+    {
+     "autor": "infra_lord",
+     "data": "08-31-2026, 08:00 PM",
+     "html": "<p><b>Accused:</b> k1ng_logs<br><b>Deal value:</b> see below</p><p>Used my VPS to host phishing for my own customers. Banned.</p>"
+    },
+    {
+     "autor": "nullstaff",
+     "data": "08-31-2026, 11:40 PM",
+     "html": "<p>Proof verified. Accused marked as scammer and banned.</p>"
+    }
+   ],
+   "id": "a3111",
+   "replies": 1,
+   "ultimo": "nullstaff"
+  },
+  "t100": {
+   "secao": "ann",
+   "prefixo": "",
+   "titulo": "Arbitration rules · read before opening a case",
+   "autor": "nullstaff",
+   "data": "01-05-2026, 10:00 AM",
+   "views": 12044,
+   "posts": [
+    {
+     "autor": "nullstaff",
+     "data": "01-05-2026, 10:00 AM",
+     "html": "<p>Title must be <b>Scam report vs. NICK</b>. Attach TXID, chat logs and the deal thread. Accused has 48h to answer. Proven scammers are banned and marked.</p>"
+    }
+   ],
+   "id": "t100",
+   "replies": 0,
+   "ultimo": "nullstaff"
+  }
+ },
+ "foco": "t48213",
+ "upgrade": [
+  {
+   "rank": "Member",
+   "grupo": "member",
+   "preco": "free",
+   "vantagens": "Post, reply, PM after 5 posts."
+  },
+  {
+   "rank": "VIP",
+   "grupo": "vip",
+   "preco": "25 USD · lifetime",
+   "vantagens": "Gold name, VIP badge, VIP section, bigger PM box."
+  },
+  {
+   "rank": "GOD",
+   "grupo": "god",
+   "preco": "100 USD · lifetime",
+   "vantagens": "GOD badge, red name, all hidden content unlocked, no thread limits, priority in Arbitration queue."
+  }
+ ]
+}

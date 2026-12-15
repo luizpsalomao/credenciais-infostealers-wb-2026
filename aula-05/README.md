@@ -1,0 +1,180 @@
+# Aula 05 · CTF guiado de resposta a incidente
+
+Nesta aula você investiga um incidente completo, do e-mail de extorsão até a infecção que começou tudo. O caso é o do
+**Laboratório Vereda**, um laboratório de análises clínicas fictício que teve a base de pacientes anunciada num fórum.
+São 20 etapas cronometradas, em ordem, e a resposta de cada uma é a pista da seguinte. Você usa painéis que imitam as
+ferramentas reais (portal com trilha de auditoria, busca de stealer logs, EDR com KQL, firewall, laboratório de
+análise) e, se quiser, os comandos do REMnux.
+
+> **SIMULADO.** A empresa, as pessoas, as máquinas e os registros são fictícios. As amostras de malware, os apelidos,
+> os sandboxes e a infraestrutura criminosa são reais. O relógio do caso fica parado em 08/12/2026.
+
+| Material | Descrição |
+|---|---|
+| [ctf/](ctf/) | O CTF inteiro, pronto para rodar no seu computador com Docker ou com Python |
+| [amostras/](amostras/LEIA-ME.md) | ⚠️ **Amostras reais**, em zip com senha `infected`, para as perguntas de análise. Só no REMnux |
+
+O CTF roda só no seu computador, no endereço `http://localhost:8080`. Ele não manda nada para a internet e não fica
+visível para outras máquinas da rede.
+
+---
+
+## Passo a passo com Docker
+
+O Docker empacota o CTF com tudo de que ele precisa. Você não instala Python nem biblioteca nenhuma.
+
+### Passo 1 · Instalar o Docker
+
+**Windows 10 ou 11**
+
+1. Baixe o **Docker Desktop** em https://www.docker.com/products/docker-desktop/ e rode o instalador.
+2. Deixe marcada a opção **Use WSL 2**. Se o instalador pedir, reinicie o computador.
+3. Abra o Docker Desktop pelo menu Iniciar e aceite os termos. Espere aparecer **Engine running** no canto inferior.
+   Não precisa criar conta, dá para pular o login.
+4. Abra o **PowerShell** e confira se os dois comandos respondem com um número de versão.
+
+   ```powershell
+   docker --version
+   docker compose version
+   ```
+
+**Mac**
+
+1. Baixe o **Docker Desktop** em https://www.docker.com/products/docker-desktop/. Escolha **Apple Silicon** (M1, M2,
+   M3, M4) ou **Intel**, conforme o seu Mac (menu Apple, Sobre este Mac).
+2. Arraste o Docker para Aplicativos, abra e espere aparecer **Engine running**.
+3. No **Terminal**, confira com `docker --version` e `docker compose version`.
+
+**Linux e REMnux**
+
+O REMnux já vem com Docker. Em outra distribuição baseada em Ubuntu ou Debian, use o script oficial e dê ao seu usuário
+permissão para usar o Docker. Depois, saia da sessão e entre de novo.
+
+```bash
+curl -fsSL https://get.docker.com | sudo sh
+sudo usermod -aG docker $USER
+```
+
+Confira com `docker --version` e `docker compose version`. Se o segundo comando não existir, instale o plugin com
+`sudo apt install -y docker-compose-plugin` (ou `docker-compose-v2`, conforme a versão do Ubuntu).
+
+### Passo 2 · Baixar o CTF
+
+Escolha um dos dois jeitos.
+
+**Com git** (atualizar depois fica mais fácil)
+
+```bash
+git clone https://github.com/luizpsalomao/credenciais-infostealers-wb-2026.git
+cd credenciais-infostealers-wb-2026/aula-05/ctf
+```
+
+**Sem git, pelo navegador**
+
+1. Abra https://github.com/luizpsalomao/credenciais-infostealers-wb-2026.
+2. Clique no botão verde **Code** e depois em **Download ZIP**.
+3. Extraia o zip numa pasta sua, por exemplo `Documentos`.
+4. Entre na pasta `credenciais-infostealers-wb-2026-main`, depois em `aula-05` e depois em `ctf`.
+5. Abra um terminal **dentro dessa pasta**. No Windows, clique com o botão direito num espaço vazio da pasta e escolha
+   **Abrir no Terminal** (ou digite `powershell` na barra de endereço do Explorer e tecle Enter). No Mac, clique com o
+   botão direito na pasta e escolha **Novo Terminal na Pasta**.
+
+Para conferir se está no lugar certo, rode `ls` (ou `dir` no Windows). Devem aparecer `compose.yaml`, `Dockerfile`,
+`servidor.py` e as pastas `app`, `dados` e `privado`.
+
+### Passo 3 · Subir o CTF
+
+Na pasta `ctf`, rode
+
+```bash
+docker compose up -d --build
+```
+
+Na primeira vez o Docker baixa a imagem do Python (uns 50 MB) e monta o CTF. Leva um ou dois minutos. Nas próximas
+vezes é quase instantâneo. Para conferir se está rodando, use `docker compose ps`. A linha do serviço `ctf` deve dizer
+**running** (ou **Up**).
+
+### Passo 4 · Abrir no navegador
+
+Abra **http://localhost:8080** no Chrome, no Edge ou no Firefox. A primeira tela é a **Abertura do incidente**. Leia com
+calma, sem cronômetro, e depois clique na primeira pergunta.
+
+### Passo 5 · Parar e continuar depois
+
+```bash
+docker compose stop      # para o CTF
+docker compose start     # volta de onde parou
+```
+
+O seu progresso fica salvo **no navegador**, não no Docker. Volte sempre pelo mesmo navegador e pelo mesmo endereço
+(`localhost:8080`). Fechar a aba ou desligar o computador não perde nada.
+
+### Atualizar para a versão mais nova
+
+Se o professor avisar que o CTF mudou, na pasta `ctf` rode
+
+```bash
+git pull
+docker compose up -d --build
+```
+
+Quem baixou o zip baixa de novo e repete os passos 2 e 3.
+
+### Apagar tudo depois do curso
+
+```bash
+docker compose down --rmi local
+```
+
+Isso remove o CTF e a imagem que ele criou. O progresso no navegador some quando você limpa os dados do site, ou pelo
+botão **Recomeçar do zero** no placar.
+
+---
+
+## Sem Docker, só com Python
+
+Se não puder instalar o Docker, o CTF também roda com **Python 3.8 ou mais novo**, sem nenhuma biblioteca extra. Faça o
+passo 2 e, na pasta `ctf`, rode
+
+```bash
+python servidor.py
+```
+
+No Linux e no Mac pode ser `python3 servidor.py`. No Windows, dá para dar dois cliques em `INICIAR_sem_docker.bat`. O
+navegador abre sozinho em `http://localhost:8080`. Para encerrar, feche a janela do terminal ou tecle `Ctrl+C`.
+
+---
+
+## Problemas comuns
+
+| O que aparece | O que fazer |
+|---|---|
+| `Cannot connect to the Docker daemon` ou `error during connect ... dockerDesktopLinuxEngine` | O Docker Desktop está fechado. Abra e espere o **Engine running** |
+| `port is already allocated` ou `address already in use` | Outro programa usa a porta 8080. No `compose.yaml`, troque `"127.0.0.1:8080:8080"` por `"127.0.0.1:8081:8080"`, rode o passo 3 de novo e abra `http://localhost:8081` |
+| `permission denied while trying to connect to the Docker daemon socket` (Linux) | Faltou sair e entrar de novo depois do `usermod`. Até lá, use `sudo docker compose up -d --build` |
+| `no configuration file provided: not found` | O terminal não está na pasta `ctf`. Volte ao passo 2 e confira com `ls` |
+| `docker: 'compose' is not a docker command` | Docker antigo. Atualize o Docker Desktop ou instale o plugin, como no passo 1 |
+| A página abre em branco ou com a versão antiga | Recarregue sem cache com `Ctrl+F5` (no Mac, `Cmd+Shift+R`) |
+| O progresso sumiu | Você abriu por outro navegador ou por outro endereço (`127.0.0.1` e `localhost` guardam progressos separados) |
+
+---
+
+## Como o CTF funciona
+
+- A **Central** tem as perguntas, em ordem. A próxima só abre quando a anterior termina.
+- A pergunta, as evidências e os painéis só aparecem quando você clica em **Iniciar**, e o cronômetro começa nessa hora.
+- Resposta certa no prazo vale os pontos da pergunta. Errar não tira ponto. Cada dica custa 25% dos pontos.
+- Se o tempo acabar ou você desistir, a resposta aparece e vale zero, para você seguir em frente.
+- Em cada pergunta você escolhe fazer **sozinho** ou **guiado**. O guiado mostra o passo a passo e os comandos, sem
+  perder pontos.
+- Toda pergunta tem um caminho pelos painéis, sem comando. Os comandos do REMnux são o caminho alternativo.
+- No fim aparecem o placar, com o tempo que você levou em cada etapa, e o relatório pós-incidente do caso.
+
+## Regras de segurança
+
+1. **Não acesse os IPs e domínios dos registros.** São endereços criminosos reais. Para saber mais de uma amostra, use
+   só o Triage e o MalwareBazaar.
+2. **As amostras reais só no REMnux**, dentro do laboratório isolado
+   [da Aula 02](../aula-02/lab/README.md), com snapshot limpo. Nunca extraia no seu computador pessoal ou corporativo.
+3. **Nada é executado.** A análise do CTF é estática (strings, imports, código descompilado) e de sandbox público.
+4. O fórum do caso é simulado e fica dentro do CTF. Não procure fóruns reais.
