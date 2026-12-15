@@ -96,7 +96,9 @@ cd credenciais-infostealers-wb-2026/aula-05/ctf
 
 1. Baixe o zip pelo link https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/releases/latest/download/ctf-aula-05.zip
    (ou abra a página **Releases** do repositório e clique em `ctf-aula-05.zip`). Ele traz só a pasta do CTF, sem o
-   resto do curso.
+   resto do curso. Na página da release, **não** baixe os arquivos **Source code (zip)** ou **Source code (tar.gz)**.
+   O GitHub coloca esses dois em toda release, e eles trazem o repositório inteiro. Se baixou um deles por engano, tudo
+   bem, entre na pasta `aula-05/ctf` dele e siga do item 5 do jeito anterior.
 2. Extraia o zip numa pasta sua, por exemplo `Documentos`.
 3. Entre na pasta `ctf-aula-05` e abra um terminal dentro dela, como no item 5 acima.
 

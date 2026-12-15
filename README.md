@@ -15,7 +15,7 @@ Reúne referências, modelos e materiais práticos de cada aula para consulta r�
 | 02 | 03/12/2026 | Fundamentos, nivelamento, ética e laboratório controlado | [aula-02](aula-02/) |
 | 03 | 10/12/2026 | Infostealer Operations · análise de malware, pivô pelo certificado, aquisição e distribuição | [aula-03](aula-03/) |
 | 04 | 11/12/2026 | Do log ao incidente · detecção, resposta e inteligência | [aula-04](aula-04/) |
-| 05 | a definir | CTF guiado de resposta a incidente · do vazamento à infecção | [aula-05](aula-05/) |
+| 05 | 15/12/2026 | CTF guiado de resposta a incidente · do vazamento à infecção | [aula-05](aula-05/) |
 
 Veja também o [glossário](glossario.md) · [referências](referencias/) · [índice de amostras](amostras.md)
 
