@@ -13,6 +13,7 @@ análise) e, se quiser, os comandos do REMnux.
 |---|---|
 | [ctf/](ctf/) | O CTF inteiro, pronto para rodar no seu computador com Docker ou com Python |
 | [amostras/](amostras/LEIA-ME.md) | ⚠️ **Amostras reais**, em zip com senha `infected`, para as perguntas de análise. Só no REMnux |
+| [CTFd da turma](https://ctf.osintecachaca.com.br/stealers/challenges) | O placar da turma, onde você cola os códigos que o CTF mostra a cada acerto. [Crie a sua conta aqui](https://ctf.osintecachaca.com.br/stealers/register) |
 
 O CTF roda só no seu computador, no endereço `http://localhost:8080`. Ele não manda nada para a internet e não fica
 visível para outras máquinas da rede.
@@ -127,7 +128,7 @@ calma, sem cronômetro, e depois clique na primeira pergunta.
 As perguntas são respondidas aqui no app. A pontuação da turma fica no CTFd, em
 https://ctf.osintecachaca.com.br/stealers/challenges.
 
-1. Crie a sua conta no CTFd com o código de inscrição que o professor passar na aula.
+1. Crie a sua conta em https://ctf.osintecachaca.com.br/stealers/register. O cadastro é livre e não pede código.
 2. Quando você acerta uma pergunta dentro do prazo, o app mostra um código no formato `VEREDA{V1-xxxxxxxx}`. Clique nele
    para copiar.
 3. No CTFd, abra o desafio com o mesmo número da pergunta, cole o código e envie. São no máximo 5 tentativas por desafio.
