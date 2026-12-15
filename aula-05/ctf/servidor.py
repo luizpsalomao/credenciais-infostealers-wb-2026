@@ -129,7 +129,7 @@ class H(SimpleHTTPRequestHandler):
             return self._json({"erro": "pergunta inexistente"}, 404)
         if u.path == "/api/responder":
             certo = confere(r, corpo.get("resposta", ""))
-            return self._json({"certo": certo} | ({"explica": r["explica"], "resposta": r["aceitas"][0], "passos": r.get("passos", [])} if certo else {}))
+            return self._json({"certo": certo} | ({"explica": r["explica"], "resposta": r["aceitas"][0], "passos": r.get("passos", []), "codigo": r.get("codigo", "")} if certo else {}))
         if u.path == "/api/revelar":
             return self._json({"resposta": r["aceitas"][0], "explica": r["explica"], "passos": r.get("passos", [])})
         return self._json({"erro": "rota inexistente"}, 404)

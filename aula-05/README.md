@@ -122,6 +122,20 @@ vezes é quase instantâneo. Para conferir se está rodando, use `docker compose
 Abra **http://localhost:8080** no Chrome, no Edge ou no Firefox. A primeira tela é a **Abertura do incidente**. Leia com
 calma, sem cronômetro, e depois clique na primeira pergunta.
 
+### Pontuar no CTFd da turma
+
+As perguntas são respondidas aqui no app. A pontuação da turma fica no CTFd, em
+https://ctf.osintecachaca.com.br/stealers/challenges.
+
+1. Crie a sua conta no CTFd com o código de inscrição que o professor passar na aula.
+2. Quando você acerta uma pergunta dentro do prazo, o app mostra um código no formato `VEREDA{V1-xxxxxxxx}`. Clique nele
+   para copiar.
+3. No CTFd, abra o desafio com o mesmo número da pergunta, cole o código e envie. São no máximo 5 tentativas por desafio.
+
+Se o tempo acabar ou você pedir para ver a resposta, não há código e a pergunta não pontua no CTFd. As dicas descontam
+pontos só no placar do app. Os códigos também ficam na tabela do placar, no fim. Quem começou numa versão anterior do CTF
+precisa atualizar e clicar em **Recomeçar do zero**, porque as respostas antigas não têm código.
+
 ### Passo 5 · Parar e continuar depois
 
 ```bash

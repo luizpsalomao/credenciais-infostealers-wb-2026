@@ -2,6 +2,7 @@
 (function () {
   "use strict";
   const CHAVE = "vereda-ctf-v4";
+  const CTFD = "https://ctf.osintecachaca.com.br/stealers/challenges";
   const PENA_DICA = 0.25;
   const PAINEIS = [
     { id: "central", nome: "Central" },
@@ -187,6 +188,7 @@
       const ok = st === "certa";
       corpo += `<div class="resultado ${ok ? "ok" : "zero"}"><div class="rot">${ok ? "Certo, " + R.ganho + " pontos" : (R.motivo === "tempo" ? "Tempo esgotado, 0 pontos" : "Resposta revelada, 0 pontos")}</div>
         <div class="val">${esc(R.resposta)}</div><div>${R.explica || ""}</div></div>`;
+      if (ok && R.codigo) corpo += `<div class="caixa ctfd"><h4>Código para pontuar no CTFd</h4><div class="cmd"><pre title="clique para copiar">${esc(R.codigo)}</pre></div><div>Clique no código para copiar e cole no desafio <b>${esc(q.n)}</b> do <a href="${CTFD}" target="_blank" rel="noopener">CTFd da turma</a>.</div></div>`;
       if (R.passos?.length) corpo += `<div class="passos"><h4>Como resolver</h4><ol>${R.passos.map(p => `<li>${p}</li>`).join("")}</ol></div>`;
       const prox = PERG[PERG.indexOf(q) + 1];
       corpo += `<div class="acoes"><button class="pri" id="prox">${prox ? "Próxima pergunta" : "Ver placar"}</button></div>`;
@@ -290,7 +292,7 @@
     if (!v || !v.trim()) return;
     const r = await post("/api/responder", { q: q.id, resposta: v });
     if (r.certo) {
-      E.q[q.id] = Object.assign(E.q[q.id], { estado: "certa", ganho: valeAgora(q), resposta: r.resposta, explica: r.explica, passos: r.passos, fim: Date.now() });
+      E.q[q.id] = Object.assign(E.q[q.id], { estado: "certa", ganho: valeAgora(q), codigo: r.codigo, resposta: r.resposta, explica: r.explica, passos: r.passos, fim: Date.now() });
       salvar(); clearInterval(tique); desenhaTopo(); desenhaCentral();
       $(".resultado")?.scrollIntoView({ block: "nearest" });
     } else {
@@ -321,9 +323,9 @@
 
   function desenhaFim() {
     const linhas = PERG.map(q => { const R = E.q[q.id] || {}; const st = estado(q);
-      return `<tr><td>${q.n}</td><td>${esc(q.titulo)}${q.bonus ? " (bônus)" : ""}</td><td>${{ certa: "certa", revelada: R.motivo === "tempo" ? "tempo esgotado" : "revelada", pulada: "pulada" }[st] || "-"}</td><td>${R.usou_guia ? "guiado" : (st === "pulada" ? "-" : "sozinho")}</td><td class="n">${(R.dicas || []).length}</td><td class="n mono">${duracao(q)}</td><td class="n">${R.ganho || 0}</td></tr>`; }).join("");
+      return `<tr><td>${q.n}</td><td>${esc(q.titulo)}${q.bonus ? " (bônus)" : ""}</td><td>${{ certa: "certa", revelada: R.motivo === "tempo" ? "tempo esgotado" : "revelada", pulada: "pulada" }[st] || "-"}</td><td>${R.usou_guia ? "guiado" : (st === "pulada" ? "-" : "sozinho")}</td><td class="n">${(R.dicas || []).length}</td><td class="mono">${R.codigo ? `<span class="copia" title="clique para copiar">${esc(R.codigo)}</span>` : "-"}</td><td class="n mono">${duracao(q)}</td><td class="n">${R.ganho || 0}</td></tr>`; }).join("");
     $("#palco").innerHTML = `<div class="eyebrow"><b>Fim</b> do incidente</div><h1>Placar</h1><div class="total">${total()} <span style="font-size:16px;color:var(--muted);font-weight:400">pontos · máximo sem bônus ${maximo()}</span></div>
-      <table class="fim-tab"><tr><th>#</th><th>Pergunta</th><th>Situação</th><th>Modo</th><th>Dicas</th><th style="text-align:right">Tempo</th><th style="text-align:right">Pontos</th></tr>${linhas}<tr class="soma"><td></td><td>Total</td><td></td><td></td><td></td><td class="n mono">${mmss(tempoTotal())}</td><td class="n">${total()}</td></tr></table>
+      <table class="fim-tab"><tr><th>#</th><th>Pergunta</th><th>Situação</th><th>Modo</th><th>Dicas</th><th>Código do CTFd</th><th style="text-align:right">Tempo</th><th style="text-align:right">Pontos</th></tr>${linhas}<tr class="soma"><td></td><td>Total</td><td></td><td></td><td></td><td></td><td class="n mono">${mmss(tempoTotal())}</td><td class="n">${total()}</td></tr></table>
       <div class="acoes"><button class="pri" id="ver-rel">Ver o relatório do incidente</button></div>
       <h2>Relatório em 5 linhas</h2><div class="formato">Conclusão primeiro. O texto fica só neste navegador.</div>
       <textarea id="rel" style="width:100%;min-height:150px">${esc(E.relatorio || "")}</textarea>

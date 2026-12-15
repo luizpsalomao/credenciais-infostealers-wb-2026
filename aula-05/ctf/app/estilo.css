@@ -423,4 +423,8 @@ ol.ordem li:hover{border-color:var(--acc-line)}
 
 /* placar: linha de total */
 .fim-tab tr.soma td{border-top:1px solid var(--line);border-bottom:0;font-weight:700;color:var(--ink)}
-
+.ctfd{margin-top:14px;border-left:6px solid var(--acc)}
+.ctfd h4{margin:0 0 4px}
+.ctfd .cmd pre{font-size:17px;color:var(--acc)}
+.fim-tab .copia{cursor:copy;font-size:13px;white-space:nowrap}
+.ctfd a{color:var(--acc);text-decoration:underline}
