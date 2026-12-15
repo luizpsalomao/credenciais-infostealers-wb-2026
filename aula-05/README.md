@@ -163,7 +163,7 @@ docker image rm python:3.12-alpine
 ```
 
 Depois disso, a pasta do CTF pode ser apagada normalmente. O progresso no navegador não depende do Docker. Ele some quando
-você limpa os dados do site, ou pelo botão **Recomeçar do zero** no placar.
+você limpa os dados do site, ou pelo botão **Recomeçar do zero**, no canto superior direito da tela.
 
 ---
 
@@ -191,6 +191,7 @@ navegador abre sozinho em `http://localhost:8080`. Para encerrar, feche a janela
 | `no configuration file provided: not found` | O terminal não está na pasta `ctf`. Volte ao passo 2 e confira com `ls` |
 | `docker: 'compose' is not a docker command` | Docker antigo. Atualize o Docker Desktop ou instale o plugin, como no passo 1 |
 | A página abre em branco ou com a versão antiga | Recarregue sem cache com `Ctrl+F5` (no Mac, `Cmd+Shift+R`) |
+| Quero começar de novo | Clique em **Recomeçar do zero**, no canto superior direito da tela, e clique de novo para confirmar. O progresso inteiro some, inclusive o relatório escrito no placar |
 | O progresso sumiu | Você abriu por outro navegador ou por outro endereço (`127.0.0.1` e `localhost` guardam progressos separados) |
 
 ---

@@ -57,7 +57,11 @@
       nav.appendChild(a);
     }
     $("#placar").innerHTML = `Pontos <b>${total()}</b> <span style="color:var(--muted)">de ${maximo()} + bônus</span>`;
+    const z = $("#zerar-topo");
+    if (z && pagina === "central") { z.hidden = false; z.onclick = () => confirma(z, "Clique de novo para apagar tudo", zerarTudo); }
   }
+  // apaga o progresso inteiro deste navegador (os painéis abertos em outras abas recebem o evento storage)
+  function zerarTudo() { clearInterval(tique); localStorage.removeItem(CHAVE); E = ler(); sel = "inicio"; desenhaTopo(); desenhaCentral(); window.scrollTo(0, 0); }
 
   // ------------------------------------------------------------ central
   let sel = null, tique = null;
@@ -326,7 +330,7 @@
       <div class="acoes"><button id="zerar" class="sec">Recomeçar do zero</button></div>`;
     $("#rel").oninput = e => { E.relatorio = e.target.value; salvar(); };
     $("#ver-rel").onclick = () => desenhaRelatorio();
-    $("#zerar").onclick = () => confirma($("#zerar"), "Confirmar: apagar todo o progresso", () => { localStorage.removeItem(CHAVE); E = ler(); sel = "inicio"; desenhaTopo(); desenhaCentral(); });
+    $("#zerar").onclick = () => confirma($("#zerar"), "Clique de novo para apagar tudo", zerarTudo);
   }
 
   // tempo real gasto em cada pergunta, do início ao fim (pulada não conta)

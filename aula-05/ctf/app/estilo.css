@@ -46,6 +46,8 @@ select:focus,input:focus,textarea:focus{border-color:var(--acc-line)}
 .nav a.trava .cad rect{fill:none}
 .placar{font-variant-numeric:tabular-nums lining-nums;white-space:nowrap;color:var(--ink-2)}
 .placar b{color:var(--ink);font-size:16px}
+.zerar-topo{padding:4px 10px;font-size:13px;color:var(--ink-2);white-space:nowrap;flex:none}
+.zerar-topo.pri{color:var(--acc-ink)}
 
 /* central */
 .central{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 52px)}
