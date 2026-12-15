@@ -17,6 +17,19 @@ análise) e, se quiser, os comandos do REMnux.
 O CTF roda só no seu computador, no endereço `http://localhost:8080`. Ele não manda nada para a internet e não fica
 visível para outras máquinas da rede.
 
+> ⚠️ **Antes de começar, confira se a porta 8080 está livre.** O CTF usa a porta 8080 do seu computador. Se outro
+> programa já estiver nela (outro container, um servidor de desenvolvimento, um proxy como o Burp), o CTF **não sobe**, e
+> o Docker mostra `port is already allocated` ou `address already in use`. Para conferir, rode
+>
+> - no Windows (PowerShell), `netstat -ano | findstr :8080`
+> - no Mac ou no Linux, `lsof -i :8080`
+>
+> Se não aparecer nada, a porta está livre e você segue o guia normalmente. Se aparecer alguma linha, use outra porta,
+> como a 8081. Com Docker, abra o arquivo `ctf/compose.yaml` num editor de texto e troque `"127.0.0.1:8080:8080"` por
+> `"127.0.0.1:8081:8080"` (só o primeiro 8080 muda). Sem Docker, rode `python servidor.py --porta 8081`. Depois, abra
+> `http://localhost:8081` em vez de `http://localhost:8080`. Use sempre a mesma porta até o fim do exercício, porque o
+> navegador guarda o progresso separado para cada endereço.
+
 ---
 
 ## Passo a passo com Docker
@@ -171,7 +184,7 @@ navegador abre sozinho em `http://localhost:8080`. Para encerrar, feche a janela
 | O que aparece | O que fazer |
 |---|---|
 | `Cannot connect to the Docker daemon` ou `error during connect ... dockerDesktopLinuxEngine` | O Docker Desktop está fechado. Abra e espere o **Engine running** |
-| `port is already allocated` ou `address already in use` | Outro programa usa a porta 8080. No `compose.yaml`, troque `"127.0.0.1:8080:8080"` por `"127.0.0.1:8081:8080"`, rode o passo 3 de novo e abra `http://localhost:8081` |
+| `port is already allocated` ou `address already in use` | Outro programa usa a porta 8080. Veja o alerta do início do guia. No `compose.yaml`, troque `"127.0.0.1:8080:8080"` por `"127.0.0.1:8081:8080"`, rode `docker compose down` e depois o passo 3 de novo, e abra `http://localhost:8081` |
 | `permission denied while trying to connect to the Docker daemon socket` (Linux) | Faltou sair e entrar de novo depois do `usermod`. Até lá, use `sudo docker compose up -d --build` |
 | `no configuration file provided: not found` | O terminal não está na pasta `ctf`. Volte ao passo 2 e confira com `ls` |
 | `docker: 'compose' is not a docker command` | Docker antigo. Atualize o Docker Desktop ou instale o plugin, como no passo 1 |
