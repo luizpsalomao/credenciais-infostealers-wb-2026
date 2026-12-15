@@ -60,7 +60,7 @@ Confira com `docker --version` e `docker compose version`. Se o segundo comando 
 
 ### Passo 2 · Baixar o CTF
 
-Escolha um dos dois jeitos.
+Escolha um dos três jeitos.
 
 **Com git** (atualizar depois fica mais fácil)
 
@@ -78,6 +78,14 @@ cd credenciais-infostealers-wb-2026/aula-05/ctf
 5. Abra um terminal **dentro dessa pasta**. No Windows, clique com o botão direito num espaço vazio da pasta e escolha
    **Abrir no Terminal** (ou digite `powershell` na barra de endereço do Explorer e tecle Enter). No Mac, clique com o
    botão direito na pasta e escolha **Novo Terminal na Pasta**.
+
+**Só o CTF, pela release**
+
+1. Baixe o zip pelo link https://github.com/luizpsalomao/credenciais-infostealers-wb-2026/releases/latest/download/ctf-aula-05.zip
+   (ou abra a página **Releases** do repositório e clique em `ctf-aula-05.zip`). Ele traz só a pasta do CTF, sem o
+   resto do curso.
+2. Extraia o zip numa pasta sua, por exemplo `Documentos`.
+3. Entre na pasta `ctf-aula-05` e abra um terminal dentro dela, como no item 5 acima.
 
 Para conferir se está no lugar certo, rode `ls` (ou `dir` no Windows). Devem aparecer `compose.yaml`, `Dockerfile`,
 `servidor.py` e as pastas `app`, `dados` e `privado`.
@@ -118,7 +126,8 @@ git pull
 docker compose up -d --build
 ```
 
-Quem baixou o zip baixa de novo e repete os passos 2 e 3.
+Quem baixou o zip, do repositório ou da release, baixa de novo e repete os passos 2 e 3. O link da release
+sempre aponta para a versão mais nova.
 
 ### Apagar tudo depois do curso
 
