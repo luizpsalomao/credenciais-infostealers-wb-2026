@@ -129,14 +129,26 @@ docker compose up -d --build
 Quem baixou o zip, do repositório ou da release, baixa de novo e repete os passos 2 e 3. O link da release
 sempre aponta para a versão mais nova.
 
-### Apagar tudo depois do curso
+### Passo 6 · Ao terminar, excluir o container
+
+Quando acabar o exercício, na pasta `ctf`, rode
 
 ```bash
 docker compose down --rmi local
 ```
 
-Isso remove o CTF e a imagem que ele criou. O progresso no navegador some quando você limpa os dados do site, ou pelo
-botão **Recomeçar do zero** no placar.
+Esse comando para o CTF, exclui o container e a rede que o Docker criou para ele e apaga a imagem `vereda-ctf`. Para
+conferir, rode `docker ps -a` e `docker images`. Nem o container nem a imagem `vereda-ctf` devem aparecer.
+
+Sobra a imagem base do Python, que o Docker baixou no passo 3 e que outros projetos podem usar. Se quiser apagá-la também,
+rode
+
+```bash
+docker image rm python:3.12-alpine
+```
+
+Depois disso, a pasta do CTF pode ser apagada normalmente. O progresso no navegador não depende do Docker. Ele some quando
+você limpa os dados do site, ou pelo botão **Recomeçar do zero** no placar.
 
 ---
 
